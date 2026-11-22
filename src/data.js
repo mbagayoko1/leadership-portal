@@ -9,7 +9,8 @@ export const ROLES = ["admin","mentor","participant","observer"];
 // Resource tag colors
 export const TC = { TED:"bg-red-100 text-red-700", YouTube:"bg-red-50 text-red-600", HBR:"bg-blue-100 text-blue-700", CCL:"bg-green-100 text-green-700", PDF:"bg-amber-100 text-amber-700", Tool:"bg-purple-100 text-purple-700", UNFPA:"bg-teal-100 text-teal-700", UN:"bg-teal-100 text-teal-700", "Lead For Good":"bg-orange-100 text-orange-800", ICF:"bg-yellow-100 text-yellow-800", Google:"bg-blue-50 text-blue-700", SSIR:"bg-gray-100 text-gray-700" };
 // Empty user form factory
-export const EF = () => ({ name:"", username:"", email:"", password:"", role:"participant", title:"", organization:"", description:"", profilePicture:null });
+// fullAccess: admin-created accounts get every paid course by default (src/catalogue/access.js).
+export const EF = () => ({ name:"", username:"", email:"", password:"", role:"participant", title:"", organization:"", description:"", profilePicture:null, fullAccess:true });
 // Initial (seed) users
 export const IU = {
   admin:{ username:"admin", password:"passw0rd", role:"admin", name:"Administrator", email:"admin@unfpa.org", profilePicture:null, title:"", organization:"", description:"" },

@@ -4,7 +4,7 @@
 // loaded on first use, so it stays out of the main bundle. Steps ticked off
 // are saved with the participant's progress (category "mg", key "m3:2").
 import { useState, useEffect } from "react";
-import { CheckCircle2, Circle, Check, Flag } from "lucide-react";
+import { CheckCircle2, Circle, Check, Flag, Lock } from "lucide-react";
 import CopyBlock from "./CopyBlock.jsx";
 
 import { GUIDE_IDS } from "./guides/ids.js";
@@ -29,7 +29,7 @@ function Section({ title, id, children }) {
   );
 }
 
-export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz }) {
+export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz, preview }) {
   const k = t.mg;
   const [data, setData] = useState(cache[lang] || null);
   const [failed, setFailed] = useState(false);
@@ -50,6 +50,21 @@ export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz }
   const doneCount = g.steps.filter((_, i) => done[id + ":" + i]).length;
   const exI = exIdx < g.examples.length ? exIdx : 0;
   const ex = g.examples[exI];
+
+  // Paid course without access: the first lesson in full, the key concepts as
+  // locked titles only (see src/catalogue/access.js and CourseLock.jsx).
+  if (preview) return (
+    <div className="space-y-4 max-w-3xl">
+      <Section title={k.what}>
+        <p className="text-[15px] leading-relaxed text-gray-800">{g.def}</p>
+        <p className="text-sm font-semibold text-gray-900 mt-4 mb-2">{k.outcomes}</p>
+        <ul className="space-y-1.5">{g.outcomes.map((o, i) => <li key={i} className="flex gap-2 text-sm text-gray-700"><Check className="w-4 h-4 text-green-600 mt-0.5 flex-shrink-0" aria-hidden="true" />{o}</li>)}</ul>
+      </Section>
+      <Section title={k.concepts}>
+        <ul className="space-y-1.5">{g.concepts.map((c, i) => <li key={i} className="flex gap-2 text-sm text-gray-500"><Lock className="w-4 h-4 mt-0.5 flex-shrink-0" aria-hidden="true" />{c.n}</li>)}</ul>
+      </Section>
+    </div>
+  );
 
   return (
     <div className="space-y-4 max-w-3xl">

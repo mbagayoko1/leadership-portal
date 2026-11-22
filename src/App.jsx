@@ -5,7 +5,7 @@ import {
   Eye, EyeOff, Save, FolderOpen, ChevronRight, ChevronDown,
   Shield, Play, FileText, Link, ExternalLink, Sparkles,
   UserCheck, UsersRound, Mountain, Activity, Briefcase, Handshake, Megaphone, Lightbulb,
-  Compass, BookOpen, PenLine, Wallet, BarChart3, Flag, Folder, Search, AudioLines, BookA, Gamepad2, ListChecks
+  Compass, BookOpen, PenLine, Wallet, BarChart3, Flag, Folder, Search, AudioLines, BookA, Gamepad2, ListChecks, GraduationCap
 } from "lucide-react";
 import { RC, ROLES, TC, EF, IU, CUR, SM, CI, DS, DDC, DEFAULT_GOALS } from "./data.js";
 import { loadUsers, saveUsers, loadSession, saveSession, clearSession, loadJSON, saveJSON, moveUserData, deleteUserData } from "./storage.js";
@@ -21,6 +21,9 @@ import VideoLibrary from "./VideoLibrary.jsx";
 import WordBank from "./WordBank.jsx";
 import LanguagePractice from "./LanguagePractice.jsx";
 import { PACKS } from "./languagePacks.js";
+import AssessmentCard from "./AssessmentCard.jsx";
+import CourseLock from "./CourseLock.jsx";
+import { canOpen, hasFullAccess } from "./catalogue/access.js";
 import ModuleQuiz from "./ModuleQuiz.jsx";
 import { sourceLabel } from "./sourceLabel.js";
 
@@ -29,6 +32,8 @@ const SpeechLibrary = lazy(() => import("./SpeechLibrary.jsx"));
 const SkillModule = lazy(() => import("./SkillModule.jsx"));
 const VoiceStudio = lazy(() => import("./VoiceStudio.jsx"));
 const SpeechBuilder = lazy(() => import("./SpeechBuilder.jsx"));
+const Assessment = lazy(() => import("./Assessment.jsx"));
+const CourseCatalogue = lazy(() => import("./CourseCatalogue.jsx"));
 
 // ─── COMPONENTS ───────────────────────────────────────────────────────────────
 function Av({ user, size }) {
@@ -573,7 +578,7 @@ export default function App() {
     if(!/^[a-z0-9._-]{3,30}$/.test(un)){setRe(t.errUsernameFormat);return;}
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(rf.email.trim())){setRe(t.errEmail);return;}
     if(Object.values(users).some(x=>x.username.toLowerCase()===un)){setRe(t.errTaken);return;}
-    setUsers(p=>{const n={...p,[un]:{username:un,password:rf.password,role:"participant",name:rf.name.trim(),email:rf.email.trim(),title:"",organization:"",description:"",profilePicture:null}};saveUsers(n);return n;});
+    setUsers(p=>{const n={...p,[un]:{username:un,password:rf.password,role:"participant",fullAccess:false,name:rf.name.trim(),email:rf.email.trim(),title:"",organization:"",description:"",profilePicture:null}};saveUsers(n);return n;});
     setRok(true);
     setTimeout(()=>{setSr(false);setRok(false);setRf({name:"",username:"",email:"",password:"",confirm:""});},2000);
   }
@@ -617,7 +622,7 @@ export default function App() {
   const nextMod=MODULES.find(m=>!prog.mod[m.id]);
   const nDone=MODULES.filter(m=>prog.mod[m.id]).length;
   const firstName=me?me.name.split(" ")[0]:"";
-  const tabs=[{k:"dashboard",l:t.nav.dashboard,I:TrendingUp},{k:"curriculum",l:t.nav.curriculum,I:Calendar},{k:"study-guide",l:t.nav.study,I:Book},{k:"development",l:t.nav.development,I:Lightbulb},{k:"coach",l:t.nav.coach,I:Sparkles},{k:"resources",l:t.nav.resources,I:Trophy},{k:"drive",l:t.nav.drive,I:FolderOpen},...(me&&me.role==="admin"?[{k:"users",l:t.nav.users,I:Users}]:[])];
+  const tabs=[{k:"dashboard",l:t.nav.dashboard,I:TrendingUp},{k:"curriculum",l:t.nav.curriculum,I:Calendar},{k:"study-guide",l:t.nav.study,I:Book},{k:"catalogue",l:t.nav.catalogue,I:GraduationCap},{k:"development",l:t.nav.development,I:Lightbulb},{k:"assessment",l:t.nav.assessment,I:Compass},{k:"coach",l:t.nav.coach,I:Sparkles},{k:"resources",l:t.nav.resources,I:Trophy},{k:"drive",l:t.nav.drive,I:FolderOpen},...(me&&me.role==="admin"?[{k:"users",l:t.nav.users,I:Users}]:[])];
 
   if(!ready){ return <div className="min-h-screen bg-purple-700 flex items-center justify-center"><div className="text-center text-white"><div className="w-12 h-12 border-4 border-white/30 border-t-white rounded-full animate-spin mx-auto mb-4"/><p className="font-semibold">{t.loading}</p></div></div>; }
   if(!li){
@@ -687,7 +692,7 @@ export default function App() {
     </div>
   ):null;
 
-  const groupsNav=[["programme",["dashboard","curriculum","study-guide"]],["growth",["development","coach"]],["library",["resources","drive"]],...(me.role==="admin"?[["admin",["users"]]]:[])];
+  const groupsNav=[["programme",["dashboard","curriculum","study-guide","catalogue"]],["growth",["development","assessment","coach"]],["library",["resources","drive"]],...(me.role==="admin"?[["admin",["users"]]]:[])];
   const rail=(
     <aside className="hidden lg:flex fixed inset-y-0 left-0 w-60 flex-col bg-purple-700 text-white z-40">
       <div className="flex gap-3 px-5 pt-5 pb-4">
@@ -917,6 +922,7 @@ export default function App() {
             <button onClick={()=>setTab("development")} className="ldp-btn-accent">{t.next.doneBtn}</button>
           </section>
         )}
+        <AssessmentCard t={t} lang={lang} username={me.username} modules={[...L.SM,...L.CI]} onOpen={()=>{setTab("assessment");window.scrollTo(0,0);}} onOpenModule={id=>{setSm(id);setSt("learn");setTab("study-guide");window.scrollTo(0,0);}}/>
         <div className="space-y-4">
           <section className="ldp-card p-4">
             <h3 className="font-semibold text-gray-800 mb-2">{t.tally}</h3>
@@ -997,7 +1003,8 @@ export default function App() {
   ):null;
 
   // study guide
-  const sgTabs=[["learn",t.sgLearn,GUIDE_IDS.includes(cur.id)],["quiz",t.sgQuiz,GUIDE_IDS.includes(cur.id)],["words",t.sgWords,!!PACKS[cur.id]],["practice",t.sgPractice,!!PACKS[cur.id]],["guide",t.sgGuide,true],["videos",t.sgVideos,(cur.vids&&cur.vids.length>0)],["articles",t.sgArticles,(cur.arts&&cur.arts.length>0)],["readings",t.sgReadings,(cur.reads&&cur.reads.length>0)],["reflect",t.sgReflect,(cur.refs&&cur.refs.length>0)]].filter(a=>a[2]);
+  const locked=!canOpen(cur.id,me); // paid course without full access: preview only
+  const sgTabs=[["learn",t.sgLearn,GUIDE_IDS.includes(cur.id)],["quiz",t.sgQuiz,GUIDE_IDS.includes(cur.id)],["words",t.sgWords,!!PACKS[cur.id]],["practice",t.sgPractice,!!PACKS[cur.id]],["guide",t.sgGuide,true],["videos",t.sgVideos,(cur.vids&&cur.vids.length>0)],["articles",t.sgArticles,(cur.arts&&cur.arts.length>0)],["readings",t.sgReadings,(cur.reads&&cur.reads.length>0)],["reflect",t.sgReflect,(cur.refs&&cur.refs.length>0)]].filter(a=>a[2]).filter(a=>!locked||a[0]==="learn");
   const stE=sgTabs.some(a=>a[0]===st)?st:sgTabs[0][0];
   const studyTab=tab==="study-guide"?(
     <div>
@@ -1026,14 +1033,15 @@ export default function App() {
       <div className="flex items-start justify-between flex-wrap gap-3">
         <div className="min-w-0"><p className="text-sm text-gray-500">{cur.wk}</p><h3 className="text-2xl font-semibold font-serif text-gray-900 leading-snug">{cur.title}</h3></div>
         <div className="flex gap-2 flex-wrap">
-          {cur.doc&&<a href={cur.doc} target="_blank" rel="noopener noreferrer" className="ldp-btn-outline"><FileText className="w-4 h-4" aria-hidden="true"/>{t.openInDrive}</a>}
-          {cur.fld&&<a href={cur.fld} target="_blank" rel="noopener noreferrer" className="ldp-btn-outline"><FolderOpen className="w-4 h-4" aria-hidden="true"/>{t.folderBtn}</a>}
+          {cur.doc&&!locked&&<a href={cur.doc} target="_blank" rel="noopener noreferrer" className="ldp-btn-outline"><FileText className="w-4 h-4" aria-hidden="true"/>{t.openInDrive}</a>}
+          {cur.fld&&!locked&&<a href={cur.fld} target="_blank" rel="noopener noreferrer" className="ldp-btn-outline"><FolderOpen className="w-4 h-4" aria-hidden="true"/>{t.folderBtn}</a>}
         </div>
       </div>
       <div className="ldp-subtabs">
         {sgTabs.map(a=>{const Icon={learn:BookOpen,quiz:ListChecks,words:BookA,practice:Gamepad2,guide:FileText,videos:Play,articles:Link,readings:Book,reflect:Edit2}[a[0]]||FileText;return <button key={a[0]} onClick={()=>setSt(a[0])} aria-pressed={stE===a[0]} className="ldp-subtab"><Icon className="w-4 h-4" aria-hidden="true"/>{a[1]}</button>;})}
       </div>
-      {stE==="learn"&&<ModuleGuide id={cur.id} t={t} lang={lang} done={prog.mg||{}} onToggle={k=>tp("mg",k)} onQuiz={()=>{setSt("quiz");window.scrollTo({top:0,behavior:"smooth"});}}/>}
+      {stE==="learn"&&<ModuleGuide id={cur.id} t={t} lang={lang} done={prog.mg||{}} onToggle={k=>tp("mg",k)} onQuiz={locked?null:()=>{setSt("quiz");window.scrollTo({top:0,behavior:"smooth"});}} preview={locked}/>}
+      {stE==="learn"&&locked&&<CourseLock t={t} lang={lang} id={cur.id} user={me} title={cur.title} onCatalogue={()=>{setTab("catalogue");window.scrollTo(0,0);}}/>}
       {stE==="quiz"&&<ModuleQuiz id={cur.id} t={t} lang={lang} best={(prog.mq||{})[cur.id]} onScore={(sc,n)=>saveBest(cur.id,sc,n)}/>}
       {stE==="guide"&&(
         <div className="space-y-3">
@@ -1174,6 +1182,7 @@ export default function App() {
         <div className="mt-5 grid grid-cols-2 gap-3">
           {[[t.username,users[ut].username],[t.email,users[ut].email],[t.organization,users[ut].organization||"—"]].map(a=><div key={a[0]} className="bg-gray-50 rounded-lg p-3"><p className="text-gray-400 text-xs mb-1">{a[0]}</p><p className="font-medium text-gray-700 text-sm">{a[1]}</p></div>)}
           <div className="bg-gray-50 rounded-lg p-3"><p className="text-gray-400 text-xs mb-1">{t.roleWord}</p><Bdg role={users[ut].role} t={t}/></div>
+          <div className="bg-gray-50 rounded-lg p-3"><p className="text-gray-400 text-xs mb-1">{t.cat.accessLabel}</p><p className="font-medium text-gray-800 text-sm">{hasFullAccess(users[ut])?t.cat.accessFull:t.cat.accessFree}</p></div>
         </div>
         {users[ut].description&&<div className="mt-3 bg-gray-50 rounded-lg p-3 text-sm text-gray-600">{users[ut].description}</div>}
       </div>
@@ -1196,6 +1205,7 @@ export default function App() {
           <div><label className="block text-sm font-semibold text-gray-700 mb-1">{uv==="edit"?t.fNewPassword:t.fPassword}</label><div className="relative"><input type={sp?"text":"password"} value={uf.password} onChange={e=>{const v=e.target.value;setUf(f=>({...f,password:v}));}} placeholder={uv==="edit"?t.keepCurrent:t.minChars} className="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-purple-500 outline-none pr-10"/><button type="button" onClick={()=>setSp(v=>!v)} className="absolute right-3 top-2.5 text-gray-400">{sp?<EyeOff className="w-4 h-4"/>:<Eye className="w-4 h-4"/>}</button></div></div>
           <div><label className="block text-sm font-semibold text-gray-700 mb-1">{t.fRole}</label><select value={uf.role} onChange={e=>{const v=e.target.value;setUf(f=>({...f,role:v}));}} className="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-purple-500 outline-none bg-white">{ROLES.map(r=><option key={r} value={r}>{t.roleNames[r]}</option>)}</select></div>
         </div>
+        <label className="flex items-start gap-2 text-sm"><input type="checkbox" className="mt-1" checked={uf.fullAccess!==false} onChange={e=>{const v=e.target.checked;setUf(f=>({...f,fullAccess:v}));}}/><span><span className="font-semibold text-gray-700">{t.cat.accessField}</span><span className="block text-gray-500">{t.cat.accessHelp}</span></span></label>
         <div><label className="block text-sm font-semibold text-gray-700 mb-1">{t.fBio}</label><textarea value={uf.description||""} onChange={e=>{const v=e.target.value;setUf(f=>({...f,description:v}));}} rows="2" className="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-purple-500 outline-none resize-none"/></div>
         {ue&&<div className="bg-red-50 border border-red-200 rounded-lg px-4 py-2 text-red-700 text-sm">{ue}</div>}
         <div className="flex gap-3"><button onClick={us} className="ldp-btn"><Save className="w-4 h-4"/>{uv==="edit"?t.saveChanges:t.createUserBtn}</button><button onClick={()=>{setUv("list");setUe("");}} className="bg-gray-100 text-gray-700 px-6 py-2.5 rounded-lg font-semibold text-sm">{t.cancel}</button></div>
@@ -1242,6 +1252,8 @@ export default function App() {
         {partDash}
         {currTab}
         {studyTab}
+        {tab==="catalogue"&&<Suspense fallback={<div className="ldp-card p-6 text-sm text-gray-500">…</div>}><CourseCatalogue t={t} lang={lang} user={me} modules={[...L.SM,...L.CI]} onOpenModule={id=>{setSm(id);setSt("learn");setTab("study-guide");window.scrollTo(0,0);}} onAssessment={()=>{setTab("assessment");window.scrollTo(0,0);}}/></Suspense>}
+        {tab==="assessment"&&<Suspense fallback={<div className="ldp-card p-6 text-sm text-gray-500">…</div>}><Assessment t={t} lang={lang} username={me.username} modules={[...L.SM,...L.CI]} onOpenModule={id=>{setSm(id);setSt("learn");setTab("study-guide");window.scrollTo(0,0);}}/></Suspense>}
         {tab==="development"&&<PersonalDevelopment t={t} lang={lang} user={me} onConnect={()=>{setTab("coach");window.scrollTo(0,0);}} done={prog.pd||{}} onToggle={id=>tp("pd",id)} selected={pdSel} onSelect={setPdSel} onCoach={()=>{setTab("coach");window.scrollTo(0,0);}} view={pdView} onView={setPdView} speech={spSel} onSpeech={setSpSel} spDone={prog.sp||{}} onSpToggle={id=>tp("sp",id)} skDone={prog.sk||{}} onSkToggle={id=>tp("sk",id)} skStage={skStage} onSkStage={setSkStage} voiceDrill={voiceDrill} onVoiceDrill={setVoiceDrill}/>}
         {coachOpened&&(
           <div hidden={tab!=="coach"}>

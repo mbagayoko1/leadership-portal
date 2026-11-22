@@ -73,6 +73,25 @@ New participants can self-register via **Request Access** on the sign-in screen.
   channels ([`src/frenchSources.js`](src/frenchSources.js), refreshed with
   `npm run pull:french`). The language modules share their screens through
   [`src/languagePacks.js`](src/languagePacks.js);
+  [`prompts/leadership-assessment.md`](prompts/leadership-assessment.md) designs a
+  leadership self-assessment on the Creative/Reactive model (Anderson and Adams,
+  *Mastering Leadership*, 2016), its profiles, and the rules that turn results
+  into a customised cart of modules. It is applied in the **Leadership profile**
+  tab: a 15-minute self-assessment (58 items, 6 scenarios) or the participant's
+  own Leadership Circle Profile™ percentiles, a profile, an editable cart of core,
+  recommended and ongoing modules with the reason for each, and a 90-day plan
+  ([`src/assessment/`](src/assessment), tested by `npm run test:assessment`);
+  [`prompts/online-courses.md`](prompts/online-courses.md) designs the online
+  course catalogue: free and paid courses with certificates, a cart, prices in
+  XOF, and payment by Wave, Orange Money or Visa through a hosted checkout
+  confirmed on the server. Its first phase is applied in the **Online courses**
+  tab: the catalogue with free and paid courses, indicative prices in XOF,
+  bundles, the programme pass, organisation and scholarship terms, and a free
+  first lesson for paid courses. Prices come from the placeholder costs in
+  [`src/catalogue/config.js`](src/catalogue/config.js) (`npm run price:courses`
+  rewrites [`docs/course-pricing.md`](docs/course-pricing.md)). Admins give
+  full course access account by account in Users; existing accounts keep it.
+  Online payment is not open yet;
   `npm run check` compares the two languages. Named origins, definitions and
   real-world figures were checked against primary sources; see
   [`docs/source-check.md`](docs/source-check.md). Steps ticked off are saved per user
