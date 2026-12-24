@@ -17,14 +17,10 @@ import { SPEAKERS, PD_PLAN } from "./development.js";
 import { LIBRARY } from "./library.js";
 import ModuleGuide, { GUIDE_IDS } from "./ModuleGuide.jsx";
 import Glossary from "./Glossary.jsx";
-import VideoLibrary from "./VideoLibrary.jsx";
-import WordBank from "./WordBank.jsx";
-import LanguagePractice from "./LanguagePractice.jsx";
 import { PACKS } from "./languagePacks.js";
 import AssessmentCard from "./AssessmentCard.jsx";
 import CourseLock from "./CourseLock.jsx";
 import { canOpen, hasFullAccess } from "./catalogue/access.js";
-import ModuleQuiz from "./ModuleQuiz.jsx";
 import { sourceLabel } from "./sourceLabel.js";
 
 const CoachPanel = lazy(() => import("./coach/CoachPanel.jsx"));
@@ -34,6 +30,11 @@ const VoiceStudio = lazy(() => import("./VoiceStudio.jsx"));
 const SpeechBuilder = lazy(() => import("./SpeechBuilder.jsx"));
 const Assessment = lazy(() => import("./Assessment.jsx"));
 const CourseCatalogue = lazy(() => import("./CourseCatalogue.jsx"));
+// Study Guide screens used on one tab each: loaded when first opened.
+const VideoLibrary = lazy(() => import("./VideoLibrary.jsx"));
+const WordBank = lazy(() => import("./WordBank.jsx"));
+const LanguagePractice = lazy(() => import("./LanguagePractice.jsx"));
+const ModuleQuiz = lazy(() => import("./ModuleQuiz.jsx"));
 
 // ─── COMPONENTS ───────────────────────────────────────────────────────────────
 function Av({ user, size }) {
@@ -308,7 +309,7 @@ function PersonalDevelopment({ t, lang, user, done, onToggle, selected, onSelect
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
           {PD_PLAN.map(w=>(
             <div key={w.id} className={"rounded-lg border p-3 "+(done[w.id]?"bg-green-50 border-green-200":"bg-gray-50 border-gray-100")}>
-              <button onClick={()=>onToggle(w.id)} aria-pressed={!!done[w.id]} className="flex items-center gap-2 text-left w-full">
+              <button onClick={()=>onToggle(w.id)} aria-pressed={!!done[w.id]} className="flex items-center gap-2 text-left w-full py-1 -my-1">
                 {done[w.id]?<CheckCircle2 className="w-5 h-5 text-green-600 flex-shrink-0"/>:<Circle className="w-5 h-5 text-gray-300 flex-shrink-0"/>}
                 <span className="text-sm font-semibold text-gray-800">{w.title[lang]||w.title.en}</span>
               </button>
@@ -354,7 +355,7 @@ function PersonalDevelopment({ t, lang, user, done, onToggle, selected, onSelect
               <div className="space-y-3">{sp.quotes.map((q,i)=>(
                 <figure key={i} className={"border-l-4 border-yellow-400 pl-4 "+(i?"":"pb-1")}>
                   <blockquote className={"font-serif italic text-gray-800 leading-snug "+(i?"":"text-lg")}>“{lang==="fr"&&q.fr?q.fr:q.text}”</blockquote>
-                  {lang==="fr"&&q.fr&&q.orig!=="fr"&&<p className="text-xs text-gray-500 italic mt-0.5">“{q.text}”</p>}
+                  {lang==="fr"&&q.fr&&q.orig!=="fr"&&<p className="text-xs text-gray-500 italic mt-0.5" lang="en">“{q.text}”</p>}
                   <figcaption className="text-xs text-gray-500 mt-1">— {sp.name}, {sourceLabel(q.source,lang)}{q.orig==="fr"?(lang==="fr"?"":" · "+p.fromFr):lang==="fr"?" · "+(q.fr?p.freeTr:p.quoteNote):""}</figcaption>
                 </figure>
               ))}</div>
@@ -631,7 +632,7 @@ export default function App() {
         <aside className="relative overflow-hidden bg-purple-700 text-white flex flex-col px-6 py-6 lg:px-14 lg:py-12">
           <div aria-hidden="true" className="absolute -right-10 -top-10 w-32 h-32 border-[12px] lg:-right-24 lg:-top-24 lg:w-80 lg:h-80 lg:border-[28px] rounded-full border-orange-500 opacity-90"/>
           <div aria-hidden="true" className="hidden lg:block absolute right-52 top-10 w-28 h-28 rounded-full border-[7px] border-yellow-400 opacity-80"/>
-          <div className="relative flex items-center gap-3"><Mark/><p className="text-sm font-semibold">{t.cohort}</p></div>
+          <div className="relative flex items-center gap-3"><Mark/></div>
           <div className="relative mt-6 lg:mt-auto">
             <h1 className="text-3xl lg:text-5xl font-semibold leading-[1.08] max-w-xl">Leadership &amp; Communication Development Portal</h1>
             <p className="text-blue-100 mt-3 lg:mt-5 max-w-lg lg:text-lg">{t.loginIntro}</p>
@@ -699,7 +700,6 @@ export default function App() {
         <Mark/>
         <div className="min-w-0">
           <h1 className="font-serif text-lg font-semibold leading-tight">Leadership &amp; Communication Mastery</h1>
-          <p className="text-xs text-blue-200 mt-1">{t.cohort}</p>
         </div>
       </div>
       <nav className="flex-1 overflow-y-auto px-3 pb-3 space-y-3">
@@ -985,8 +985,8 @@ export default function App() {
                       <div className="px-4 pb-4 sm:pl-14 border-t border-gray-100 pt-3 space-y-3">
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3">
                           <div><h4 className="text-sm font-semibold text-gray-800 mb-1">{t.dailyTasks}</h4>{mod.dt.map((tk,i)=><p key={i} className="text-sm text-gray-600 pl-3 border-l-2 border-gray-200 mb-1">{tk}</p>)}</div>
-                          <div><h4 className="text-sm font-semibold text-gray-800 mb-1">{t.vocalTraining}</h4>{mod.ve.map((ex,i)=>{const eid=mod.id+"_v"+i;return <label key={i} className="flex items-start gap-2 mb-1 cursor-pointer"><button onClick={()=>tp("ve",eid)} aria-pressed={!!prog.ve[eid]} aria-label={t.markDone+": "+ex} className="mt-0.5">{prog.ve[eid]?<CheckCircle2 className="w-4 h-4 text-green-600"/>:<Circle className="w-4 h-4 text-gray-400"/>}</button><span className="text-sm text-gray-600 flex-1">{ex}</span>{(VE_DRILL[mod.id]||[])[i]&&<button onClick={()=>{setVoiceDrill(VE_DRILL[mod.id][i]);setPdView("voice");setTab("development");}} className="text-xs text-orange-700 hover:underline font-semibold whitespace-nowrap flex items-center gap-1" aria-label={t.practiseVoice+": "+ex}><AudioLines className="w-3.5 h-3.5" aria-hidden="true"/>{t.practiseVoiceShort}</button>}</label>;})}</div>
-                          <div className="md:col-span-2"><h4 className="text-sm font-semibold text-gray-800 mb-1">{t.readingsLabel}</h4>{mod.rd.map((r,i)=>{const tid=mod.id+"_r"+i;return <div key={i} className="flex items-start gap-2 mb-1">{r.x&&<button onClick={()=>tp("rt",tid)} aria-pressed={!!prog.rt[tid]} aria-label={t.markDone+": "+r.t} className="mt-0.5">{prog.rt[tid]?<CheckCircle2 className="w-4 h-4 text-green-600"/>:<Circle className="w-4 h-4 text-gray-400"/>}</button>}<span className="text-sm text-gray-600"><strong className="text-gray-800">{r.t}</strong>, {r.c}{r.x&&<span className="text-gray-500 ml-1 text-xs">{t.testTag}</span>}</span></div>;})}</div>
+                          <div><h4 className="text-sm font-semibold text-gray-800 mb-1">{t.vocalTraining}</h4>{mod.ve.map((ex,i)=>{const eid=mod.id+"_v"+i;return <label key={i} className="flex items-start gap-2 mb-1 cursor-pointer"><button onClick={()=>tp("ve",eid)} aria-pressed={!!prog.ve[eid]} aria-label={t.markDone+": "+ex} className="p-1 -mx-1 -mb-1 -mt-0.5 rounded-full">{prog.ve[eid]?<CheckCircle2 className="w-4 h-4 text-green-600"/>:<Circle className="w-4 h-4 text-gray-400"/>}</button><span className="text-sm text-gray-600 flex-1">{ex}</span>{(VE_DRILL[mod.id]||[])[i]&&<button onClick={()=>{setVoiceDrill(VE_DRILL[mod.id][i]);setPdView("voice");setTab("development");}} className="text-xs text-orange-700 hover:underline font-semibold whitespace-nowrap flex items-center gap-1 py-1 -my-1" aria-label={t.practiseVoice+": "+ex}><AudioLines className="w-3.5 h-3.5" aria-hidden="true"/>{t.practiseVoiceShort}</button>}</label>;})}</div>
+                          <div className="md:col-span-2"><h4 className="text-sm font-semibold text-gray-800 mb-1">{t.readingsLabel}</h4>{mod.rd.map((r,i)=>{const tid=mod.id+"_r"+i;return <div key={i} className="flex items-start gap-2 mb-1">{r.x&&<button onClick={()=>tp("rt",tid)} aria-pressed={!!prog.rt[tid]} aria-label={t.markDone+": "+r.t} className="p-1 -mx-1 -mb-1 -mt-0.5 rounded-full">{prog.rt[tid]?<CheckCircle2 className="w-4 h-4 text-green-600"/>:<Circle className="w-4 h-4 text-gray-400"/>}</button>}<span className="text-sm text-gray-600"><strong className="text-gray-800">{r.t}</strong>, {r.c}{r.x&&<span className="text-gray-500 ml-1 text-xs">{t.testTag}</span>}</span></div>;})}</div>
                         </div>
                         <p className="text-sm text-yellow-900 bg-yellow-50 rounded-lg px-3 py-2"><strong>{t.checkpointLabel}</strong> {mod.cp}</p>
                         <button onClick={()=>{setSm(mod.id);setSt("learn");setTab("study-guide");}} className="ldp-btn-outline sm:hidden">{t.studyGuideBtn}</button>
@@ -1042,7 +1042,7 @@ export default function App() {
       </div>
       {stE==="learn"&&<ModuleGuide id={cur.id} t={t} lang={lang} done={prog.mg||{}} onToggle={k=>tp("mg",k)} onQuiz={locked?null:()=>{setSt("quiz");window.scrollTo({top:0,behavior:"smooth"});}} preview={locked}/>}
       {stE==="learn"&&locked&&<CourseLock t={t} lang={lang} id={cur.id} user={me} title={cur.title} onCatalogue={()=>{setTab("catalogue");window.scrollTo(0,0);}}/>}
-      {stE==="quiz"&&<ModuleQuiz id={cur.id} t={t} lang={lang} best={(prog.mq||{})[cur.id]} onScore={(sc,n)=>saveBest(cur.id,sc,n)}/>}
+      {stE==="quiz"&&<Suspense fallback={<p className="text-sm text-gray-500" role="status">{t.mg.loading}</p>}><ModuleQuiz id={cur.id} t={t} lang={lang} best={(prog.mq||{})[cur.id]} onScore={(sc,n)=>saveBest(cur.id,sc,n)}/></Suspense>}
       {stE==="guide"&&(
         <div className="space-y-3">
           <div className="bg-white border rounded-xl shadow-sm overflow-hidden">
@@ -1054,7 +1054,7 @@ export default function App() {
               {(()=>{
                 const content=DDC[cur.id];
                 if(!content){ return <div><p className="text-sm text-gray-500 italic mb-3">{t.driveOnly}</p>{cur.doc&&<a href={cur.doc} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-blue-50 hover:bg-blue-100 text-blue-700 px-4 py-2 rounded-lg text-sm font-semibold"><FileText className="w-4 h-4"/>{t.openRG}</a>}</div>; }
-                const lines=content.split("\n").slice(2);
+                const lines=content.split("\n").slice(1); // skip the title line
                 const enNote=t.rgEnglish?<p key="en-note" className="text-xs text-gray-500 italic mb-3">{t.rgEnglish}</p>:null;
                 const sentence=x=>x.toLowerCase().replace(/^./,c=>c.toUpperCase()).replace(/\b(unfpa|un|ted|hbr|ccl|ceo|ep|my why|sbi)\b/gi,m=>m.toUpperCase());
                 const out=[];
@@ -1089,9 +1089,9 @@ export default function App() {
           )}
         </div>
       )}
-      {stE==="words"&&PACKS[cur.id]&&<WordBank t={t} lang={lang} pack={PACKS[cur.id]} done={prog.wb||{}} onToggle={k=>tp("wb",k)} onTheme={k=>{setLibTheme(x=>({...x,[cur.id]:k}));setSt("videos");}}/>}
-      {stE==="practice"&&PACKS[cur.id]&&<LanguagePractice t={t} lang={lang} pack={PACKS[cur.id]}/>}
-      {stE==="videos"&&PACKS[cur.id]&&<VideoLibrary t={t} lang={lang} pack={PACKS[cur.id]} done={prog.ev||{}} onToggle={k=>tp("ev",k)} theme={libTheme[cur.id]||""} setTheme={k=>setLibTheme(x=>({...x,[cur.id]:k}))}/>}
+      {stE==="words"&&PACKS[cur.id]&&<Suspense fallback={<p className="text-sm text-gray-500" role="status">{t.mg.loading}</p>}><WordBank t={t} lang={lang} pack={PACKS[cur.id]} done={prog.wb||{}} onToggle={k=>tp("wb",k)} onTheme={k=>{setLibTheme(x=>({...x,[cur.id]:k}));setSt("videos");}}/></Suspense>}
+      {stE==="practice"&&PACKS[cur.id]&&<Suspense fallback={<p className="text-sm text-gray-500" role="status">{t.mg.loading}</p>}><LanguagePractice t={t} lang={lang} pack={PACKS[cur.id]}/></Suspense>}
+      {stE==="videos"&&PACKS[cur.id]&&<Suspense fallback={<p className="text-sm text-gray-500" role="status">{t.mg.loading}</p>}><VideoLibrary t={t} lang={lang} pack={PACKS[cur.id]} done={prog.ev||{}} onToggle={k=>tp("ev",k)} theme={libTheme[cur.id]||""} setTheme={k=>setLibTheme(x=>({...x,[cur.id]:k}))}/></Suspense>}
       {stE==="videos"&&!PACKS[cur.id]&&cur.vids&&cur.vids.length>0&&(
         <div className="space-y-2">{cur.vids.map((v,i)=><ResLink key={i} href={v.u} icon={Play} title={v.t} meta={v.d} tag={v.g}/>)}</div>
       )}

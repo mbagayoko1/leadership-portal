@@ -7,7 +7,7 @@ import { COMPANION_INSTR, PORTAL_RULES, LIVE_LINK_RULE, stripNav, navTargets, sp
 
 /*
   AI Coach module (bilingual English / French)
-  Leadership and Communication Development Portal, Cohort 1 2026
+  Leadership and Communication Development Portal
 
   Drop-in usage inside the portal (e.g. as a new tab):
     <AICoachModule currentUser={currentUser} modules={CURRICULUM} language="fr" />
@@ -1025,7 +1025,7 @@ function coachSystem(user, modeId, moduleName, goals, lang, portal) {
     ? goals.slice(0, 6).map(function (g) { return "- " + g.title + " (" + goalProgress(g) + "% done)"; }).join("\n")
     : "None recorded yet.";
   return [
-    "You are an experienced executive coach supporting a participant in the Leadership and Communication Development Programme, Cohort 1 2026, for professionals working in countries and organisations around the world.",
+    "You are an experienced executive coach supporting a participant in the Leadership and Communication Development Programme, for professionals working in countries and organisations around the world.",
     "Participant: " + user.name + ".",
     "Current curriculum focus: " + moduleName + ".",
     "Their development goals:\n" + goalText,

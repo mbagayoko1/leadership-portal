@@ -47,7 +47,6 @@ export function practiceGuide() {
     `${i + 1}. ${name.toUpperCase()}\n` + keys.map(k => `• ${AE[k].t} (${count(AE[k], "en")})\n  ${AE[k].u}`).join("\n")
   ).join("\n\n");
   return `POLISH YOUR ENGLISH – PRACTICE GUIDE
-Cohort 1 · 2026
 
 ABOUT THE VIDEOS
 The practice videos come from Accurate English, a YouTube channel on American English pronunciation and fluency for professionals. The goal is to be understood easily and to sound confident, not to change your accent. British and international English differ in a few sounds, for example the t in "water" and the r after a vowel in "work".

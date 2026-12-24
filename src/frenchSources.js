@@ -72,7 +72,6 @@ export function frenchPracticeGuide() {
   const channels = Object.values(FR_CHANNELS).map(c => `• ${c.name}: ${c.d[0]}\n  ${c.u}`).join("\n");
   const sites = FR_SITES.map(s => `• ${s.t}\n  ${s.u}`).join("\n");
   return `POLISH YOUR FRENCH – PRACTICE GUIDE
-Cohort 1 · 2026
 
 ABOUT THE MODULE
 For professionals who already speak French and want it to be precise, correct and suited to formal work: notes, emails to authorities, meetings and presentations. The goal is to be understood easily and taken seriously, whatever your accent.

@@ -78,7 +78,7 @@ export default function Glossary({ t, lang, modules, onOpen }) {
                         <p className="text-gray-800">{e.d}</p>
                         <p className="text-gray-600 border-l-2 border-orange-200 pl-2.5"><Bolded text={e.ex} /></p>
                         {e.warn && <p className="text-xs text-gray-500"><span className="font-semibold">{t.mg.warn}{t.mg.c}</span>{e.warn}</p>}
-                        <button onClick={() => onOpen(e.id)} className="text-xs font-semibold text-blue-700 hover:underline inline-flex items-center gap-0.5" aria-label={k.open + ": " + title(e.id)}>
+                        <button onClick={() => onOpen(e.id)} className="text-xs font-semibold text-blue-700 hover:underline inline-flex items-center gap-0.5 py-1 -my-1" aria-label={k.open + ": " + title(e.id)}>
                           {title(e.id)}<ArrowUpRight className="w-3 h-3" aria-hidden="true" />
                         </button>
                       </dd>

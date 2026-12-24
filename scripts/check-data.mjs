@@ -156,6 +156,15 @@ for (const [lang, guides] of [["en", GUIDES_EN], ["fr", GUIDES_FR]]) for (const 
   }
 }
 
+// Links that open a new tab must not give the opened page access to the
+// portal (rel="noopener", or "noreferrer" which implies it).
+{
+  const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(d + "/" + e.name) : /\.jsx?$/.test(e.name) ? [d + "/" + e.name] : []);
+  for (const f of walk(new URL("../src", import.meta.url).pathname)) {
+    const src = fs.readFileSync(f, "utf8");
+    for (const m of src.matchAll(/<a\b[^>]*target="_blank"[^>]*>/g)) if (!/noopener|noreferrer/.test(m[0])) p("link opens a new tab without rel=\"noopener\":", f.split("/src/")[1]);
+  }
+}
 const quotes = SPEAKERS.reduce((n, s) => n + s.quotes.length, 0);
 console.log(`i18n ${en.length}/${fr.length} keys · ${SPEAKERS.length} voices · ${quotes} quotes · ${SPEECHES.length} speeches · ${LIBRARY.reduce((n, g) => n + g.items.length, 0)} library items`);
 if (problems.length) { console.log(problems.length + " problems"); problems.forEach(x => console.log(" -", x)); process.exit(1); }

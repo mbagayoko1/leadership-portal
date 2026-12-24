@@ -97,7 +97,7 @@ export default function SpeechLibrary({ t, lang, done, onToggle, selected, onSel
                 {sp.quotes.map((q, i) => (
                   <figure key={i} className="border-l-4 border-yellow-400 pl-4">
                     <blockquote className="font-serif italic text-gray-800">“{lang === "fr" ? q.fr : q.text}”</blockquote>
-                    {lang === "fr" && q.fr !== q.text && <p className="text-xs text-gray-500 italic mt-0.5">“{q.text}”</p>}
+                    {lang === "fr" && q.fr !== q.text && <p className="text-xs text-gray-500 italic mt-0.5" lang="en">“{q.text}”</p>}
                     <figcaption className="text-xs text-gray-500 mt-1">— {q.by}, {L(q.src, lang)}{lang === "fr" ? " · " + t.pd.freeTr : ""}</figcaption>
                   </figure>
                 ))}

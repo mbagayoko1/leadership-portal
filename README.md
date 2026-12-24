@@ -1,7 +1,7 @@
 # Leadership Development Portal
 
-Cohort 1 · 2026 Strategic Growth Plan — a leadership & communication
-development dashboard for a 12-month mentorship programme.
+A leadership & communication development dashboard for a 12-month
+mentorship programme.
 
 **Open the portal:** <https://mbagayoko1.github.io/leadership-portal/>
 
@@ -92,6 +92,14 @@ New participants can self-register via **Request Access** on the sign-in screen.
   rewrites [`docs/course-pricing.md`](docs/course-pricing.md)). Admins give
   full course access account by account in Users; existing accounts keep it.
   Online payment is not open yet;
+  [`prompts/course-intro-video.md`](prompts/course-intro-video.md) plans a 60–90-second
+  AI introduction video for each course (script in English and French, shot
+  list, shared characters and places, video prompts, voice-over, subtitles and
+  edit);
+  [`prompts/quality-assurance.md`](prompts/quality-assurance.md) runs a full quality
+  check of the portal (automated checks, every tab in both languages, roles,
+  phone width, accessibility, data, security), fixes what it finds and writes a
+  dated report in `docs/`;
   `npm run check` compares the two languages. Named origins, definitions and
   real-world figures were checked against primary sources; see
   [`docs/source-check.md`](docs/source-check.md). Steps ticked off are saved per user

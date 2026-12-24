@@ -150,3 +150,17 @@
   background-size: 400px 100%;
   animation: shimmer 1.4s ease-in-out infinite;
 }
+
+/* Sample certificate (CertificateSample.jsx): print only the certificate,
+   on one A4 landscape page, keeping its colours. */
+@media print {
+  @page { size: A4 landscape; margin: 0; }
+  body.cert-open * { visibility: hidden; }
+  body.cert-open .cert-page, body.cert-open .cert-page * { visibility: visible; }
+  body.cert-open .cert-overlay { position: static; background: none; overflow: visible; }
+  body.cert-open .cert-toolbar { display: none; }
+  body.cert-open .cert-page {
+    position: fixed; left: 0; top: 0; width: 297mm; height: 210mm; max-width: none;
+    aspect-ratio: auto; box-shadow: none; -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+}

@@ -10,6 +10,7 @@ import { COURSES, FREE, WEEKS, HOURS_PER_WEEK, LEVEL, BUNDLES, ORG_SEAT, SCHOLAR
 import { PRICES, BUNDLE_PRICES, PASS, formatXOF } from "./catalogue/pricing.js";
 import { canOpen } from "./catalogue/access.js";
 import { accessMailto } from "./CourseLock.jsx";
+import CertificateSample from "./CertificateSample.jsx";
 
 const fold = s => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 const fill = (s, o) => Object.entries(o).reduce((x, [k, v]) => x.replace("{" + k + "}", v), s);
@@ -20,6 +21,7 @@ export default function CourseCatalogue({ t, lang, user, modules, onOpenModule, 
   const [guides, setGuides] = useState(null);
   const [show, setShow] = useState("all");
   const [q, setQ] = useState("");
+  const [sample, setSample] = useState(null); // course id of the sample certificate shown
   useEffect(() => { let live = true; loadGuides(lang).then(g => { if (live) setGuides(g); }).catch(() => {}); return () => { live = false; }; }, [lang]);
   const title = id => (modules.find(m => m.id === id) || {}).title || id;
   const xof = n => formatXOF(n, lang);
@@ -38,6 +40,7 @@ export default function CourseCatalogue({ t, lang, user, modules, onOpenModule, 
         <h2 className="font-serif text-2xl font-semibold text-gray-900">{k.title}</h2>
         <p className="text-sm text-gray-600 mt-1 max-w-3xl">{k.sub}</p>
         <p className="text-xs text-gray-500 mt-2 max-w-3xl">{k.indicative} {k.soon}</p>
+        <button onClick={() => setSample("m3")} className="mt-3 py-1 inline-flex items-center gap-1.5 text-sm font-semibold text-blue-700 hover:underline"><Award className="w-4 h-4 text-orange-600" aria-hidden="true" />{k.sample}</button>
         <div className="mt-4 flex flex-wrap items-center gap-3 rounded-lg bg-gray-50 p-3 text-sm">
           <span className="text-gray-700">{k.assessFree}</span>
           <button onClick={onAssessment} className="ldp-btn-outline">{k.assessBtn}</button>
@@ -81,7 +84,7 @@ export default function CourseCatalogue({ t, lang, user, modules, onOpenModule, 
                   {c.lessons.map((l, i) => <li key={i}>{l}{i === 0 && !c.free && <span className="ml-1.5 text-xs font-semibold text-green-700">({k.previewTag})</span>}</li>)}
                   <li>{k.lessonQuiz}</li>
                 </ol>
-                <p className="mt-2 text-gray-700 flex gap-1.5"><Award className="w-4 h-4 text-orange-600 flex-shrink-0 mt-0.5" aria-hidden="true" /><span><span className="font-semibold">{k.certificate}{t.mg.c}</span>{k.certificateRule}</span></p>
+                <p className="mt-2 text-gray-700 flex gap-1.5"><Award className="w-4 h-4 text-orange-600 flex-shrink-0 mt-0.5" aria-hidden="true" /><span><span className="font-semibold">{k.certificate}{t.mg.c}</span>{k.certificateRule} <button onClick={() => setSample(c.id)} className="font-semibold text-blue-700 hover:underline">{k.sample}</button></span></p>
               </details>
             )}
             <div className="mt-auto pt-3 flex flex-wrap gap-2">
@@ -115,6 +118,7 @@ export default function CourseCatalogue({ t, lang, user, modules, onOpenModule, 
         </dl>
         {CONTACT_EMAIL ? <a href={accessMailto(t, lang, user, [], title)} className="ldp-btn mt-4 inline-flex">{k.access}</a> : <p className="text-sm font-semibold text-gray-800 mt-4">{k.accessNoEmail}</p>}
       </section>
+      {sample && <CertificateSample t={t} lang={lang} id={sample} onClose={() => setSample(null)} />}
     </div>
   );
 }

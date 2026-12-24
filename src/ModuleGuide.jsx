@@ -145,7 +145,7 @@ export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz, 
             const key = id + ":" + i, on = !!done[key];
             return (
               <li key={i} className="flex gap-3">
-                <button onClick={() => onToggle(key)} aria-pressed={on} aria-label={(on ? k.undo : k.mark) + ": " + s.do} className="self-start mt-0.5 flex-shrink-0 rounded-full">
+                <button onClick={() => onToggle(key)} aria-pressed={on} aria-label={(on ? k.undo : k.mark) + ": " + s.do} className="self-start p-1 -mx-1 -mb-1 -mt-0.5 flex-shrink-0 rounded-full">
                   {on ? <CheckCircle2 className="w-5 h-5 text-green-600" /> : <Circle className="w-5 h-5 text-gray-300 hover:text-gray-500" />}
                 </button>
                 <div className="min-w-0">

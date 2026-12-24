@@ -3,8 +3,6 @@
 export const STR = {
   en: {
     // chrome
-    eyebrow: "Cohort 1, 2026 Strategic Growth Plan",
-    cohort: "Cohort 1, 2026",
     logout: "Logout",
     nav: { dashboard: "Dashboard", curriculum: "Curriculum", study: "Study Guide", development: "Personal Development", coach: "AI Coach", assessment: "Leadership profile", catalogue: "Online courses", resources: "Resources", drive: "Drive", users: "Users" },
     navGroups: { programme: "Programme", growth: "Growth", library: "Library", admin: "Administration" },
@@ -322,7 +320,7 @@ export const STR = {
       org: "Organisations", orgText: "For {n} or more learners, each seat costs {p} of the course price, invoiced to your organisation.", schol: "Scholarships", scholText: "{n} free places per cohort for participants who cannot pay. Ask the programme team.",
       access: "Ask for access", accessSubject: "Course access request", accessNoEmail: "To get access, contact your programme coordinator or a portal administrator.",
       lockedTitle: "This course is part of the paid catalogue", lockedText: "The first lesson is free to read. The full course, with its quiz, vocabulary, practice and videos, costs {price}.", lockedBundle: "Also in the bundle {b}: {price} for {n} courses.", seeCatalogue: "See all courses",
-      accessField: "Full course access", accessHelp: "Gives this account every paid course. Admins and mentors always have full access.", accessFull: "Full course access", accessFree: "Free courses and previews only", accessLabel: "Course access"
+      sample: "See a sample certificate", sampleTitle: "Sample certificate of completion", sampleName: "Learner's full name", print: "Print or save as PDF", close: "Close", sampleNote: "This is a sample. A real certificate carries the learner's name, a unique ID and a QR code that opens its verification page. Certificates will be issued when online enrolment opens.", accessField: "Full course access", accessHelp: "Gives this account every paid course. Admins and mentors always have full access.", accessFull: "Full course access", accessFree: "Free courses and previews only", accessLabel: "Course access"
     },
     assess: {
       title: "Leadership profile", sub: "A 15-minute self-assessment of how you lead. Your answers suggest a leadership profile and a customised cart of modules for your programme.",
@@ -433,7 +431,7 @@ export const STR = {
       sub: "Public documents and sites to use in your speeches, briefings and study. No sign-in needed.",
       note: "Links were checked on 5 November 2026. Most documents are in English; check each site for a French version."
     },
-    driveRoot: "Cohort 1 – 2026 Strategic Growth Plan", openRoot: "Open Root Folder ↗",
+    driveRoot: "Strategic Growth Plan", openRoot: "Open Root Folder ↗",
     driveFooter: "25 folders · 13 Google Docs · Use \"Open\" on any item to go straight to it",
     openLink: "Open ↗",
     // users tab
@@ -451,8 +449,6 @@ export const STR = {
     roleNamesPl: { admin: "Admins", mentor: "Mentors", participant: "Participants", observer: "Observers" }
   },
   fr: {
-    eyebrow: "Cohorte 1, plan de croissance stratégique 2026",
-    cohort: "Cohorte 1, 2026",
     logout: "Déconnexion",
     nav: { dashboard: "Tableau de bord", curriculum: "Programme", study: "Guide d'étude", development: "Développement personnel", coach: "Coach IA", assessment: "Profil de leadership", catalogue: "Cours en ligne", resources: "Ressources", drive: "Drive", users: "Utilisateurs" },
     navGroups: { programme: "Programme", growth: "Développement", library: "Bibliothèque", admin: "Administration" },
@@ -765,7 +761,7 @@ export const STR = {
       org: "Organisations", orgText: "À partir de {n} apprenants, chaque place coûte {p} du prix du cours, facturée à votre organisation.", schol: "Bourses", scholText: "{n} places gratuites par cohorte pour les participants qui ne peuvent pas payer. Adressez-vous à l'équipe du programme.",
       access: "Demander l'accès", accessSubject: "Demande d'accès à un cours", accessNoEmail: "Pour obtenir l'accès, adressez-vous à la coordination de votre programme ou à un administrateur du portail.",
       lockedTitle: "Ce cours fait partie du catalogue payant", lockedText: "La première leçon est en accès libre. Le cours complet, avec son quiz, son vocabulaire, ses exercices et ses vidéos, coûte {price}.", lockedBundle: "Également dans le forfait {b} : {price} pour {n} cours.", seeCatalogue: "Voir tous les cours",
-      accessField: "Accès complet aux cours", accessHelp: "Donne à ce compte tous les cours payants. Les administrateurs et les mentors ont toujours un accès complet.", accessFull: "Accès complet aux cours", accessFree: "Cours gratuits et aperçus uniquement", accessLabel: "Accès aux cours"
+      sample: "Voir un exemple de certificat", sampleTitle: "Exemple de certificat de réussite", sampleName: "Nom complet de l'apprenant", print: "Imprimer ou enregistrer en PDF", close: "Fermer", sampleNote: "Ceci est un exemple. Un vrai certificat porte le nom de l'apprenant, un identifiant unique et un code QR qui ouvre sa page de vérification. Les certificats seront délivrés à l'ouverture des inscriptions en ligne.", accessField: "Accès complet aux cours", accessHelp: "Donne à ce compte tous les cours payants. Les administrateurs et les mentors ont toujours un accès complet.", accessFull: "Accès complet aux cours", accessFree: "Cours gratuits et aperçus uniquement", accessLabel: "Accès aux cours"
     },
     assess: {
       title: "Profil de leadership", sub: "Une auto-évaluation de 15 minutes sur votre façon de diriger. Vos réponses suggèrent un profil de leadership et un panier de modules personnalisé pour votre programme.",
@@ -874,7 +870,7 @@ export const STR = {
       sub: "Documents et sites publics à utiliser dans vos discours, notes et lectures. Aucune connexion requise.",
       note: "Liens vérifiés le 5 novembre 2026. La plupart des documents sont en anglais ; vérifiez si chaque site propose une version française."
     },
-    driveRoot: "Cohorte 1 – Plan de croissance stratégique 2026", openRoot: "Ouvrir le dossier racine ↗",
+    driveRoot: "Plan de croissance stratégique", openRoot: "Ouvrir le dossier racine ↗",
     driveFooter: "25 dossiers · 13 Google Docs · Utilisez « Ouvrir » sur un élément pour y accéder directement",
     openLink: "Ouvrir ↗",
     adminRequired: "Accès administrateur requis",
