@@ -45,7 +45,7 @@ export const LIBRARY = [
       { t: "Think Fast, Talk Smart: The Podcast", by: "Stanford Graduate School of Business", u: "https://www.gsb.stanford.edu/business-podcasts/think-fast-talk-smart-podcast", d: { en: "Short episodes on everyday communication.", fr: "De courts épisodes sur la communication au quotidien." } },
       { t: "Toastmasters education programmes", by: "Toastmasters International", u: "https://www.toastmasters.org/education", d: { en: "Structured speaking practice in clubs worldwide.", fr: "Une pratique structurée de la parole dans des clubs du monde entier." } },
       { t: "Program on Negotiation", by: "Harvard Law School", u: "https://www.pon.harvard.edu/", d: { en: "Free articles on negotiation and mediation.", fr: "Articles gratuits sur la négociation et la médiation." } },
-      { t: "Google re:Work", by: "Google", u: "https://rework.withgoogle.com/", d: { en: "Guides on teams and managers, with practical tools.", fr: "Guides sur les équipes et les managers, avec des outils pratiques." } },
+      { t: "Google re:Work", by: "Google", u: "https://rework.withgoogle.com/", d: { en: "Guides on teams and managers, with practical tools.", fr: "Guides sur les équipes et leur encadrement, avec des outils pratiques." } },
       { t: "Time to Think", by: "Nancy Kline", u: "https://www.timetothink.com/", d: { en: "The Thinking Environment and its ten components.", fr: "L'environnement de pensée et ses dix composantes." } }
     ]
   },

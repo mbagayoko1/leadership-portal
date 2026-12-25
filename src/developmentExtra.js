@@ -21,10 +21,10 @@ export const EXTRA = {
         "Set goals for who they will make you become, not only for what you will get."
       ],
       fr: [
-        "La réussite, ce sont quelques disciplines simples pratiquées chaque jour ; l'échec, quelques erreurs de jugement répétées chaque jour.",
-        "Pour que les choses changent, il faut changer soi-même : de meilleurs résultats suivent une meilleure version de vous.",
-        "La vie a ses saisons : semer au printemps, protéger l'été, récolter à l'automne et apprendre de l'hiver.",
-        "Apprenez de l'expérience des autres autant que de la vôtre : c'est le professeur le moins coûteux.",
+        "La réussite, ce sont quelques disciplines simples pratiquées chaque jour ; l'échec, quelques erreurs de jugement répétées chaque jour.",
+        "Pour que les choses changent, il faut changer soi-même : de meilleurs résultats suivent une meilleure version de vous.",
+        "La vie a ses saisons : semer au printemps, protéger l'été, récolter à l'automne et apprendre de l'hiver.",
+        "Apprenez de l'expérience des autres autant que de la vôtre : c'est le professeur le moins coûteux.",
         "Fixez-vous des objectifs pour la personne qu'ils feront de vous, pas seulement pour ce qu'ils vous apporteront."
       ]
     }
@@ -44,10 +44,10 @@ export const EXTRA = {
         "Turn travel and waiting time into learning time with books and recordings."
       ],
       fr: [
-        "Fixez-vous des objectifs équilibrés : carrière, famille, santé, finances, esprit, vie spirituelle et relations.",
+        "Fixez-vous des objectifs équilibrés : carrière, famille, santé, finances, esprit, vie spirituelle et relations.",
         "L'honnêteté, le caractère et l'intégrité sont les fondations d'une réussite durable.",
-        "Un échec est un événement, pas une personne : quelque chose qui est arrivé, pas ce que vous êtes.",
-        "La gratitude change ce que l'on remarque ; une attitude reconnaissante ouvre la porte aux occasions.",
+        "Un échec est un événement, pas une personne : quelque chose qui est arrivé, pas ce que vous êtes.",
+        "La gratitude change ce que l'on remarque ; une attitude reconnaissante ouvre la porte aux occasions.",
         "Transformez les trajets et les temps d'attente en temps d'apprentissage, avec des livres et des enregistrements."
       ]
     }
@@ -67,10 +67,10 @@ export const EXTRA = {
       ],
       fr: [
         "Aidez les autres à réaliser leurs rêves, et vous trouverez le chemin des vôtres.",
-        "Dites « C'est possible » et agissez en conséquence : la conviction doit se voir dans vos actes.",
-        "Ayez faim : la détermination, plus que les circonstances, distingue ceux qui abandonnent de ceux qui persistent.",
-        "Protégez votre rêve des personnes et des lieux qui vous épuisent : votre environnement le nourrit ou l'affame.",
-        "Racontez votre propre histoire : l'épreuve que vous avez traversée rend votre message crédible."
+        "Dites « C'est possible » et agissez en conséquence : la conviction doit se voir dans vos actes.",
+        "Ayez faim : la détermination, plus que les circonstances, distingue ceux qui abandonnent de ceux qui persistent.",
+        "Protégez votre rêve des personnes et des lieux qui vous épuisent : votre environnement le nourrit ou l'affame.",
+        "Racontez votre propre histoire : l'épreuve que vous avez traversée rend votre message crédible."
       ]
     }
   },
@@ -89,11 +89,11 @@ export const EXTRA = {
         "Start each day by writing down what you are grateful for."
       ],
       fr: [
-        "Les habitudes de pensée acquises depuis l'enfance, ce qu'il appelait votre « paradigme », dirigent automatiquement l'essentiel de votre comportement.",
-        "Étudiez un grand livre en profondeur et à plusieurs reprises ; il a lu Think and Grow Rich pendant des décennies.",
-        "Décidez d'abord, cherchez le comment ensuite : attendre d'avoir tout le plan bloque la plupart des objectifs dès le départ.",
-        "Trouvez un mentor qui a fait ce que vous voulez faire ; il attribuait son propre tournant à l'un d'eux.",
-        "Entraînez vos « facultés supérieures » : imagination, volonté, raison, intuition, perception et mémoire.",
+        "Les habitudes de pensée acquises depuis l'enfance, ce qu'il appelait votre « paradigme », dirigent automatiquement l'essentiel de votre comportement.",
+        "Étudiez un grand livre en profondeur et à plusieurs reprises ; il a lu Think and Grow Rich pendant des décennies.",
+        "Décidez d'abord, cherchez le comment ensuite : attendre d'avoir tout le plan bloque la plupart des objectifs dès le départ.",
+        "Trouvez un mentor qui a fait ce que vous voulez faire ; il attribuait son propre tournant à l'un d'eux.",
+        "Entraînez vos « facultés supérieures » : imagination, volonté, raison, intuition, perception et mémoire.",
         "Commencez chaque journée en écrivant ce pour quoi vous êtes reconnaissant."
       ]
     }
@@ -112,11 +112,11 @@ export const EXTRA = {
         "Behaviour follows pain and pleasure: link real pain to the old habit and real pleasure to the new one."
       ],
       fr: [
-        "Planifiez avec la méthode RPM : clarifiez le Résultat voulu, votre raison (Purpose), puis un plan d'action massif.",
+        "Planifiez avec la méthode RPM : clarifiez le Résultat voulu, votre raison (Purpose), puis un plan d'action massif.",
         "Changez les mots que vous employez sur votre situation, et vous changez ce que vous ressentez.",
-        "Prenez modèle : trouvez quelqu'un qui obtient déjà le résultat voulu et étudiez précisément ce qu'il fait.",
-        "Le progrès, c'est le bonheur : on se sent le plus vivant quand on grandit.",
-        "Le comportement suit la douleur et le plaisir : associez une vraie douleur à l'ancienne habitude et un vrai plaisir à la nouvelle."
+        "Prenez modèle : trouvez quelqu'un qui obtient déjà le résultat voulu et étudiez précisément ce qu'il fait.",
+        "Le progrès, c'est le bonheur : on se sent le plus vivant quand on grandit.",
+        "Le comportement suit la douleur et le plaisir : associez une vraie douleur à l'ancienne habitude et un vrai plaisir à la nouvelle."
       ]
     }
   },
@@ -135,11 +135,11 @@ export const EXTRA = {
         "Societies and organisations emerging from dependence need leaders who move from a follower's mindset to an owner's."
       ],
       fr: [
-        "Chacun porte un don dont le monde a besoin ; diriger, c'est servir les autres avec ce don.",
+        "Chacun porte un don dont le monde a besoin ; diriger, c'est servir les autres avec ce don.",
         "Le leadership est un esprit et une attitude avant d'être une fonction, et il commence par la façon dont on se voit.",
-        "Votre don peut vous mener là où votre caractère ne saura pas vous maintenir : bâtissez le caractère en même temps que les compétences.",
+        "Votre don peut vous mener là où votre caractère ne saura pas vous maintenir : bâtissez le caractère en même temps que les compétences.",
         "Écrivez la vision et partagez-la pour que d'autres puissent la porter avec vous.",
-        "N'emportez pas votre potentiel dans la tombe : utilisez vos idées et vos dons dès maintenant.",
+        "N'emportez pas votre potentiel dans la tombe : utilisez vos idées et vos dons dès maintenant.",
         "Les sociétés et organisations qui sortent de la dépendance ont besoin de leaders qui passent d'une mentalité de suiveur à une mentalité de propriétaire."
       ]
     }
@@ -156,9 +156,9 @@ export const EXTRA = {
       fr: [
         "Décidez ce que vous voulez faire ressentir avant de parler, et laissez cette intention guider votre ton.",
         "Mettez en valeur les mots clés en changeant de hauteur ou en marquant une pause juste avant.",
-        "Ralentissez aux moments importants : la vitesse trahit la nervosité, un rythme posé montre la maîtrise.",
+        "Ralentissez aux moments importants : la vitesse trahit la nervosité, un rythme posé montre la maîtrise.",
         "Faites des gestes ouverts et utiles qui accompagnent vos mots, puis laissez vos mains au repos.",
-        "Faites de chaque conversation un entraînement : de petites répétitions quotidiennes renforcent l'aisance en public."
+        "Faites de chaque conversation un entraînement : de petites répétitions quotidiennes renforcent l'aisance en public."
       ]
     }
   },
@@ -177,12 +177,12 @@ export const EXTRA = {
         "Trust matters as much as performance: a high performer whom no one trusts damages a team."
       ],
       fr: [
-        "Le Cercle d'or : communiquez de l'intérieur vers l'extérieur, le pourquoi d'abord, puis le comment, puis le quoi.",
-        "Les leaders mangent en dernier : ils renoncent à leur confort pour que leur équipe soit en sécurité.",
-        "Jouez le jeu infini : il n'y a pas de victoire finale au travail, visez à continuer de jouer pour une juste cause.",
+        "Le Cercle d'or : communiquez de l'intérieur vers l'extérieur, le pourquoi d'abord, puis le comment, puis le quoi.",
+        "Les leaders mangent en dernier : ils renoncent à leur confort pour que leur équipe soit en sécurité.",
+        "Jouez le jeu infini : il n'y a pas de victoire finale au travail, visez à continuer de jouer pour une juste cause.",
         "Trouvez un rival digne, quelqu'un dont les forces révèlent où vous devez progresser.",
         "Trouvez votre pourquoi en revisitant les moments où vous vous êtes senti le plus épanoui au travail.",
-        "La confiance compte autant que la performance : un très bon élément à qui personne ne fait confiance abîme l'équipe."
+        "La confiance compte autant que la performance : un très bon élément à qui personne ne fait confiance abîme l'équipe."
       ]
     }
   },
@@ -201,12 +201,12 @@ export const EXTRA = {
         "Character comes before technique: lasting effectiveness rests on principles, not personality tricks."
       ],
       fr: [
-        "Commencez avec la fin en tête : écrivez un énoncé de mission personnelle et laissez-le guider vos choix.",
-        "Créez des synergies : les différences, traitées avec respect, donnent de meilleures réponses que chaque camp seul.",
-        "Aiguisez la scie : renouvelez régulièrement le corps, l'esprit, le cœur et l'âme.",
-        "La confiance fonctionne comme un compte en banque émotionnel : promesses tenues et courtoisie sont des dépôts, promesses rompues des retraits.",
-        "Consacrez plus de temps à l'important non urgent : planification, relations, prévention.",
-        "Le caractère avant la technique : l'efficacité durable repose sur des principes, pas sur des astuces de personnalité."
+        "Commencez avec la fin en tête : écrivez un énoncé de mission personnelle et laissez-le guider vos choix.",
+        "Créez des synergies : les différences, traitées avec respect, donnent de meilleures réponses que chaque camp seul.",
+        "Aiguisez la scie : renouvelez régulièrement le corps, l'esprit, le cœur et l'âme.",
+        "La confiance fonctionne comme un compte en banque émotionnel : promesses tenues et courtoisie sont des dépôts, promesses rompues des retraits.",
+        "Consacrez plus de temps à l'important non urgent : planification, relations, prévention.",
+        "Le caractère avant la technique : l'efficacité durable repose sur des principes, pas sur des astuces de personnalité."
       ]
     }
   },
@@ -225,12 +225,12 @@ export const EXTRA = {
         "The Law of Process: leadership develops daily, not in a day."
       ],
       fr: [
-        "La loi du couvercle : l'efficacité d'une équipe est plafonnée par la capacité de son leader.",
-        "Les cinq niveaux du leadership : position, permission, production, développement des personnes, sommet.",
-        "Échouez vers l'avant : chaque erreur est une étape vers la réussite, pas un verdict final.",
-        "La loi du cercle restreint : les personnes les plus proches de vous déterminent jusqu'où vous irez.",
-        "La loi de l'addition : les leaders apportent de la valeur aux personnes en les servant.",
-        "La loi du processus : le leadership se construit chaque jour, pas en un jour."
+        "La loi du couvercle : l'efficacité d'une équipe est plafonnée par la capacité de son leader.",
+        "Les cinq niveaux du leadership : position, permission, production, développement des personnes, sommet.",
+        "Échouez vers l'avant : chaque erreur est une étape vers la réussite, pas un verdict final.",
+        "La loi du cercle restreint : les personnes les plus proches de vous déterminent jusqu'où vous irez.",
+        "La loi de l'addition : les leaders apportent de la valeur aux personnes en les servant.",
+        "La loi du processus : le leadership se construit chaque jour, pas en un jour."
       ]
     }
   },
@@ -249,13 +249,13 @@ export const EXTRA = {
         "Stop needing to win every discussion; it is among the most common habits of successful people."
       ],
       fr: [
-        "Méfiez-vous de « trop apporter » : améliorer un peu chaque idée réduit l'engagement des autres envers elle.",
-        "Évitez « non », « mais » et « cependant » en début de réponse : ils disent à l'autre qu'il a tort.",
+        "Méfiez-vous de « trop apporter » : améliorer un peu chaque idée réduit l'engagement des autres envers elle.",
+        "Évitez « non », « mais » et « cependant » en début de réponse : ils disent à l'autre qu'il a tort.",
         "Excusez-vous pour le comportement, annoncez que vous allez changer et demandez de l'aide.",
-        "Faites un suivi : demandez régulièrement aux mêmes collègues si vous progressez, car ce sont eux qui jugent votre changement.",
-        "Chaque soir, notez-vous sur quelques questions du type « Ai-je fait de mon mieux pour… ».",
-        "Votre environnement déclenche vos comportements : anticipez les situations qui font ressortir vos pires habitudes.",
-        "Cessez de vouloir gagner chaque discussion : c'est l'une des habitudes les plus courantes chez les personnes qui réussissent."
+        "Faites un suivi : demandez régulièrement aux mêmes collègues si vous progressez, car ce sont eux qui jugent votre changement.",
+        "Chaque soir, notez-vous sur quelques questions du type « Ai-je fait de mon mieux pour… ».",
+        "Votre environnement déclenche vos comportements : anticipez les situations qui font ressortir vos pires habitudes.",
+        "Cessez de vouloir gagner chaque discussion : c'est l'une des habitudes les plus courantes chez les personnes qui réussissent."
       ]
     }
   },
@@ -275,11 +275,11 @@ export const EXTRA = {
         "Keep a journal to process the day and capture what it taught you."
       ],
       fr: [
-        "La formule 20/20/20 : dans votre première heure, bougez 20 minutes, réfléchissez 20 minutes et apprenez 20 minutes.",
-        "La haute performance alterne travail intense et vraie récupération : le repos fait partie du travail.",
-        "Protégez vos meilleures heures des distractions : éloignez les écrans pendant le travail de fond.",
+        "La formule 20/20/20 : dans votre première heure, bougez 20 minutes, réfléchissez 20 minutes et apprenez 20 minutes.",
+        "La haute performance alterne travail intense et vraie récupération : le repos fait partie du travail.",
+        "Protégez vos meilleures heures des distractions : éloignez les écrans pendant le travail de fond.",
         "De petites améliorations quotidiennes, répétées dans le temps, produisent des résultats remarquables.",
-        "Diriger sans titre se voit dans cinq qualités : innovation, maîtrise, authenticité, courage et éthique.",
+        "Diriger sans titre se voit dans cinq qualités : innovation, maîtrise, authenticité, courage et éthique.",
         "Plus vos relations sont profondes, plus votre leadership est fort.",
         "Tenez un journal pour digérer la journée et en retenir les leçons."
       ]
@@ -301,13 +301,13 @@ export const EXTRA = {
         "You will rarely feel like it; act anyway, because motivation follows action."
       ],
       fr: [
-        "Le trac et l'excitation se ressentent de la même façon : dites-vous « Je suis enthousiaste » avant de parler.",
-        "Commencez la journée par un encouragement plutôt qu'une critique : son « High 5 Habit », c'est se taper dans la main face au miroir.",
-        "« Laissez-les » : cessez de vouloir contrôler les choix des autres adultes, puis décidez de votre propre réponse (« et moi, je… »).",
+        "Le trac et l'excitation se ressentent de la même façon : dites-vous « Je suis enthousiaste » avant de parler.",
+        "Commencez la journée par un encouragement plutôt qu'une critique : son « High 5 Habit », c'est se taper dans la main face au miroir.",
+        "« Laissez-les » : cessez de vouloir contrôler les choix des autres adultes, puis décidez de votre propre réponse (« et moi, je… »).",
         "Découpez les grands changements en actions assez petites pour être lancées en cinq secondes.",
         "Interrompez une spirale d'inquiétude par une action délibérée ou une nouvelle pensée.",
         "Préparez-vous la veille pour que la matinée commence avec des décisions déjà prises.",
-        "Vous en aurez rarement envie : agissez quand même, car la motivation suit l'action."
+        "Vous en aurez rarement envie : agissez quand même, car la motivation suit l'action."
       ]
     }
   },
@@ -326,12 +326,12 @@ export const EXTRA = {
         "Speak your truth with respect; honest, appropriate communication beats careful silence."
       ],
       fr: [
-        "Une carrière est une structure d'escalade, pas une échelle : un pas de côté peut mener plus haut.",
-        "Ne demandez pas à une quasi-inconnue d'être votre mentore ; faites un excellent travail et demandez des conseils précis, le mentorat suivra.",
-        "Pour les hommes, réussite et sympathie vont souvent ensemble ; pour les femmes, elles s'opposent souvent. Nommez ce biais quand vous le voyez.",
+        "Une carrière est une structure d'escalade, pas une échelle : un pas de côté peut mener plus haut.",
+        "Ne demandez pas à une quasi-inconnue d'être votre mentore ; faites un excellent travail et demandez des conseils précis, le mentorat suivra.",
+        "Pour les hommes, réussite et sympathie vont souvent ensemble ; pour les femmes, elles s'opposent souvent. Nommez ce biais quand vous le voyez.",
         "De petits cercles de pairs qui se réunissent régulièrement aident leurs membres à grandir et à tenir leurs engagements.",
         "Après une perte, on se relève plus vite en voyant que tout n'est pas de sa faute, pas partout et pas pour toujours (Option B, avec Adam Grant).",
-        "Dites votre vérité avec respect : une communication honnête et appropriée vaut mieux qu'un silence prudent."
+        "Dites votre vérité avec respect : une communication honnête et appropriée vaut mieux qu'un silence prudent."
       ]
     }
   },
@@ -359,13 +359,13 @@ export const EXTRA = {
         "Keep learning, formally or informally; education changed the course of his life."
       ],
       fr: [
-        "Vous vous le devez : votre futur vous compte sur ce que vous faites aujourd'hui.",
-        "Vos circonstances expliquent d'où vous partez, pas où vous arrivez ; il est passé de la rue à un doctorat.",
-        "Travaillez votre art quand personne ne regarde : la préparation se voit dans la performance.",
-        "Gardez votre pourquoi sous les yeux : les raisons vous portent les jours où l'envie manque.",
-        "Commencez la semaine avec une intention : voyez le lundi comme une occasion, pas un fardeau.",
+        "Vous vous le devez : votre futur vous compte sur ce que vous faites aujourd'hui.",
+        "Vos circonstances expliquent d'où vous partez, pas où vous arrivez ; il est passé de la rue à un doctorat.",
+        "Travaillez votre art quand personne ne regarde : la préparation se voit dans la performance.",
+        "Gardez votre pourquoi sous les yeux : les raisons vous portent les jours où l'envie manque.",
+        "Commencez la semaine avec une intention : voyez le lundi comme une occasion, pas un fardeau.",
         "Grandir, c'est renoncer à des habitudes confortables pour la personne que vous voulez devenir.",
-        "Continuez d'apprendre, de façon formelle ou non : l'éducation a changé le cours de sa vie."
+        "Continuez d'apprendre, de façon formelle ou non : l'éducation a changé le cours de sa vie."
       ]
     }
   },
@@ -385,13 +385,13 @@ export const EXTRA = {
         "Always be a student: keep a mentor, peers who challenge you, and someone to teach."
       ],
       fr: [
-        "Affrontez les obstacles en trois temps : les voir clairement, agir, et accepter ce qui ne peut être changé.",
-        "L'ego est l'ennemi à chaque étape : quand on aspire, quand on réussit et quand on échoue.",
-        "La stratégie de la toile : aidez ceux au-dessus de vous à réussir, et vous apprendrez en gagnant leur confiance.",
+        "Affrontez les obstacles en trois temps : les voir clairement, agir, et accepter ce qui ne peut être changé.",
+        "L'ego est l'ennemi à chaque étape : quand on aspire, quand on réussit et quand on échoue.",
+        "La stratégie de la toile : aidez ceux au-dessus de vous à réussir, et vous apprendrez en gagnant leur confiance.",
         "Prenez du temps pour le calme, la réflexion loin des actualités et du bruit.",
         "Se souvenir que la vie est courte (memento mori) clarifie les priorités.",
-        "Aimez votre destin (amor fati) : acceptez ce qui arrive, puis tirez-en le meilleur.",
-        "Restez toujours élève : gardez un mentor, des pairs qui vous challengent et quelqu'un à qui transmettre."
+        "Aimez votre destin (amor fati) : acceptez ce qui arrive, puis tirez-en le meilleur.",
+        "Restez toujours élève : gardez un mentor, des pairs qui vous challengent et quelqu'un à qui transmettre."
       ]
     }
   },
@@ -410,13 +410,13 @@ export const EXTRA = {
         "Rumble: stay in honest, curious conversations about hard topics instead of avoiding them."
       ],
       fr: [
-        "La confiance repose sur sept comportements (BRAVING) : limites, fiabilité, responsabilité, discrétion, intégrité, non-jugement et générosité.",
-        "Dites « L'histoire que je me raconte, c'est… » pour partager votre hypothèse et permettre aux autres de la corriger.",
-        "L'empathie relie ; la compassion distante sépare. Ressentez avec les gens au lieu de vous précipiter pour réparer ou juger.",
+        "La confiance repose sur sept comportements (BRAVING) : limites, fiabilité, responsabilité, discrétion, intégrité, non-jugement et générosité.",
+        "Dites « L'histoire que je me raconte, c'est… » pour partager votre hypothèse et permettre aux autres de la corriger.",
+        "L'empathie relie ; la compassion distante sépare. Ressentez avec les gens au lieu de vous précipiter pour réparer ou juger.",
         "Nommez vos deux valeurs essentielles et confrontez-y vos décisions difficiles.",
-        "Le leadership blindé (perfectionnisme, cynisme, contrôle) bloque le courage ; le leadership audacieux le remplace par la curiosité.",
-        "Décrivez le « fini » : précisez à quoi ressemble le travail achevé avant de commencer.",
-        "Engagez le dialogue : restez dans des conversations honnêtes et curieuses sur les sujets difficiles au lieu de les éviter."
+        "Le leadership blindé (perfectionnisme, cynisme, contrôle) bloque le courage ; le leadership audacieux le remplace par la curiosité.",
+        "Décrivez le « fini » : précisez à quoi ressemble le travail achevé avant de commencer.",
+        "Engagez le dialogue : restez dans des conversations honnêtes et curieuses sur les sujets difficiles au lieu de les éviter."
       ]
     }
   },
@@ -432,11 +432,11 @@ export const EXTRA = {
         "Knowing that the brain strengthens with practice helps people persist, though measured effects are modest."
       ],
       fr: [
-        "Chacun mêle état d'esprit fixe et de croissance : repérez vos déclencheurs, comme un échec, une critique ou la réussite d'un pair.",
-        "Recherchez les défis : c'est dans les tâches difficiles que l'on apprend.",
+        "Chacun mêle état d'esprit fixe et de croissance : repérez vos déclencheurs, comme un échec, une critique ou la réussite d'un pair.",
+        "Recherchez les défis : c'est dans les tâches difficiles que l'on apprend.",
         "Voyez la critique comme une information pour progresser, non comme un verdict sur vous.",
         "Laissez la réussite des autres vous instruire et vous inspirer plutôt que vous menacer.",
-        "L'effort seul ne suffit pas : associez-le à de nouvelles stratégies et à la demande d'aide.",
+        "L'effort seul ne suffit pas : associez-le à de nouvelles stratégies et à la demande d'aide.",
         "Les organisations qui récompensent l'apprentissage, et pas seulement les talents vedettes, voient plus de collaboration et d'innovation.",
         "Savoir que le cerveau se renforce par la pratique aide à persévérer, même si les effets mesurés restent modestes."
       ]
@@ -457,13 +457,13 @@ export const EXTRA = {
         "Interest comes before passion: explore first, then develop and deepen what draws you."
       ],
       fr: [
-        "Organisez vos objectifs en hiérarchie : les tâches quotidiennes servent des objectifs intermédiaires, qui servent un but supérieur.",
-        "La persévérance passionnée s'appuie sur quatre atouts : l'intérêt, la pratique, le sens et l'espoir.",
+        "Organisez vos objectifs en hiérarchie : les tâches quotidiennes servent des objectifs intermédiaires, qui servent un but supérieur.",
+        "La persévérance passionnée s'appuie sur quatre atouts : l'intérêt, la pratique, le sens et l'espoir.",
         "La pratique délibérée, c'est un objectif ambitieux, une concentration totale, un retour immédiat, puis la répétition avec réflexion.",
-        "L'effort compte double : le talent multiplié par l'effort donne la compétence, et la compétence multipliée par l'effort donne la réussite.",
-        "La règle de la chose difficile : faites quelque chose qui exige une pratique délibérée, et n'abandonnez pas en cours de saison.",
-        "La persévérance se développe de l'extérieur : appartenir à un groupe exigeant et bienveillant aide.",
-        "L'intérêt précède la passion : explorez d'abord, puis développez et approfondissez ce qui vous attire."
+        "L'effort compte double : le talent multiplié par l'effort donne la compétence, et la compétence multipliée par l'effort donne la réussite.",
+        "La règle de la chose difficile : faites quelque chose qui exige une pratique délibérée, et n'abandonnez pas en cours de saison.",
+        "La persévérance se développe de l'extérieur : appartenir à un groupe exigeant et bienveillant aide.",
+        "L'intérêt précède la passion : explorez d'abord, puis développez et approfondissez ce qui vous attire."
       ]
     }
   },
@@ -482,13 +482,13 @@ export const EXTRA = {
         "Ask for advice rather than feedback; people give more specific, forward-looking input."
       ],
       fr: [
-        "Pensez comme un scientifique, pas comme un prédicateur, un procureur ou un politicien : traitez vos opinions comme des hypothèses à tester.",
+        "Pensez comme un scientifique, pas comme un prédicateur, un procureur ou un politicien : traitez vos opinions comme des hypothèses à tester.",
         "Constituez un réseau de contradicteurs à qui vous faites confiance pour vous dire quand vous avez tort.",
-        "Rendez des services de cinq minutes : de petites aides qui vous coûtent peu et comptent beaucoup pour les autres.",
+        "Rendez des services de cinq minutes : de petites aides qui vous coûtent peu et comptent beaucoup pour les autres.",
         "Un peu de procrastination peut favoriser l'originalité, car la pause laisse mûrir les idées.",
         "Les qualités de caractère comme la proactivité, la discipline et la générosité comptent plus pour progresser que le point de départ.",
         "Les cultures d'apprentissage associent sécurité psychologique et responsabilité.",
-        "Demandez des conseils plutôt qu'un retour : les gens donnent des avis plus précis et tournés vers l'avenir."
+        "Demandez des conseils plutôt qu'un retour : les gens donnent des avis plus précis et tournés vers l'avenir."
       ]
     }
   },
@@ -500,9 +500,9 @@ export const EXTRA = {
         "Ethics is the dividing line: capable leaders without ethics have done great harm, and capable leaders with ethics transform societies."
       ],
       fr: [
-        "L'Afrique aura besoin de millions de leaders éthiques dans les décennies à venir : le développement du leadership doit se faire à grande échelle.",
+        "L'Afrique aura besoin de millions de leaders éthiques dans les décennies à venir : le développement du leadership doit se faire à grande échelle.",
         "On apprend le plus vite à diriger par de vraies missions et de vrais projets, pas seulement par des cours.",
-        "L'éthique fait la différence : des leaders compétents sans éthique ont fait beaucoup de mal, des leaders compétents et éthiques transforment les sociétés."
+        "L'éthique fait la différence : des leaders compétents sans éthique ont fait beaucoup de mal, des leaders compétents et éthiques transforment les sociétés."
       ]
     }
   },
@@ -528,8 +528,8 @@ export const EXTRA = {
         "Women's leadership and girls' education are economic policy, not charity."
       ],
       fr: [
-        "La transparence crée la confiance : publier ce que recevait chaque niveau de gouvernement a aidé à lutter contre la corruption lors des réformes au Nigeria.",
-        "Réformer comporte des risques personnels : attendez-vous à des résistances face aux intérêts établis, et entourez-vous de protections et d'alliés.",
+        "La transparence crée la confiance : publier ce que recevait chaque niveau de gouvernement a aidé à lutter contre la corruption lors des réformes au Nigeria.",
+        "Réformer comporte des risques personnels : attendez-vous à des résistances face aux intérêts établis, et entourez-vous de protections et d'alliés.",
         "Le leadership des femmes et l'éducation des filles relèvent de la politique économique, pas de la charité."
       ]
     }

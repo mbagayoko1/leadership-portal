@@ -52,7 +52,7 @@ French.
 
 ## Write, in this order
 
-1. **What this module is**: two or three sentences and three outcomes with
+1. **What this module is about**: two or three sentences and three outcomes with
    observable verbs.
 2. **Six key concepts**: register (courant, soutenu, familier); false friends;
    logical connectors; the subjunctive and tense agreement; liaisons and

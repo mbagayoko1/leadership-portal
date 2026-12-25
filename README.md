@@ -100,7 +100,16 @@ New participants can self-register via **Request Access** on the sign-in screen.
   check of the portal (automated checks, every tab in both languages, roles,
   phone width, accessibility, data, security), fixes what it finds and writes a
   dated report in `docs/`;
-  `npm run check` compares the two languages. Named origins, definitions and
+  [`prompts/translation-qa.md`](prompts/translation-qa.md) reviews every French
+  text against its English source (terminology list, automated checks, a
+  translator's review, the French screens in the browser), fixes
+  inconsistencies, adds checks and writes a dated report in `docs/`.
+  French terms and quotes follow
+  [`docs/translation-glossary.md`](docs/translation-glossary.md);
+  `npm run check` compares the two languages and blocks the glossary's
+  "avoid" terms, ordinary spaces before French punctuation, middle-dot
+  forms, mismatched placeholders, "tu" in labels and quotes translated two
+  ways. Named origins, definitions and
   real-world figures were checked against primary sources; see
   [`docs/source-check.md`](docs/source-check.md). Steps ticked off are saved per user
 - **Resources** — a searchable vocabulary glossary of every module's terms

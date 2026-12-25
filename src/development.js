@@ -28,16 +28,16 @@ const BASE = [
         "Plan each day on paper before it starts, keep a journal, and read every day."
       ],
       fr: [
-        "Travaillez davantage sur vous-même que sur votre poste : votre propre progression fixe la limite de vos résultats.",
-        "Les petites disciplines quotidiennes sont légères à porter ; le regret de les avoir négligées pèse bien plus lourd.",
-        "Ne souhaitez pas que les choses soient plus faciles ; souhaitez être meilleur, puis travaillez à le devenir.",
-        "Les personnes que vous fréquentez le plus façonnent vos exigences : choisissez-les avec soin.",
+        "Travaillez davantage sur vous-même que sur votre poste : votre propre progression fixe la limite de vos résultats.",
+        "Les petites disciplines quotidiennes sont légères à porter ; le regret de les avoir négligées pèse bien plus lourd.",
+        "Ne souhaitez pas que les choses soient plus faciles ; souhaitez être meilleur, puis travaillez à le devenir.",
+        "Les personnes que vous fréquentez le plus façonnent vos exigences : choisissez-les avec soin.",
         "Planifiez chaque journée sur papier avant qu'elle ne commence, tenez un journal et lisez chaque jour."
       ]
     },
     practice: {
       en: "End each day with five minutes of journaling: what I learned today, and what I will do better tomorrow.",
-      fr: "Terminez chaque journée par cinq minutes d'écriture : ce que j'ai appris aujourd'hui, et ce que je ferai mieux demain."
+      fr: "Terminez chaque journée par cinq minutes d'écriture : ce que j'ai appris aujourd'hui, et ce que je ferai mieux demain."
     },
     vids: [
       { t: "How to Build Discipline with Action – The Do It or Die Method", u: yt("5jzQ6QCiSh4"), by: "Jim Rohn Real Seminars" },
@@ -60,11 +60,11 @@ const BASE = [
         "You tend to act in line with how you see yourself, so build an accurate, confident self-image."
       ],
       fr: [
-        "La réussite passe par le service : aidez suffisamment d'autres personnes à atteindre leurs objectifs, et les vôtres suivront.",
-        "La motivation s'estompe : renouvelez-la chaque jour, comme vous renouvelez votre énergie par l'alimentation et le repos.",
+        "La réussite passe par le service : aidez suffisamment d'autres personnes à atteindre leurs objectifs, et les vôtres suivront.",
+        "La motivation s'estompe : renouvelez-la chaque jour, comme vous renouvelez votre énergie par l'alimentation et le repos.",
         "Jusqu'où vous irez dépend davantage de votre attitude que de votre talent.",
-        "Écrivez vos objectifs, donnez une date à chacun et découpez-le en étapes réalisables dès aujourd'hui.",
-        "On agit généralement selon l'image qu'on a de soi : construisez une image de vous juste et confiante."
+        "Écrivez vos objectifs, donnez une date à chacun et découpez-les en étapes réalisables dès aujourd'hui.",
+        "On agit généralement selon l'image qu'on a de soi : construisez une image de vous juste et confiante."
       ]
     },
     practice: {
@@ -92,15 +92,15 @@ const BASE = [
       ],
       fr: [
         "Le regard des autres sur vos limites n'a pas à définir ce que vous pouvez accomplir.",
-        "Vous avez plus en vous que ce que vous avez utilisé jusqu'ici : commencez avant de vous sentir prêt.",
+        "Vous avez plus en vous que ce que vous avez utilisé jusqu'ici : commencez avant de vous sentir prêt.",
         "Une raison d'être plus grande que vous, et pas le seul talent, vous fait tenir face au refus.",
-        "Quand un revers vous met à terre, levez les yeux : tant que vous voyez une issue, vous pouvez vous relever.",
-        "Exercez-vous sans relâche : la maîtrise de la parole vient de la répétition, du retour et de la pratique."
+        "Quand un revers vous met à terre, levez les yeux : tant que vous voyez une issue, vous pouvez vous relever.",
+        "Exercez-vous sans relâche : la maîtrise de la parole vient de la répétition, du retour et de la pratique."
       ]
     },
     practice: {
       en: "When you hear a \"no\", write down one thing you learned from it and the date of your next attempt.",
-      fr: "Quand vous essuyez un « non », notez une chose que vous en avez apprise et la date de votre prochaine tentative."
+      fr: "Quand vous essuyez un « non », notez une chose que vous en avez apprise et la date de votre prochaine tentative."
     },
     vids: [
       { t: "You have something special, you have greatness in you. Have faith in yourself.", u: yt("7kyHl13ury0"), by: "Les Brown" },
@@ -120,8 +120,8 @@ const BASE = [
         "Choose goals that excite you and stretch you beyond what you already know how to do."
       ],
       fr: [
-        "Vos résultats découlent de vos façons habituelles de penser et d'agir : changez les habitudes, et les résultats suivront.",
-        "Les habitudes changent par la répétition : revenez chaque jour sur votre objectif et votre nouveau comportement.",
+        "Vos résultats découlent de vos façons habituelles de penser et d'agir : changez les habitudes, et les résultats suivront.",
+        "Les habitudes changent par la répétition : revenez chaque jour sur votre objectif et votre nouveau comportement.",
         "Écrivez votre objectif principal sur une carte, au présent, et lisez-la chaque jour.",
         "Choisissez des objectifs qui vous enthousiasment et vous poussent au-delà de ce que vous savez déjà faire."
       ]
@@ -154,16 +154,16 @@ const BASE = [
         "Lasting change comes from raising your standards, turning a \"should\" into a \"must\"."
       ],
       fr: [
-        "Les résultats dépendent davantage de la psychologie que de la stratégie : on sait souvent quoi faire, le plus dur est de le faire.",
-        "Six besoins guident nos comportements : certitude, variété, importance, lien, croissance et contribution. Savoir lesquels vous animent, vous et vos interlocuteurs, éclaire bien des décisions.",
-        "L'état physique façonne l'état mental : la posture, la respiration et le mouvement changent ce que vous ressentez et l'impression que vous donnez.",
-        "Les questions que vous vous posez orientent votre attention : demandez-vous « Que puis-je en apprendre ? » plutôt que « Pourquoi moi ? ».",
-        "Le changement durable vient du relèvement de vos exigences : transformer un « je devrais » en « je dois »."
+        "Les résultats dépendent davantage de la psychologie que de la stratégie : on sait souvent quoi faire, le plus dur est de le faire.",
+        "Six besoins guident nos comportements : certitude, variété, importance, lien, croissance et contribution. Savoir lesquels vous animent, vous et vos interlocuteurs, éclaire bien des décisions.",
+        "L'état physique façonne l'état mental : la posture, la respiration et le mouvement changent ce que vous ressentez et l'impression que vous donnez.",
+        "Les questions que vous vous posez orientent votre attention : demandez-vous « Que puis-je en apprendre ? » plutôt que « Pourquoi moi ? ».",
+        "Le changement durable vient du relèvement de vos exigences : transformer un « je devrais » en « je dois »."
       ]
     },
     practice: {
       en: "Before a high-stakes meeting, take two minutes: stand tall, breathe slowly, and ask what success looks like for them and for you.",
-      fr: "Avant une réunion à fort enjeu, prenez deux minutes : tenez-vous droit, respirez lentement et demandez-vous à quoi ressemble la réussite pour eux et pour vous."
+      fr: "Avant une réunion à fort enjeu, prenez deux minutes : tenez-vous droit, respirez lentement et demandez-vous à quoi ressemble la réussite pour eux et pour vous."
     },
     vids: [
       { t: "The 6 Human Needs That Drive Every Decision You Make", u: yt("6Z7rHO80y3U"), by: "Tony Robbins" },
@@ -185,10 +185,10 @@ const BASE = [
         "Leadership is only complete when it produces successors: develop the people who will carry the work after you."
       ],
       fr: [
-        "Le potentiel de leadership existe en chacun ; il se découvre et se développe, il n'est pas conféré par un poste.",
-        "La raison d'être vient en premier : savoir pourquoi vous faites votre travail oriente tout le reste.",
+        "Le potentiel de leadership existe en chacun ; il se découvre et se développe, il n'est pas conféré par un poste.",
+        "La raison d'être vient en premier : savoir pourquoi vous faites votre travail oriente tout le reste.",
         "La vision consiste à voir un avenir avant qu'il n'existe, et elle discipline les choix d'aujourd'hui.",
-        "Le leadership n'est accompli que lorsqu'il forme une relève : développez ceux qui poursuivront le travail après vous."
+        "Le leadership n'est accompli que lorsqu'il forme une relève : développez ceux qui poursuivront le travail après vous."
       ]
     },
     caution: {
@@ -217,16 +217,16 @@ const BASE = [
         "You can be warm and authoritative at once, and speak as an equal to people more senior than you."
       ],
       fr: [
-        "Votre façon de parler influence le jugement porté sur vos idées : variez le débit, le volume, la hauteur et les pauses.",
-        "Remplacez les tics de langage par une courte pause : le silence se lit comme de l'assurance.",
-        "Enregistrez-vous et réécoutez-vous : on ne corrige pas ce qu'on n'a pas entendu.",
+        "Votre façon de parler influence le jugement porté sur vos idées : variez le débit, le volume, la hauteur et les pauses.",
+        "Remplacez les tics de langage par une courte pause : le silence se lit comme de l'assurance.",
+        "Enregistrez-vous et réécoutez-vous : on ne corrige pas ce qu'on n'a pas entendu.",
         "Lisez à voix haute avec une expression exagérée pour élargir votre registre, puis revenez au naturel.",
         "On peut être à la fois chaleureux et ferme, et parler d'égal à égal avec des personnes plus haut placées."
       ]
     },
     practice: {
       en: "Read one paragraph aloud each day: once flat, once with deliberate changes in pace, volume and pauses. Record both, or speak it to the AI Coach for pace and filler feedback.",
-      fr: "Lisez un paragraphe à voix haute chaque jour : une fois de façon monotone, une fois en variant délibérément le débit, le volume et les pauses. Enregistrez les deux, ou dites-le au Coach IA pour un retour sur le débit et les tics de langage."
+      fr: "Lisez un paragraphe à voix haute chaque jour : une fois de façon monotone, une fois en variant délibérément le débit, le volume et les pauses. Enregistrez les deux, ou dites-le au Coach IA pour un retour sur le débit et les tics de langage."
     },
     vids: [
       { t: "The Guide To Talk To Anyone (Regardless of Their Seniority)", u: yt("6JFOQrSrPy4"), by: "Vinh Giang" },
@@ -250,10 +250,10 @@ const BASE = [
         "Play the long game: build trust and capacity, not only this quarter's results."
       ],
       fr: [
-        "Commencez par le pourquoi : on adhère à une raison d'être avant d'adhérer à un plan.",
-        "Les leaders créent la sécurité : quand les gens se sentent protégés par leur leader, ils coopèrent et prennent des risques pour la mission.",
-        "Déléguez des résultats plutôt que de microgérer des tâches : la confiance développe les capacités de l'équipe.",
-        "Pensez à long terme : bâtissez la confiance et les capacités, pas seulement les résultats du trimestre."
+        "Commencez par le pourquoi : on adhère à une raison d'être avant d'adhérer à un plan.",
+        "Les leaders créent la sécurité : quand les gens se sentent protégés par leur leader, ils coopèrent et prennent des risques pour la mission.",
+        "Déléguez des résultats plutôt que de microgérer des tâches : la confiance développe les capacités de l'équipe.",
+        "Pensez à long terme : bâtissez la confiance et les capacités, pas seulement les résultats du trimestre."
       ]
     },
     practice: {
@@ -280,10 +280,10 @@ const BASE = [
         "Think win-win: look for agreements that work for every party."
       ],
       fr: [
-        "Soyez proactif : investissez votre énergie dans ce que vous pouvez influencer, pas dans ce qui vous échappe.",
-        "Donnez la priorité aux priorités : planifiez les « gros cailloux » avant que les petites tâches ne remplissent la semaine.",
-        "Écoutez pour comprendre avant de chercher à être compris : votre propre message passera mieux.",
-        "Pensez gagnant-gagnant : cherchez des accords qui conviennent à toutes les parties."
+        "Soyez proactif : investissez votre énergie dans ce que vous pouvez influencer, pas dans ce qui vous échappe.",
+        "Donnez la priorité aux priorités : planifiez les « gros cailloux » avant que les petites tâches ne remplissent la semaine.",
+        "Écoutez pour comprendre avant de chercher à être compris : votre propre message passera mieux.",
+        "Pensez gagnant-gagnant : cherchez des accords qui conviennent à toutes les parties."
       ]
     },
     practice: {
@@ -310,10 +310,10 @@ const BASE = [
         "Being busy is not the same as being effective; measure yourself by results, not activity."
       ],
       fr: [
-        "Le leadership, c'est l'influence : un titre donne un point de départ, mais on vous suit pour la confiance et les résultats.",
-        "La croissance est intentionnelle : un leader progresse grâce à un plan quotidien, pas en attendant que l'expérience l'instruise.",
-        "Les bons leaders posent de bonnes questions : elles responsabilisent ceux qui vous entourent.",
-        "Être occupé n'est pas être efficace : mesurez-vous aux résultats, pas à l'activité."
+        "Le leadership, c'est l'influence : un titre donne un point de départ, mais on vous suit pour la confiance et les résultats.",
+        "La croissance est intentionnelle : un leader progresse grâce à un plan quotidien, pas en attendant que l'expérience l'instruise.",
+        "Les bons leaders posent de bonnes questions : elles responsabilisent ceux qui vous entourent.",
+        "Être occupé n'est pas être efficace : mesurez-vous aux résultats, pas à l'activité."
       ]
     },
     practice: {
@@ -339,14 +339,14 @@ const BASE = [
         "Thank people for feedback instead of defending yourself; it keeps honest input coming."
       ],
       fr: [
-        "Les habitudes qui vous ont valu une promotion peuvent vous freiner au niveau suivant : repérez celles à abandonner.",
-        "Demandez à vos collègues des idées pour l'avenir (le « feedforward ») plutôt que des critiques du passé.",
-        "Remerciez pour un retour au lieu de vous justifier : vous continuerez à recevoir des avis sincères."
+        "Les habitudes qui vous ont valu une promotion peuvent vous freiner au niveau suivant : repérez celles à abandonner.",
+        "Demandez à vos collègues des idées pour l'avenir (le « feedforward ») plutôt que des critiques du passé.",
+        "Remerciez pour un retour au lieu de vous justifier : vous continuerez à recevoir des avis sincères."
       ]
     },
     practice: {
       en: "Ask three colleagues: \"What is one thing I could do to be more effective in my role?\" Thank them, and don't argue.",
-      fr: "Demandez à trois collègues : « Quelle est la chose que je pourrais faire pour être plus efficace dans mon rôle ? » Remerciez-les, sans discuter."
+      fr: "Demandez à trois collègues : « Quelle est la chose que je pourrais faire pour être plus efficace dans mon rôle ? » Remerciez-les, sans discuter."
     },
     vids: [
       { t: "The Earned Life", u: yt("PiJb86E690c"), by: "Marshall Goldsmith" },
@@ -366,14 +366,14 @@ const BASE = [
         "Hard times build capability; treat difficulty as training rather than a verdict."
       ],
       fr: [
-        "On peut diriger sans titre : le leadership se voit dans la façon de travailler, surtout quand personne ne regarde.",
-        "Gagnez la première heure : préservez du temps tôt le matin pour l'exercice, la réflexion et l'apprentissage, avant les sollicitations de la journée.",
-        "Les périodes difficiles renforcent vos capacités : voyez l'épreuve comme un entraînement, pas comme un verdict."
+        "On peut diriger sans titre : le leadership se voit dans la façon de travailler, surtout quand personne ne regarde.",
+        "Gagnez la première heure : préservez du temps tôt le matin pour l'exercice, la réflexion et l'apprentissage, avant les sollicitations de la journée.",
+        "Les périodes difficiles renforcent vos capacités : voyez l'épreuve comme un entraînement, pas comme un verdict."
       ]
     },
     practice: {
       en: "For two weeks, start each day with 20 protected minutes of reflection or learning before opening email.",
-      fr: "Pendant deux semaines, commencez chaque journée par 20 minutes réservées à la réflexion ou à l'apprentissage, avant d'ouvrir vos e-mails."
+      fr: "Pendant deux semaines, commencez chaque journée par 20 minutes réservées à la réflexion ou à l'apprentissage, avant d'ouvrir vos courriels."
     },
     vids: [
       { t: "Leadership Is What You Do When No One Is Watching", u: yt("mBTxLq973Mk"), by: "Robin Sharma" },
@@ -393,7 +393,7 @@ const BASE = [
         "To stop being overlooked, make your contributions visible and ask clearly for what you want."
       ],
       fr: [
-        "On se sent rarement prêt : comptez 5-4-3-2-1 et agissez avant que l'hésitation ne vous en dissuade.",
+        "On se sent rarement prêt : comptez 5-4-3-2-1 et agissez avant que l'hésitation ne vous en dissuade.",
         "Concentrez-vous sur ce que vous maîtrisez et laissez aux autres la gestion de leurs réactions.",
         "Pour ne plus passer inaperçu, rendez vos contributions visibles et demandez clairement ce que vous voulez."
       ]
@@ -409,7 +409,7 @@ const BASE = [
   },
   {
     id: "sandberg", name: "Sheryl Sandberg", kind: "speaker",
-    role: { en: "US business executive and author of Lean In", fr: "Dirigeante d'entreprise américaine et autrice de En avant toutes (Lean In)" },
+    role: { en: "US business executive and author of Lean In", fr: "Dirigeante d'entreprise américaine et autrice d'En avant toutes (Lean In)" },
     theme: { en: "Women in leadership", fr: "Les femmes et le leadership" },
     channel: "https://www.ted.com/speakers/sheryl_sandberg",
     quote: { text: "Don't leave before you leave.", source: "TED talk, 2010" },
@@ -422,7 +422,7 @@ const BASE = [
       ],
       fr: [
         "Les femmes sont sous-représentées au sommet en partie à cause des préjugés, et en partie parce que beaucoup se retiennent trop tôt.",
-        "Asseyez-vous à la table : prenez une place visible et prenez la parole en réunion.",
+        "Asseyez-vous à la table : prenez une place visible et prenez la parole en réunion.",
         "Le partage des responsabilités à la maison rend possibles les carrières au travail.",
         "Continuez à saisir les occasions jusqu'au moment où vous devez réellement lever le pied."
       ]
@@ -437,7 +437,7 @@ const BASE = [
   },
   {
     id: "oprah", name: "Oprah Winfrey", kind: "speaker",
-    role: { en: "US broadcaster, producer and philanthropist; founder of the Oprah Winfrey Leadership Academy for Girls in South Africa (2007)", fr: "Animatrice, productrice et philanthrope américaine ; fondatrice de l'Oprah Winfrey Leadership Academy for Girls en Afrique du Sud (2007)" },
+    role: { en: "US broadcaster, producer and philanthropist; founder of the Oprah Winfrey Leadership Academy for Girls in South Africa (2007)", fr: "Animatrice, productrice et philanthrope américaine ; fondatrice de l'Oprah Winfrey Leadership Academy for Girls en Afrique du Sud (2007)" },
     theme: { en: "Presence, purpose and service", fr: "Présence, raison d'être et service" },
     channel: "https://www.youtube.com/@Oprah",
     quote: { text: "There is no such thing as failure. Failure is just life trying to move us in another direction.", source: "Harvard Commencement address, 2013" },
@@ -455,21 +455,21 @@ const BASE = [
         "Do the best you can in this moment; it puts you in the best place for the next one."
       ],
       fr: [
-        "Toute personne que vous rencontrez veut savoir la même chose : me vois-tu, m'entends-tu, ce que je dis compte-t-il pour toi ? Montrez-lui que oui.",
-        "L'échec est une réorientation : quand quelque chose s'effondre, demandez-vous ce qu'il cherche à vous apprendre et où il vous mène.",
-        "Tenez un journal de gratitude : elle notait cinq choses chaque jour, et cela a changé ce qu'elle remarquait.",
-        "Vérifiez votre intention avant d'agir : le pourquoi d'une action façonne ce qu'elle vous renvoie.",
+        "Toute personne que vous rencontrez veut savoir la même chose : me voyez-vous, m'entendez-vous, ce que je dis compte-t-il pour vous ? Montrez-lui que oui.",
+        "L'échec est une réorientation : quand quelque chose s'effondre, demandez-vous ce qu'il cherche à vous apprendre et où il vous mène.",
+        "Tenez un journal de gratitude : elle notait cinq choses chaque jour, et cela a changé ce qu'elle remarquait.",
+        "Vérifiez votre intention avant d'agir : le pourquoi d'une action façonne ce qu'elle vous renvoie.",
         "Utilisez votre position pour servir les personnes devant vous, pas seulement pour avancer vous-même.",
-        "Menez vos échanges comme elle : posez des questions ouvertes, écoutez pleinement et laissez le silence travailler.",
+        "Menez vos échanges comme elle : posez des questions ouvertes, écoutez pleinement et laissez le silence travailler.",
         "Entourez-vous de personnes qui vous élèvent.",
-        "Vos émotions sont un système de guidage : quand quelque chose sonne faux, arrêtez-vous pour en chercher la raison avant de continuer.",
-        "L'éducation, c'est la liberté ; la lecture l'a sortie de la pauvreté dans le Mississippi rural, et elle investit dans l'éducation des filles en Afrique.",
-        "Faites de votre mieux dans l'instant présent : c'est ce qui vous place au mieux pour l'instant suivant."
+        "Vos émotions sont un système de guidage : quand quelque chose sonne faux, arrêtez-vous pour en chercher la raison avant de continuer.",
+        "L'éducation, c'est la liberté ; la lecture l'a sortie de la pauvreté dans le Mississippi rural, et elle investit dans l'éducation des filles en Afrique.",
+        "Faites de votre mieux dans l'instant présent : c'est ce qui vous place au mieux pour l'instant suivant."
       ]
     },
     practice: {
       en: "In your next three conversations, close by reflecting back what you heard (\"What I'm hearing is…\") before you give your view, then note how the person responds.",
-      fr: "Lors de vos trois prochaines conversations, terminez en reformulant ce que vous avez entendu (« Ce que j'entends, c'est… ») avant de donner votre avis, puis notez la réaction de la personne."
+      fr: "Lors de vos trois prochaines conversations, terminez en reformulant ce que vous avez entendu (« Ce que j'entends, c'est… ») avant de donner votre avis, puis notez la réaction de la personne."
     },
     vids: [
       { t: "Oprah Winfrey Harvard Commencement speech | Harvard Commencement 2013", u: yt("GMWFieBGR7c"), by: "Harvard University" },
@@ -480,7 +480,7 @@ const BASE = [
   },
   {
     id: "ericthomas", name: "Eric Thomas", kind: "speaker",
-    role: { en: "US motivational speaker and author, known as \"ET, the Hip Hop Preacher\"", fr: "Conférencier et auteur américain, surnommé « ET, the Hip Hop Preacher »" },
+    role: { en: "US motivational speaker and author, known as \"ET, the Hip Hop Preacher\"", fr: "Conférencier et auteur américain, surnommé « ET, the Hip Hop Preacher »" },
     theme: { en: "Discipline and purpose", fr: "Discipline et raison d'être" },
     channel: "https://www.youtube.com/@etthehiphoppreacher",
     ideas: {
@@ -490,7 +490,7 @@ const BASE = [
         "If you stop growing, you start losing ground."
       ],
       fr: [
-        "Le talent ne suffit pas : c'est la discipline qui transforme le potentiel en résultats.",
+        "Le talent ne suffit pas : c'est la discipline qui transforme le potentiel en résultats.",
         "Votre raison d'être doit vous dépasser pour vous faire tenir quand cela devient difficile.",
         "Si vous cessez de progresser, vous commencez à reculer."
       ]
@@ -519,13 +519,13 @@ const BASE = [
       ],
       fr: [
         "Distinguez ce qui dépend de vous (vos jugements et vos actes) de ce qui n'en dépend pas, et n'investissez votre énergie que dans le premier.",
-        "Un obstacle peut devenir le chemin : demandez-vous ce que cette difficulté rend possible.",
-        "Lisez avec intention et prenez des notes : quelques livres lus en profondeur valent mieux que beaucoup survolés."
+        "Un obstacle peut devenir le chemin : demandez-vous ce que cette difficulté rend possible.",
+        "Lisez avec intention et prenez des notes : quelques livres lus en profondeur valent mieux que beaucoup survolés."
       ]
     },
     practice: {
       en: "When something goes wrong, write two lists: what I control, and what I don't. Act only on the first.",
-      fr: "Quand quelque chose tourne mal, écrivez deux listes : ce qui dépend de moi, et ce qui n'en dépend pas. N'agissez que sur la première."
+      fr: "Quand quelque chose tourne mal, écrivez deux listes : ce qui dépend de moi, et ce qui n'en dépend pas. N'agissez que sur la première."
     },
     vids: [
       { t: "10 Stoic Lessons It Took Me 10 Years to Understand", u: yt("EF3R5tkxrwo"), by: "Daily Stoic" },
@@ -535,7 +535,7 @@ const BASE = [
   },
   {
     id: "brene", name: "Brené Brown", kind: "research",
-    role: { en: "US research professor studying courage, vulnerability and shame; author of Dare to Lead", fr: "Chercheuse américaine spécialiste du courage, de la vulnérabilité et de la honte ; autrice de Dare to Lead" },
+    role: { en: "US research professor studying courage, vulnerability and shame; author of Dare to Lead", fr: "Chercheuse américaine spécialiste du courage, de la vulnérabilité et de la honte ; autrice de Dare to Lead" },
     theme: { en: "Courage and vulnerability", fr: "Courage et vulnérabilité" },
     channel: "https://www.ted.com/speakers/brene_brown",
     quote: { text: "Vulnerability is the birthplace of innovation, creativity and change.", source: "TED talk Listening to shame, 2012" },
@@ -546,14 +546,14 @@ const BASE = [
         "Shame and fear that go unspoken drive defensive behaviour in teams; naming them reduces their power."
       ],
       fr: [
-        "La vulnérabilité n'est pas une faiblesse : s'engager quand l'issue est incertaine, c'est là que naissent la confiance et l'innovation.",
-        "La clarté est une forme de bienveillance : un retour flou et des attentes non dites font plus de mal qu'une franchise respectueuse.",
-        "La honte et la peur non exprimées entraînent des comportements défensifs dans les équipes ; les nommer réduit leur emprise."
+        "La vulnérabilité n'est pas une faiblesse : s'engager quand l'issue est incertaine, c'est là que naissent la confiance et l'innovation.",
+        "La clarté est une forme de bienveillance : un retour flou et des attentes non dites font plus de mal qu'une franchise respectueuse.",
+        "La honte et la peur non exprimées entraînent des comportements défensifs dans les équipes ; les nommer réduit leur emprise."
       ]
     },
     practice: {
       en: "In your next feedback conversation, state the expectation and the gap plainly, then ask what support would help.",
-      fr: "Lors de votre prochain échange de feedback, énoncez clairement l'attente et l'écart, puis demandez quel soutien serait utile."
+      fr: "La prochaine fois que vous faites un retour à quelqu'un, énoncez clairement l'attente et l'écart, puis demandez quel soutien serait utile."
     },
     vids: [
       { t: "Listening to shame", u: "https://www.ted.com/talks/brene_brown_listening_to_shame", by: "TED · 20 min" },
@@ -573,18 +573,18 @@ const BASE = [
         "\"Not yet\" is a powerful answer: a skill you lack today is one you have not learned yet."
       ],
       fr: [
-        "Les capacités se développent par l'effort, de bonnes stratégies et l'aide des autres ; le croire change notre réaction face aux défis.",
+        "Les capacités se développent par l'effort, de bonnes stratégies et l'aide des autres ; le croire change notre réaction face aux défis.",
         "Valorisez le processus (effort, stratégie et progrès) plutôt que le talent.",
-        "« Pas encore » est une réponse puissante : une compétence qui vous manque aujourd'hui est simplement une compétence pas encore acquise."
+        "« Pas encore » est une réponse puissante : une compétence qui vous manque aujourd'hui est simplement une compétence pas encore acquise."
       ]
     },
     caution: {
       en: "Later studies found growth-mindset effects to be real but often modest; they work best alongside good teaching and support.",
-      fr: "Des études ultérieures ont montré que les effets de l'état d'esprit de développement sont réels mais souvent modestes ; ils sont plus forts avec un bon accompagnement."
+      fr: "Des études ultérieures ont montré que les effets de l'état d'esprit de développement sont réels mais souvent modestes ; ils sont plus forts avec un bon accompagnement."
     },
     practice: {
       en: "When you catch yourself thinking \"I'm not good at this\", add \"yet\", and name the next step to learn it.",
-      fr: "Quand vous vous surprenez à penser « je ne suis pas doué pour cela », ajoutez « pas encore », et nommez la prochaine étape pour l'apprendre."
+      fr: "Quand vous vous surprenez à penser « je ne suis pas doué pour cela », ajoutez « pas encore », et nommez la prochaine étape pour l'apprendre."
     },
     vids: [
       { t: "The power of believing that you can improve", u: "https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve", by: "TED · 10 min" }
@@ -610,7 +610,7 @@ const BASE = [
     },
     caution: {
       en: "Research suggests grit overlaps strongly with conscientiousness; treat it as one ingredient of success, not the whole story.",
-      fr: "La recherche suggère que la ténacité recoupe largement le caractère consciencieux : c'est un ingrédient de la réussite, pas toute l'histoire."
+      fr: "La recherche suggère que la ténacité recoupe largement le caractère consciencieux : c'est un ingrédient de la réussite, pas toute l'histoire."
     },
     practice: {
       en: "Pick one skill from your development plan and schedule three short deliberate-practice sessions a week, each with feedback.",
@@ -632,9 +632,9 @@ const BASE = [
         "Original thinkers generate many ideas before choosing; quantity is the path to quality."
       ],
       fr: [
-        "Ceux qui aident les autres tout en protégeant leur temps comptent parmi les plus performants ; ceux qui ne disent jamais non s'épuisent.",
-        "Se remettre en question est une compétence : soyez prêt à revoir vos positions quand les données changent.",
-        "Les esprits originaux génèrent beaucoup d'idées avant de choisir : la quantité mène à la qualité."
+        "Ceux qui aident les autres tout en protégeant leur temps comptent parmi les plus performants ; ceux qui ne disent jamais non s'épuisent.",
+        "Se remettre en question est une compétence : soyez prêt à revoir vos positions quand les données changent.",
+        "Les esprits originaux génèrent beaucoup d'idées avant de choisir : la quantité mène à la qualité."
       ]
     },
     practice: {
@@ -657,9 +657,9 @@ const BASE = [
         "Young leaders need not wait for permission: take responsibility for the problems in front of you."
       ],
       fr: [
-        "L'avenir de l'Afrique dépend d'une génération de leaders éthiques et entreprenants : former des leaders, c'est faire du développement.",
+        "L'avenir de l'Afrique dépend d'une génération de leaders éthiques et entreprenants : former des leaders, c'est faire du développement.",
         "Les leaders qui bâtissent des institutions laissent davantage que ceux qui bâtissent leur pouvoir personnel.",
-        "Les jeunes leaders n'ont pas à attendre la permission : prenez en charge les problèmes qui se présentent à vous."
+        "Les jeunes leaders n'ont pas à attendre la permission : prenez en charge les problèmes qui se présentent à vous."
       ]
     },
     practice: {
@@ -684,12 +684,12 @@ const BASE = [
       fr: [
         "Les leaders ont besoin d'esprit critique, d'éthique et du sens du service, pas seulement de compétences techniques.",
         "Une bonne formation au leadership installe le réflexe de se demander en quoi une décision sert la société.",
-        "Les institutions façonnent le caractère : des valeurs partagées et des codes d'honneur font de l'intégrité la norme."
+        "Les institutions façonnent le caractère : des valeurs partagées et des codes d'honneur font de l'intégrité la norme."
       ]
     },
     practice: {
       en: "For your next recommendation, add one line: who benefits, who bears the cost, and is that fair?",
-      fr: "Pour votre prochaine recommandation, ajoutez une ligne : qui en bénéficie, qui en supporte le coût, et est-ce équitable ?"
+      fr: "Pour votre prochaine recommandation, ajoutez une ligne : qui en bénéficie, qui en supporte le coût, et est-ce équitable ?"
     },
     vids: [
       { t: "How to educate leaders? Liberal arts", u: "https://www.ted.com/talks/patrick_awuah_how_to_educate_leaders_liberal_arts", by: "TED · 17 min" }
@@ -708,13 +708,13 @@ const BASE = [
       ],
       fr: [
         "Le partenariat avec l'Afrique fonctionne mieux quand il investit dans les entreprises et l'emploi, pas seulement dans l'aide.",
-        "La réforme demande du courage et des coalitions : argumentez avec des données et rassemblez des alliés avant d'engager le changement.",
-        "Présentez les opportunités de l'Afrique autant que ses défis : le récit oriente les investissements."
+        "La réforme demande du courage et des coalitions : argumentez avec des données et rassemblez des alliés avant d'engager le changement.",
+        "Présentez les perspectives de l'Afrique autant que ses défis : le récit oriente les investissements."
       ]
     },
     practice: {
       en: "In your next donor or government briefing, pair the problem you describe with one data point about opportunity.",
-      fr: "Dans votre prochain briefing à un bailleur ou à un gouvernement, associez le problème décrit à une donnée sur les opportunités."
+      fr: "Lors de votre prochaine réunion d'information avec un bailleur ou un gouvernement, associez le problème décrit à une donnée sur les perspectives."
     },
     vids: [
       { t: "Want to help Africa? Do business here", u: "https://www.ted.com/talks/ngozi_okonjo_iweala_on_doing_business_in_africa", by: "TED · 20 min" }
@@ -732,9 +732,9 @@ const BASE = [
         "Recurring theme: a setback is the start of a comeback, if you treat it as training."
       ],
       fr: [
-        "Thème récurrent : la discipline dure plus longtemps que la motivation ; décidez à l'avance et agissez, que vous en ayez envie ou non.",
-        "Thème récurrent : se présenter chaque jour produit un effet cumulatif ; de petites actions régulières l'emportent sur des efforts ponctuels.",
-        "Thème récurrent : un revers est le début d'un retour, si vous le traitez comme un entraînement."
+        "Thème récurrent : la discipline dure plus longtemps que la motivation ; décidez à l'avance et agissez, que vous en ayez envie ou non.",
+        "Thème récurrent : se présenter chaque jour produit un effet cumulatif ; de petites actions régulières l'emportent sur des efforts ponctuels.",
+        "Thème récurrent : un revers est le début d'un retour, si vous le traitez comme un entraînement."
       ]
     },
     practice: {
@@ -758,9 +758,9 @@ const BASE = [
         "Recurring theme: learning from people further along the path shortens your own."
       ],
       fr: [
-        "Thème récurrent : la constance et la discipline transforment les objectifs en habitudes.",
-        "Thème récurrent : devenir une meilleure version de soi est un travail quotidien, pas une décision unique.",
-        "Thème récurrent : apprendre de ceux qui sont plus avancés raccourcit votre propre chemin."
+        "Thème récurrent : la constance et la discipline transforment les objectifs en habitudes.",
+        "Thème récurrent : devenir une meilleure version de soi est un travail quotidien, pas une décision unique.",
+        "Thème récurrent : apprendre de ceux qui sont plus avancés raccourcit votre propre chemin."
       ]
     },
     practice: {
@@ -784,12 +784,12 @@ const BASE = [
       ],
       fr: [
         "Utilisez les compilations pour prendre du recul après une semaine difficile, puis transformez une idée en action.",
-        "Les compilations assemblent des extraits : pour le contexte complet, retrouvez l'intervention sur la chaîne officielle de l'orateur."
+        "Les compilations assemblent des extraits : pour le contexte complet, retrouvez l'intervention sur la chaîne officielle de l'orateur."
       ]
     },
     practice: {
       en: "After watching, write one sentence: the idea that struck you and the one action you will take this week.",
-      fr: "Après le visionnage, écrivez une phrase : l'idée qui vous a marqué et l'action que vous mènerez cette semaine."
+      fr: "Après le visionnage, écrivez une phrase : l'idée qui vous a marqué et l'action que vous mènerez cette semaine."
     },
     vids: [
       { t: "Zig Ziglar's Speech Will Leave You SPEECHLESS", u: yt("JdsaBRzLnZA"), by: "MotivationHub" }
@@ -837,7 +837,7 @@ export const PD_PLAN = [
     title: { en: "Week 3 – Voice and presence", fr: "Semaine 3 – Voix et présence" },
     steps: {
       en: ["Do a daily read-aloud with deliberate pace, volume and pauses", "Record one practice briefing and listen back", "Before key meetings, reset your posture and breathing for two minutes"],
-      fr: ["Lisez à voix haute chaque jour en variant délibérément le débit, le volume et les pauses", "Enregistrez un briefing d'entraînement et réécoutez-le", "Avant les réunions importantes, ajustez posture et respiration pendant deux minutes"]
+      fr: ["Lisez à voix haute chaque jour en variant délibérément le débit, le volume et les pauses", "Enregistrez un point de situation d'entraînement et réécoutez-le", "Avant les réunions importantes, ajustez posture et respiration pendant deux minutes"]
     }
   },
   {

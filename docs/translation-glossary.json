@@ -1,0 +1,12 @@
+[
+  { "term": "présence exécutive", "re": "présence exécutive", "use": "présence de dirigeant" },
+  { "term": "e-mail", "re": "e-mails?", "use": "courriel" },
+  { "term": "briefing", "re": "briefings?", "use": "point de situation, note d'information or réunion d'information" },
+  { "term": "feedback", "re": "feedbacks?(?! à 360)", "use": "retour (feedback only in « feedback à 360° »)" },
+  { "term": "opportunité", "re": "(?<!coût d')opportunités?", "use": "occasion, perspective or possibilité (coût d'opportunité is fine)" },
+  { "term": "une alternative", "re": "une alternative", "use": "une autre option" },
+  { "term": "manager", "re": "managers?", "use": "responsable, chef d'équipe or encadrement" },
+  { "term": "pitch", "re": "pitch", "use": "argumentaire or présentation éclair" },
+  { "term": "storytelling", "re": "storytelling", "use": "art du récit" },
+  { "term": "répondues", "re": "répondues?", "use": "rewrite: « Réponses : {n} sur {m} »" }
+]

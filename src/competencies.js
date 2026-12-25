@@ -11,7 +11,7 @@ export const COMPETENCIES = [
     id: "exec",
     overview: {
       en: "One-to-one coaching that helps a leader clarify goals, see their own patterns and turn insight into action. The coach asks more than advises: the leader owns the agenda, and progress is reviewed against agreed outcomes.",
-      fr: "Un coaching individuel qui aide un leader à clarifier ses objectifs, à repérer ses propres schémas et à transformer ses prises de conscience en actions. Le coach questionne plus qu'il ne conseille : le leader fixe l'agenda, et les progrès sont mesurés au regard des résultats convenus."
+      fr: "Un coaching individuel qui aide un leader à clarifier ses objectifs, à repérer ses propres schémas et à transformer ses prises de conscience en actions. Le coach questionne plus qu'il ne conseille : le leader fixe l'agenda, et les progrès sont mesurés au regard des résultats convenus."
     },
     practice: {
       en: [
@@ -56,7 +56,7 @@ export const COMPETENCIES = [
         "Rotate facilitation so every member practises structuring a discussion"
       ],
       fr: [
-        "Co-construisez une alliance d'équipe : comment nous communiquons, décidons et gérons les désaccords",
+        "Co-construisez une alliance d'équipe : comment nous communiquons, décidons et gérons les désaccords",
         "Organisez chaque mois un court point sur la manière dont l'équipe travaille, pas seulement sur ce qu'elle fait",
         "Faites tourner la facilitation pour que chaque membre s'exerce à structurer une discussion"
       ]
@@ -92,7 +92,7 @@ export const COMPETENCIES = [
         "Close with an owner and a date for each commitment, and review them at the next quarterly meeting"
       ],
       fr: [
-        "Partez d'un objectif unique : qu'est-ce qui doit être différent après la retraite ?",
+        "Partez d'un objectif unique : qu'est-ce qui doit être différent après la retraite ?",
         "Alternez sessions stratégiques et exercices de cohésion qui révèlent comment l'équipe collabore réellement",
         "Concluez en attribuant un responsable et une échéance à chaque engagement, et faites-en le bilan à la réunion trimestrielle suivante"
       ]
@@ -162,7 +162,7 @@ export const COMPETENCIES = [
       ],
       fr: [
         "Formulez vos valeurs fondamentales et confrontez-y vos options de carrière",
-        "Préservez du temps pour récupérer : planifiez votre énergie, pas seulement votre agenda",
+        "Préservez du temps pour récupérer : planifiez votre énergie, pas seulement votre agenda",
         "Préparez un récit de carrière de deux minutes pour les entretiens et les échanges avec la hiérarchie"
       ]
     },

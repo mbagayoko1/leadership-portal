@@ -303,8 +303,8 @@ const T = {
     tabPlan: "Plan de d\u00e9veloppement",
     tabProgress: "Progression",
     tabMentor: "Vue mentor",
-    loading: "Chargement de votre espace de coaching...",
-    saving: "Enregistrement...",
+    loading: "Chargement de votre espace de coaching…",
+    saving: "Enregistrement…",
     saved: "Modifications enregistr\u00e9es",
     notSaved: "Modifications non enregistr\u00e9es",
     send: "Envoyer",
@@ -321,7 +321,7 @@ const T = {
     cancel: "Annuler",
     phaseListening: "\u00c0 l'\u00e9coute",
     phaseHeard: "\u00c0 l'\u00e9coute. Marquez une pause quand vous avez termin\u00e9",
-    phaseThinking: "R\u00e9flexion...",
+    phaseThinking: "R\u00e9flexion…",
     phaseSpeaking: "R\u00e9ponse en cours. Parlez ou touchez pour interrompre",
     phaseSpeakingTap: "R\u00e9ponse en cours. Touchez pour interrompre",
     phaseMuted: "Microphone coup\u00e9",
@@ -345,23 +345,23 @@ const T = {
     tryAgain: "R\u00e9essayer",
     connectAi: "Connecter le Coach IA",
     orbLabel: "Touchez pour interrompre ou pour envoyer ce que vous avez dit",
-    keysHint: "Espace : interrompre ou envoyer. \u00c9chap : raccrocher.",
+    keysHint: "Espace : interrompre ou envoyer. \u00c9chap : raccrocher.",
     voiceOn: "Voix activ\u00e9e",
     voiceOff: "Voix d\u00e9sactiv\u00e9e",
     voiceLabel: "Conversation vocale",
     voiceUnsupported: "La voix n'est pas disponible dans ce navigateur. Utilisez Chrome ou Edge sur ordinateur ou Android, ou Safari sur iPhone et Mac.",
     micStart: "Parler",
     micStop: "Arr\u00eater",
-    listening: "\u00c0 l'\u00e9coute. Parlez naturellement ; votre message est envoy\u00e9 d\u00e8s que vous marquez une pause.",
-    dictating: "\u00c0 l'\u00e9coute. Vos paroles s'affichent dans la zone de texte ; cliquez sur Envoyer quand vous \u00eates pr\u00eat.",
-    speakingNow: "Lecture en cours...",
+    listening: "\u00c0 l'\u00e9coute. Parlez naturellement ; votre message est envoy\u00e9 d\u00e8s que vous marquez une pause.",
+    dictating: "\u00c0 l'\u00e9coute. Vos paroles s'affichent dans la zone de texte ; cliquez sur Envoyer quand vous \u00eates pr\u00eat.",
+    speakingNow: "Lecture en cours…",
     stopVoice: "Arr\u00eater",
-    tapToTalk: "La conversation vocale est activ\u00e9e. Cliquez sur Parler et exprimez-vous ; les r\u00e9ponses sont lues \u00e0 voix haute.",
+    tapToTalk: "La conversation vocale est activ\u00e9e. Cliquez sur Parler et exprimez-vous ; les r\u00e9ponses sont lues \u00e0 voix haute.",
     ttsOnly: "Les r\u00e9ponses sont lues \u00e0 voix haute, mais ce navigateur ne peut pas vous \u00e9couter. Tapez vos messages.",
     listen: "\u00c9couter",
     speechStat: function (s) {
       const f = Object.keys(s.fillers).reduce(function (n, k) { return n + s.fillers[k]; }, 0);
-      return "\u00c0 l'oral : " + s.words + " mots" + (s.secs >= 4 ? ", environ " + Math.round(s.words / s.secs * 60) + " mots/min" : "") + ", " + f + " tic" + (f > 1 ? "s" : "") + " de langage possible" + (f > 1 ? "s" : "");
+      return "\u00c0 l'oral : " + s.words + " mots" + (s.secs >= 4 ? ", environ " + Math.round(s.words / s.secs * 60) + " mots/min" : "") + ", " + f + " tic" + (f > 1 ? "s" : "") + " de langage possible" + (f > 1 ? "s" : "");
     },
     listenFeedback: "\u00c9couter le retour",
     stopListening: "Arr\u00eater la lecture",
@@ -375,10 +375,10 @@ const T = {
     startSub: "Choisissez ce dont vous avez besoin aujourd'hui. Votre mentor ne voit pas ces conversations. Elles sont envoy\u00e9es au service d'IA connect\u00e9 pour g\u00e9n\u00e9rer les r\u00e9ponses.",
     moduleFocus: "Module du programme concern\u00e9",
     startSession: "Commencer la s\u00e9ance",
-    sessionTitle: function (m) { return "S\u00e9ance : " + m; },
+    sessionTitle: function (m) { return "S\u00e9ance : " + m; },
     sessionOn: function (m, mod) { return m + ", " + mod; },
     wrapUp: "Conclure",
-    summarising: "Synth\u00e8se en cours...",
+    summarising: "Synth\u00e8se en cours…",
     wrapHint: "Disponible apr\u00e8s deux de vos messages",
     del: "Supprimer",
     replyPh: "\u00c9crivez votre r\u00e9ponse au coach",
@@ -391,20 +391,20 @@ const T = {
     errWrap: "La synth\u00e8se n'a pas pu \u00eatre cr\u00e9\u00e9e. Cliquez de nouveau sur Conclure.",
 
     practiceTitle: "Entra\u00eenez-vous \u00e0 une vraie conversation",
-    practiceSub: "Choisissez un sc\u00e9nario. L'IA joue votre interlocuteur ; \u00e0 la fin, vous recevez un retour not\u00e9 sur la clart\u00e9, la structure, l'adaptation au public, la pr\u00e9sence et la concision.",
+    practiceSub: "Choisissez un sc\u00e9nario. L'IA joue votre interlocuteur ; \u00e0 la fin, vous recevez un retour not\u00e9 sur la clart\u00e9, la structure, l'adaptation au public, la pr\u00e9sence et la concision.",
     customTitle: "Votre propre sc\u00e9nario",
     customDesc: "R\u00e9p\u00e9tez une vraie conversation \u00e0 venir.",
     phTitle: "Titre, ex. Pr\u00e9senter le rapport annuel au comit\u00e9 de pilotage",
-    phWho: "Avec qui allez-vous parler ? ex. un pr\u00e9sident de comit\u00e9 de pilotage sceptique",
+    phWho: "Avec qui allez-vous parler ? ex. un pr\u00e9sident de comit\u00e9 de pilotage sceptique",
     phSituation: "La situation, en deux ou trois phrases",
-    phAim: "Que voulez-vous obtenir ?",
+    phAim: "Que voulez-vous obtenir ?",
     startScene: "Commencer la sc\u00e8ne",
     customDefault: "Sc\u00e9nario personnalis\u00e9",
     customSkill: "Communication",
     recentPractice: "Pratique r\u00e9cente",
     noPractice: "Vos scores appara\u00eetront ici apr\u00e8s votre premi\u00e8re sc\u00e8ne.",
     endFeedback: "Terminer et obtenir un retour",
-    assessing: "\u00c9valuation...",
+    assessing: "\u00c9valuation…",
     linesHint: "Disponible apr\u00e8s deux de vos r\u00e9pliques",
     leaveScene: "Quitter la sc\u00e8ne",
     sceneEnded: "Sc\u00e8ne termin\u00e9e",
@@ -416,9 +416,9 @@ const T = {
     worked: "Ce qui a fonctionn\u00e9",
     workOn: "\u00c0 travailler",
     stronger: "Une formulation plus percutante",
-    youSaid: "Vous avez dit : ",
-    tryIt: "Essayez : ",
-    nextDrill: "Prochain exercice : ",
+    youSaid: "Vous avez dit : ",
+    tryIt: "Essayez : ",
+    nextDrill: "Prochain exercice : ",
     retry: "Refaire ce sc\u00e9nario",
     another: "Choisir un autre sc\u00e9nario",
 
@@ -435,7 +435,7 @@ const T = {
     suggestTitle: "Proposer des objectifs \u00e0 partir de mon activit\u00e9",
     suggestSub: "Le coach analyse les enseignements de vos s\u00e9ances et les retours de pratique, puis propose trois objectifs avec des actions.",
     suggestBtn: "Proposer des objectifs",
-    thinking: "R\u00e9flexion...",
+    thinking: "R\u00e9flexion…",
     errSuggest: "Les propositions n'ont pas pu \u00eatre g\u00e9n\u00e9r\u00e9es. R\u00e9essayez.",
     addToPlanSmall: "Ajouter au plan",
     planTitle: "Mon plan de d\u00e9veloppement",
@@ -448,7 +448,7 @@ const T = {
     completed: ", atteint",
     addAction: "Ajouter une action",
     add: "Ajouter",
-    markDone: "Marquer comme fait : ",
+    markDone: "Marquer comme fait : ",
     removeAction: "Retirer l'action",
 
     statSessions: "S\u00e9ances de coaching",
@@ -462,27 +462,27 @@ const T = {
     noteTitle: "Note de progression de votre coach",
     noteSub: "Une br\u00e8ve lecture de vos objectifs, scores et bilans.",
     written: function (d) { return "R\u00e9dig\u00e9e le " + d; },
-    writing: "R\u00e9daction...",
+    writing: "R\u00e9daction…",
     updateNote: "Mettre \u00e0 jour la note",
     writeNote: "R\u00e9diger ma note de progression",
     errNote: "La note de progression n'a pas pu \u00eatre r\u00e9dig\u00e9e. R\u00e9essayez.",
     checkinTitle: "Bilan hebdomadaire",
     checkinSub: "Deux minutes pour remarquer ce qui \u00e9volue. Priv\u00e9.",
-    wentWellPh: "Qu'est-ce qui s'est bien pass\u00e9 cette semaine ?",
-    challengePh: "Qu'est-ce qui a \u00e9t\u00e9 difficile, ou que feriez-vous autrement ?",
-    confidenceQ: "Quel est votre niveau de confiance en tant que leader et communicant cette semaine ?",
+    wentWellPh: "Qu'est-ce qui s'est bien pass\u00e9 cette semaine ?",
+    challengePh: "Qu'est-ce qui a \u00e9t\u00e9 difficile, ou que feriez-vous autrement ?",
+    confidenceQ: "Quel est votre niveau de confiance en tant que leader et communicant cette semaine ?",
     confidenceGroup: "Confiance de 1 \u00e0 5",
     saveCheckin: "Enregistrer le bilan",
     pastCheckins: "Bilans pr\u00e9c\u00e9dents",
     noCheckins: "Vos bilans appara\u00eetront ici.",
     confidence: function (n) { return "Confiance " + n + "/5"; },
-    wentWell: "R\u00e9ussi : ",
-    hard: "Difficile : ",
+    wentWell: "R\u00e9ussi : ",
+    hard: "Difficile : ",
 
     mentorTitle: "Participants ayant partag\u00e9 leur plan",
     mentorSub: "Objectifs, progression et scores de pratique uniquement. Les conversations et r\u00e9flexions restent priv\u00e9es.",
     refresh: "Actualiser",
-    loadingShort: "Chargement...",
+    loadingShort: "Chargement…",
     errMentor: "Les plans partag\u00e9s n'ont pas pu \u00eatre charg\u00e9s. Cliquez sur Actualiser pour r\u00e9essayer.",
     noShared: "Aucun participant n'a encore partag\u00e9 son plan. Les participants peuvent activer le partage dans l'onglet Plan de d\u00e9veloppement.",
     updated: function (d) { return "Mis \u00e0 jour le " + d; },
@@ -498,18 +498,18 @@ const T = {
 /* ---------------- bilingual content ---------------- */
 
 const DEFAULT_MODULES = [
-  { en: "Phase 1: Self-awareness and leadership identity", fr: "Phase 1 : Connaissance de soi et identit\u00e9 de leader" },
-  { en: "Phase 1: Emotional intelligence", fr: "Phase 1 : Intelligence \u00e9motionnelle" },
-  { en: "Phase 1: Values, purpose and personal brand", fr: "Phase 1 : Valeurs, raison d'\u00eatre et image personnelle" },
-  { en: "Phase 2: Strategic thinking", fr: "Phase 2 : Pens\u00e9e strat\u00e9gique" },
-  { en: "Phase 2: Influencing without authority", fr: "Phase 2 : Influencer sans autorit\u00e9 hi\u00e9rarchique" },
-  { en: "Phase 2: Leading teams and delegation", fr: "Phase 2 : Diriger une \u00e9quipe et d\u00e9l\u00e9guer" },
-  { en: "Phase 3: Executive presence", fr: "Phase 3 : Pr\u00e9sence ex\u00e9cutive" },
-  { en: "Phase 3: Public speaking and vocal delivery", fr: "Phase 3 : Prise de parole en public et voix" },
-  { en: "Phase 3: Written and diplomatic communication", fr: "Phase 3 : Communication \u00e9crite et diplomatique" },
-  { en: "Phase 4: Negotiation and stakeholder engagement", fr: "Phase 4 : N\u00e9gociation et engagement des parties prenantes" },
-  { en: "Phase 4: Coaching and developing others", fr: "Phase 4 : Coacher et faire grandir les autres" },
-  { en: "Phase 4: Leading change", fr: "Phase 4 : Conduire le changement" }
+  { en: "Phase 1: Self-awareness and leadership identity", fr: "Phase 1 : Connaissance de soi et identit\u00e9 de leader" },
+  { en: "Phase 1: Emotional intelligence", fr: "Phase 1 : Intelligence \u00e9motionnelle" },
+  { en: "Phase 1: Values, purpose and personal brand", fr: "Phase 1 : Valeurs, raison d'\u00eatre et image personnelle" },
+  { en: "Phase 2: Strategic thinking", fr: "Phase 2 : Pens\u00e9e strat\u00e9gique" },
+  { en: "Phase 2: Influencing without authority", fr: "Phase 2 : Influencer sans autorit\u00e9 hi\u00e9rarchique" },
+  { en: "Phase 2: Leading teams and delegation", fr: "Phase 2 : Diriger une \u00e9quipe et d\u00e9l\u00e9guer" },
+  { en: "Phase 3: Executive presence", fr: "Phase 3 : Pr\u00e9sence de dirigeant" },
+  { en: "Phase 3: Public speaking and vocal delivery", fr: "Phase 3 : Prise de parole en public et voix" },
+  { en: "Phase 3: Written and diplomatic communication", fr: "Phase 3 : Communication \u00e9crite et diplomatique" },
+  { en: "Phase 4: Negotiation and stakeholder engagement", fr: "Phase 4 : N\u00e9gociation et engagement des parties prenantes" },
+  { en: "Phase 4: Coaching and developing others", fr: "Phase 4 : Coacher et faire grandir les autres" },
+  { en: "Phase 4: Leading change", fr: "Phase 4 : Conduire le changement" }
 ];
 
 const COACH_MODES = [
@@ -522,7 +522,7 @@ const COACH_MODES = [
     },
     greet: {
       en: "I know the programme modules, your progress and the resources in this portal. What are you working on this week? You can also say a key message out loud, and I will give you feedback on your delivery and wording.",
-      fr: "Je connais les modules du programme, votre progression et les ressources de ce portail. Sur quoi travaillez-vous cette semaine ? Vous pouvez aussi prononcer un message clé à voix haute : je vous ferai un retour sur votre expression orale et votre vocabulaire."
+      fr: "Je connais les modules du programme, votre progression et les ressources de ce portail. Sur quoi travaillez-vous cette semaine ? Vous pouvez aussi prononcer un message clé à voix haute : je vous ferai un retour sur votre expression orale et votre vocabulaire."
     },
     instr: COMPANION_INSTR
   },
@@ -532,7 +532,7 @@ const COACH_MODES = [
     desc: { en: "Work through a challenge you are facing, step by step.", fr: "Travaillez un d\u00e9fi pas \u00e0 pas." },
     greet: {
       en: "What would you like to think through today? It can be a challenge, a decision, or something you want to get better at.",
-      fr: "Sur quoi aimeriez-vous r\u00e9fl\u00e9chir aujourd'hui ? Cela peut \u00eatre un d\u00e9fi, une d\u00e9cision ou une comp\u00e9tence \u00e0 renforcer."
+      fr: "Sur quoi aimeriez-vous r\u00e9fl\u00e9chir aujourd'hui ? Cela peut \u00eatre un d\u00e9fi, une d\u00e9cision ou une comp\u00e9tence \u00e0 renforcer."
     },
     instr: "Use the GROW model (Goal, Reality, Options, Way forward). Move through the stages naturally, one question at a time, without naming the stages. Close by helping the person commit to one concrete next step with a date."
   },
@@ -542,7 +542,7 @@ const COACH_MODES = [
     desc: { en: "Get ready for a meeting, presentation or difficult conversation.", fr: "Pr\u00e9parez une r\u00e9union, une pr\u00e9sentation ou une conversation difficile." },
     greet: {
       en: "What is coming up that you want to prepare for? Tell me who you will be speaking with and what you need from the conversation.",
-      fr: "Qu'est-ce qui se pr\u00e9pare ? Dites-moi avec qui vous allez parler et ce que vous attendez de cet \u00e9change."
+      fr: "Qu'est-ce qui se pr\u00e9pare ? Dites-moi avec qui vous allez parler et ce que vous attendez de cet \u00e9change."
     },
     instr: "Help the person prepare for a specific upcoming interaction. Clarify the audience, the desired outcome, the key message in one sentence, likely objections and responses, and the opening line. Offer a short rehearsal where you play the other person if useful."
   },
@@ -552,7 +552,7 @@ const COACH_MODES = [
     desc: { en: "Learn from something that just happened.", fr: "Tirez les le\u00e7ons de ce qui vient de se passer." },
     greet: {
       en: "What happened that you would like to look back on? Start with what you intended, then what actually happened.",
-      fr: "Sur quel \u00e9v\u00e9nement souhaitez-vous revenir ? Commencez par ce que vous vouliez obtenir, puis ce qui s'est r\u00e9ellement pass\u00e9."
+      fr: "Sur quel \u00e9v\u00e9nement souhaitez-vous revenir ? Commencez par ce que vous vouliez obtenir, puis ce qui s'est r\u00e9ellement pass\u00e9."
     },
     instr: "Run an after-action review: what was intended, what actually happened, why there was a difference, and what to keep or change. Help the person extract one transferable lesson."
   },
@@ -562,7 +562,7 @@ const COACH_MODES = [
     desc: { en: "Connect the current curriculum module to your real work.", fr: "Reliez le module en cours \u00e0 votre travail r\u00e9el." },
     greet: {
       en: "Let us connect this module to your work. What part of it feels most relevant, or most difficult, for you right now?",
-      fr: "Relions ce module \u00e0 votre travail. Quelle partie vous semble la plus pertinente, ou la plus difficile, en ce moment ?"
+      fr: "Relions ce module \u00e0 votre travail. Quelle partie vous semble la plus pertinente, ou la plus difficile, en ce moment ?"
     },
     instr: "Help the person apply the selected curriculum module. Briefly explain one key idea from that topic when helpful, ask how it shows up in their current work, and design a small practice experiment for the coming week."
   }
@@ -571,9 +571,9 @@ const COACH_MODES = [
 const SCENARIOS = [
   {
     id: "rep-brief",
-    title: { en: "Briefing the Representative", fr: "Briefer le Repr\u00e9sentant" },
+    title: { en: "Briefing the Representative", fr: "Informer le Repr\u00e9sentant" },
     role: { en: "Country Representative", fr: "Repr\u00e9sentant pays" },
-    skill: { en: "Concise upward briefing", fr: "Briefing concis \u00e0 la hi\u00e9rarchie" },
+    skill: { en: "Concise upward briefing", fr: "Point concis \u00e0 la hi\u00e9rarchie" },
     setting: {
       en: "You must brief the Country Representative on a delayed programme deliverable and recommend a way forward. You have five minutes.",
       fr: "Vous devez informer le Repr\u00e9sentant pays du retard d'un livrable du programme et recommander une solution. Vous disposez de cinq minutes."
@@ -581,7 +581,7 @@ const SCENARIOS = [
     character: "You are a busy, sharp Country Representative with five minutes between meetings. You interrupt if the briefing is unfocused, ask what decision is needed from you, and press for a clear recommendation and the main risk.",
     opener: {
       en: "I have five minutes before my call with the Minister. What do you have for me?",
-      fr: "J'ai cinq minutes avant mon appel avec le Ministre. Qu'avez-vous pour moi ?"
+      fr: "J'ai cinq minutes avant mon appel avec le Ministre. Qu'avez-vous pour moi ?"
     }
   },
   {
@@ -596,14 +596,14 @@ const SCENARIOS = [
     character: "You are a senior, courteous but cautious Ministry Director in a partner country. You raise concerns about data sovereignty, political sensitivity and your team's workload. You become receptive only with respect for protocol, clear benefits for the country and concrete safeguards.",
     opener: {
       en: "Thank you for coming. I must be honest with you, my team has concerns about putting our data on a regional platform.",
-      fr: "Merci d'\u00eatre venu. Je dois \u00eatre franc avec vous : mon \u00e9quipe a des r\u00e9serves sur la mise en ligne de nos donn\u00e9es sur une plateforme r\u00e9gionale."
+      fr: "Merci d'\u00eatre venu. Je dois \u00eatre franc avec vous : mon \u00e9quipe a des r\u00e9serves sur la mise en ligne de nos donn\u00e9es sur une plateforme r\u00e9gionale."
     }
   },
   {
     id: "feedback",
     title: { en: "Giving difficult feedback", fr: "Donner un retour difficile" },
     role: { en: "Team consultant", fr: "Consultant de l'\u00e9quipe" },
-    skill: { en: "Constructive feedback", fr: "Feedback constructif" },
+    skill: { en: "Constructive feedback", fr: "Retour constructif" },
     setting: {
       en: "A consultant on your team keeps submitting reports late and with data errors. You need to address it while keeping the relationship.",
       fr: "Un consultant de votre \u00e9quipe remet r\u00e9guli\u00e8rement ses rapports en retard et avec des erreurs de donn\u00e9es. Vous devez aborder le sujet tout en pr\u00e9servant la relation."
@@ -611,14 +611,14 @@ const SCENARIOS = [
     character: "You are a capable consultant who feels overloaded and is a little defensive. At first you give reasons and excuses. You respond well to specific, respectful feedback and a clear plan, and poorly to vague criticism.",
     opener: {
       en: "You wanted to see me? Is this about the report?",
-      fr: "Vous vouliez me voir ? C'est \u00e0 propos du rapport ?"
+      fr: "Vous vouliez me voir ? C'est \u00e0 propos du rapport ?"
     }
   },
   {
     id: "donor-pitch",
     title: { en: "Two minutes with a donor", fr: "Deux minutes avec un bailleur" },
     role: { en: "Donor programme officer", fr: "Charg\u00e9 de programme du bailleur" },
-    skill: { en: "Pitching and storytelling", fr: "Pitch et storytelling" },
+    skill: { en: "Pitching and storytelling", fr: "Argumentaire et art du r\u00e9cit" },
     setting: {
       en: "At a reception you meet a programme officer from a bilateral donor. You have about two minutes to spark interest in your programme.",
       fr: "Lors d'une r\u00e9ception, vous rencontrez le charg\u00e9 de programme d'un bailleur bilat\u00e9ral. Vous avez environ deux minutes pour susciter son int\u00e9r\u00eat pour votre programme."
@@ -626,7 +626,7 @@ const SCENARIOS = [
     character: "You are a friendly but time-constrained donor programme officer. You care about results, value for money and visibility. Ask one probing question about evidence of impact, and lose interest if the answer is full of jargon.",
     opener: {
       en: "Nice to meet you. So what are you working on these days?",
-      fr: "Enchant\u00e9. Alors, sur quoi travaillez-vous en ce moment ?"
+      fr: "Enchant\u00e9. Alors, sur quoi travaillez-vous en ce moment ?"
     }
   },
   {
@@ -641,7 +641,7 @@ const SCENARIOS = [
     character: "You are an incisive panel moderator. Ask pointed follow-up questions when answers are vague or too long, and occasionally relay a sceptical question from the audience.",
     opener: {
       en: "Critics say demographic dividend work has produced more reports than results in the Sahel. How do you respond?",
-      fr: "Certains estiment que le travail sur le dividende d\u00e9mographique a produit plus de rapports que de r\u00e9sultats au Sahel. Que leur r\u00e9pondez-vous ?"
+      fr: "Certains estiment que le travail sur le dividende d\u00e9mographique a produit plus de rapports que de r\u00e9sultats au Sahel. Que leur r\u00e9pondez-vous ?"
     }
   },
   {
@@ -656,7 +656,7 @@ const SCENARIOS = [
     character: "You play two colleagues. Aminata wants to prioritise data systems; Kofi wants to prioritise community programmes. Start each line with the speaker's name and a colon. They talk past each other unless the chair structures the discussion and finds common ground.",
     opener: {
       en: "Aminata: With respect, we cannot keep funding activities without the systems to measure them.\nKofi: And without communities there is nothing to measure.",
-      fr: "Aminata : Sauf votre respect, nous ne pouvons pas continuer \u00e0 financer des activit\u00e9s sans les syst\u00e8mes pour les mesurer.\nKofi : Et sans les communaut\u00e9s, il n'y a rien \u00e0 mesurer."
+      fr: "Aminata : Sauf votre respect, nous ne pouvons pas continuer \u00e0 financer des activit\u00e9s sans les syst\u00e8mes pour les mesurer.\nKofi : Et sans les communaut\u00e9s, il n'y a rien \u00e0 mesurer."
     }
   }
 ];
@@ -1571,7 +1571,7 @@ function liveRules(lang) {
     "Speak naturally in short turns: usually 1 to 3 sentences and never more than about 60 words. No lists, bullet points, headings, emojis or symbols that sound odd when read aloud.",
     "The other person's words come from speech recognition and may contain transcription errors. Interpret them sensibly, and ask briefly if something is genuinely unclear.",
     "If one of your earlier turns ends with '...', you were interrupted at that point. Do not repeat what you said; respond to what the person says next.",
-    lang === "fr" ? "Speak French." : "Speak English."
+    lang === "fr" ? "Speak French, using the formal vous." : "Speak English."
   ].join("\n");
 }
 

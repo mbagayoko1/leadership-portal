@@ -18,10 +18,13 @@ let lastWorking = null;
 
 // kind matches aiClient's aiErrorKind: auth | billing | busy | network | refusal | other
 export class GeminiError extends Error {
-  constructor(kind, message) {
+  // reason: Google's machine-readable cause, such as API_KEY_INVALID or
+  // SERVICE_DISABLED, when it gives one.
+  constructor(kind, message, reason = "") {
     super(message);
     this.name = "GeminiError";
     this.kind = kind;
+    this.reason = reason;
   }
 }
 
@@ -30,11 +33,12 @@ async function errorFrom(res) {
   try { info = (await res.json()).error || {}; } catch (e) {}
   const reasons = (info.details || []).map(d => d.reason).filter(Boolean);
   const message = info.message || "Gemini request failed (" + res.status + ")";
-  if (res.status === 401 || reasons.includes("API_KEY_INVALID")) return new GeminiError("auth", message);
+  const reason = reasons[0] || "";
+  if (res.status === 401 || reasons.includes("API_KEY_INVALID") || reasons.includes("API_KEY_EXPIRED")) return new GeminiError("auth", message, reason);
   // An ordinary 429 also says "check your plan and billing details", so a 429 only
   // counts as billing when it says the credit itself is gone.
   if ((res.status === 429 ? /prepay|credit/i : /billing|prepay|credit/i).test(message)) return new GeminiError("billing", message);
-  if (res.status === 403) return new GeminiError("auth", message);
+  if (res.status === 403) return new GeminiError("auth", message, reason);
   if (res.status === 429 || res.status >= 500) return new GeminiError("busy", message);
   return new GeminiError("other", message);
 }

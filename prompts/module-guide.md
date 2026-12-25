@@ -31,7 +31,7 @@ work. They want to lead, influence and speak with more impact.
 
 ## Write the guide in this order
 
-### 1. What this module is
+### 1. What this module is about
 
 - Two or three sentences defining the module: what it covers and why it
   matters at this point in the programme.

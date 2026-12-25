@@ -82,7 +82,7 @@ by its name, and tell participants to choose the videos they need from it.
 
 ## Write the guide in this order
 
-### 1. What this module is
+### 1. What this module is about
 
 - Two or three sentences: what the module covers (sounds, rhythm, accuracy,
   professional vocabulary and natural expressions) and why polished English

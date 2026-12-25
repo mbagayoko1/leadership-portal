@@ -36,6 +36,15 @@ ok("complete trims", await geminiComplete(tk, "m", "s", [{ role: "user", content
 const bad = () => json({ error: { code: 400, message: "API key not valid.", status: "INVALID_ARGUMENT", details: [{ reason: "API_KEY_INVALID" }] } }, 400);
 mock(bad); ok("bad key = auth", await kindOf(checkGeminiKey(tk)) === "auth");
 mock(() => json({ error: { message: "x" } }, 403)); ok("403 = auth", await kindOf(geminiComplete(tk, "m", "s", [])) === "auth");
+// Refusals whose cause is not a typo keep Google's reason so it can be shown.
+const reasonOf = async p => { try { await p; return ""; } catch (e) { return e.kind + ":" + e.reason; } };
+mock(() => json({ error: { code: 403, message: "Generative Language API has not been used in project 1 before or it is disabled.", details: [{ reason: "SERVICE_DISABLED" }] } }, 403));
+ok("api disabled = auth with reason", await reasonOf(geminiComplete(tk, "m", "s", [])) === "auth:SERVICE_DISABLED");
+mock(() => json({ error: { code: 403, message: "Requests from referer https://x.example/ are blocked.", details: [{ reason: "API_KEY_HTTP_REFERRER_BLOCKED" }] } }, 403));
+ok("referrer blocked = auth with reason", await reasonOf(geminiComplete(tk, "m", "s", [])) === "auth:API_KEY_HTTP_REFERRER_BLOCKED");
+mock(() => json({ error: { code: 400, message: "API key expired. Please renew the API key.", details: [{ reason: "API_KEY_EXPIRED" }] } }, 400));
+ok("expired key = auth", await reasonOf(geminiComplete(tk, "m", "s", [])) === "auth:API_KEY_EXPIRED");
+ok("invalid key keeps its reason", (mock(bad), await reasonOf(geminiComplete(tk, "m", "s", []))) === "auth:API_KEY_INVALID");
 mock((u, o, n) => n < 3 ? json({ error: { message: "slow down" } }, 429) : json({ candidates: [{ content: { parts: [{ text: "ok" }] } }] }));
 ok("429 retried then ok", await geminiComplete(tk, "m", "s", []) === "ok" && calls.length === 3);
 mock(() => json({ error: { message: "overloaded" } }, 503));

@@ -13,7 +13,7 @@ export const DATA_STORY = {
   title: { en: "Data storytelling for decision makers", fr: "Raconter les données aux décideurs" },
   sub: {
     en: "Turn evidence into a short, honest case that a minister, donor or senior manager remembers and acts on: one message, the right chart, a human scale and a clear ask.",
-    fr: "Transformez des données en un argumentaire court et honnête qu'un ministre, un bailleur ou un dirigeant retient et met en œuvre : un message, le bon graphique, une échelle humaine et une demande claire."
+    fr: "Transformez des données en un argumentaire court et honnête qu'un ministre, un bailleur ou un dirigeant retient et met en œuvre : un message, le bon graphique, une échelle humaine et une demande claire."
   },
   stages: [
     {
@@ -30,15 +30,15 @@ export const DATA_STORY = {
         ],
         fr: [
           "Avant d'ouvrir un tableur, écrivez qui est votre public et quelle décision ou action vous attendez de lui.",
-          "Écrivez votre message en une phrase complète avec un verbe : « Les naissances chez les adolescentes baissent deux fois moins vite dans les trois régions du Nord que la moyenne nationale ; le prochain financement doit donc les cibler. » Un thème (« la fécondité des adolescentes ») n'est pas un message.",
-          "Demandez-vous ce que le décideur croit déjà. Une histoire qui le confirme demande un graphique ; une histoire qui le contredit demande vos preuves les plus solides et une source reconnue.",
+          "Écrivez votre message en une phrase complète avec un verbe : « Les naissances chez les adolescentes baissent deux fois moins vite dans les trois régions du Nord que la moyenne nationale ; le prochain financement doit donc les cibler. » Un thème (« la fécondité des adolescentes ») n'est pas un message.",
+          "Demandez-vous ce que le décideur croit déjà. Une histoire qui le confirme demande un graphique ; une histoire qui le contredit demande vos preuves les plus solides et une source reconnue.",
           "Ne gardez que les chiffres utiles à la décision. Mettez le reste en annexe pour les questions.",
           "Si vous ne pouvez pas dire le message en 30 secondes, vous n'êtes pas prêt à faire des diapositives."
         ]
       },
       say: {
         en: ["\"You asked whether to expand the programme. The data says yes, in three regions, for one reason.\"", "\"I'll take two minutes, show one chart, and end with a decision for you.\""],
-        fr: ["« Vous vous demandiez s'il fallait étendre le programme. Les données disent oui, dans trois régions, pour une raison. »", "« Je prends deux minutes, je montre un graphique et je termine par une décision à prendre. »"]
+        fr: ["« Vous vous demandiez s'il fallait étendre le programme. Les données disent oui, dans trois régions, pour une raison. »", "« Je prends deux minutes, je montre un graphique et je termine par une décision à prendre. »"]
       }
     },
     {
@@ -55,17 +55,17 @@ export const DATA_STORY = {
           "Ask a colleague who knows the data to try to break your story before a decision maker does."
         ],
         fr: [
-          "Un chiffre seul dit peu de chose. Comparez-le : à l'an dernier, à une autre région, à la cible ou à la moyenne nationale.",
-          "Cherchez l'écart, l'évolution ou la surprise : ce sont les trois histoires les plus fréquentes dans les données.",
-          "Désagrégez. Les moyennes cachent les personnes que le Programme 2030 demande d'atteindre en premier : par âge, sexe, région, niveau de richesse et handicap quand les données le permettent.",
-          "Vérifiez le dénominateur. « Les cas ont augmenté de 40 % » peut signifier que la population a crû, ou que le comptage s'est amélioré.",
-          "Utilisez des sources officielles et citables : enquêtes nationales et recensements, EDS et MICS, World Population Prospects des Nations Unies, tableau de bord de la population mondiale de l'UNFPA.",
+          "Un chiffre seul dit peu de chose. Comparez-le : à l'an dernier, à une autre région, à la cible ou à la moyenne nationale.",
+          "Cherchez l'écart, l'évolution ou la surprise : ce sont les trois histoires les plus fréquentes dans les données.",
+          "Désagrégez. Les moyennes cachent les personnes que le Programme 2030 demande d'atteindre en premier : par âge, sexe, région, niveau de richesse et handicap quand les données le permettent.",
+          "Vérifiez le dénominateur. « Les cas ont augmenté de 40 % » peut signifier que la population a crû, ou que le comptage s'est amélioré.",
+          "Utilisez des sources officielles et citables : enquêtes nationales et recensements, EDS et MICS, World Population Prospects des Nations Unies, tableau de bord de la population mondiale de l'UNFPA.",
           "Demandez à un collègue qui connaît les données de tenter de démonter votre histoire avant qu'un décideur ne le fasse."
         ]
       },
       say: {
         en: ["\"Nationally the rate is improving. But look at the north: it has barely moved since 2015.\"", "\"The surprise is not the total. It's who is left out of it.\""],
-        fr: ["« Au niveau national, le taux s'améliore. Mais regardez le Nord : il a à peine bougé depuis 2015. »", "« La surprise n'est pas le total. C'est qui en est exclu. »"]
+        fr: ["« Au niveau national, le taux s'améliore. Mais regardez le Nord : il a à peine bougé depuis 2015. »", "« La surprise n'est pas le total. C'est qui en est exclu. »"]
       }
     },
     {
@@ -83,18 +83,18 @@ export const DATA_STORY = {
           "Test it: show the chart to someone for five seconds and ask what it says. If they cannot tell you, simplify."
         ],
         fr: [
-          "Adaptez le graphique à la question : une courbe pour une évolution, des barres pour comparer des catégories, un graphique à points pour des écarts, une carte seulement si le lieu est le sujet.",
-          "Évitez la 3D, les camemberts à nombreuses parts et les doubles axes verticaux : difficiles à lire et faciles à mal interpréter.",
-          "Rédigez le titre du graphique comme un message (« Les régions du Nord décrochent ») et non comme une étiquette (« Taux de natalité des adolescentes 2015–2025 »).",
-          "Mettez tout en gris, puis colorez seulement ce qui compte : la région, l'année ou l'écart dont vous parlez.",
+          "Adaptez le graphique à la question : une courbe pour une évolution, des barres pour comparer des catégories, un graphique à points pour des écarts, une carte seulement si le lieu est le sujet.",
+          "Évitez la 3D, les camemberts à nombreuses parts et les doubles axes verticaux : difficiles à lire et faciles à mal interpréter.",
+          "Rédigez le titre du graphique comme un message (« Les régions du Nord décrochent ») et non comme une étiquette (« Taux de natalité des adolescentes 2015–2025 »).",
+          "Mettez tout en gris, puis colorez seulement ce qui compte : la région, l'année ou l'écart dont vous parlez.",
           "Étiquetez directement les courbes et les barres au lieu d'une légende, et retirez quadrillages et bordures inutiles.",
           "Indiquez toujours la source et l'année sous le graphique. Commencez l'axe des barres à zéro.",
-          "Testez : montrez le graphique cinq secondes à quelqu'un et demandez ce qu'il dit. S'il ne peut pas répondre, simplifiez."
+          "Testez : montrez le graphique cinq secondes à quelqu'un et demandez ce qu'il dit. S'il ne peut pas répondre, simplifiez."
         ]
       },
       say: {
         en: ["\"The grey lines are the other regions. Watch the orange one.\"", "\"Source: the 2023 Demographic and Health Survey.\""],
-        fr: ["« Les courbes grises sont les autres régions. Regardez la courbe orange. »", "« Source : Enquête démographique et de santé de 2023. »"]
+        fr: ["« Les courbes grises sont les autres régions. Regardez la courbe orange. »", "« Source : Enquête démographique et de santé de 2023. »"]
       }
     },
     {
@@ -111,17 +111,17 @@ export const DATA_STORY = {
           "Do not exaggerate to make an impact. Decision makers remember who was accurate."
         ],
         fr: [
-          "Traduisez les taux en personnes : « 1 fille sur 5 » s'imagine plus facilement que « 20,3 % ».",
-          "Ramenez les grands nombres à une échelle connue : par jour, par école, par district, ou « de quoi remplir le stade national ».",
-          "Arrondissez à l'oral. Dites « près de la moitié » ou « environ 3 millions », et gardez le chiffre exact sur la diapositive ou dans la note.",
-          "Remplacez les termes techniques : « enfants par femme » plutôt qu'« indice synthétique de fécondité » ; « femmes qui veulent éviter une grossesse sans utiliser de méthode moderne » plutôt que « besoins non satisfaits », au moins la première fois.",
+          "Traduisez les taux en personnes : « 1 fille sur 5 » s'imagine plus facilement que « 20,3 % ».",
+          "Ramenez les grands nombres à une échelle connue : par jour, par école, par district, ou « de quoi remplir le stade national ».",
+          "Arrondissez à l'oral. Dites « près de la moitié » ou « environ 3 millions », et gardez le chiffre exact sur la diapositive ou dans la note.",
+          "Remplacez les termes techniques : « enfants par femme » plutôt qu'« indice synthétique de fécondité » ; « femmes qui veulent éviter une grossesse sans utiliser de méthode moderne » plutôt que « besoins non satisfaits », au moins la première fois.",
           "Associez un chiffre à une personne. Le court récit, avec son accord, d'une sage-femme ou d'une jeune femme rend la statistique réelle. N'identifiez jamais quelqu'un sans permission.",
           "N'exagérez pas pour marquer les esprits. Les décideurs se souviennent de qui était exact."
         ]
       },
       say: {
         en: ["\"Every day in this region, about [number] girls under 18 give birth. That is [a full secondary school], every day.\"", "\"Behind this figure is [first name], a midwife in [district], who told us…\""],
-        fr: ["« Chaque jour dans cette région, environ [nombre] filles de moins de 18 ans accouchent. C'est [un lycée entier], chaque jour. »", "« Derrière ce chiffre, il y a [prénom], sage-femme à [district], qui nous a dit… »"]
+        fr: ["« Chaque jour dans cette région, environ [nombre] filles de moins de 18 ans accouchent. C'est [un lycée entier], chaque jour. »", "« Derrière ce chiffre, il y a [prénom], sage-femme à [district], qui nous a dit… »"]
       }
     },
     {
@@ -139,16 +139,16 @@ export const DATA_STORY = {
         ],
         fr: [
           "Commencez par la réponse, puis les preuves. Un public de haut niveau décide dans la première minute s'il continue d'écouter.",
-          "Utilisez Quoi ? Et alors ? Et maintenant ? : ce que montrent les données, pourquoi c'est important pour ses objectifs, et ce que vous proposez.",
+          "Utilisez Quoi ? Et alors ? Et maintenant ? : ce que montrent les données, pourquoi c'est important pour ses objectifs, et ce que vous proposez.",
           "Un graphique par idée, trois idées au maximum. S'il en faut plus, vous présentez un rapport, pas une histoire.",
-          "Terminez par une demande précise : une décision, une ligne budgétaire, une signature, une réunion. Dites qui fait quoi et pour quand.",
-          "Préparez une page à laisser après la réunion : le message, le graphique, la source et la demande.",
+          "Terminez par une demande précise : une décision, une ligne budgétaire, une signature, une réunion. Dites qui fait quoi et pour quand.",
+          "Préparez une page à laisser après la réunion : le message, le graphique, la source et la demande.",
           "Répétez à voix haute avec un chronomètre. Deux minutes, c'est environ 250 mots à l'oral."
         ]
       },
       say: {
         en: ["\"In short: the gap is closing everywhere except the north. If we act this year, we can halve it by 2030. I'm asking you to approve…\"", "\"What this means for your target is…\""],
-        fr: ["« En bref : l'écart se réduit partout sauf dans le Nord. Si nous agissons cette année, nous pouvons le réduire de moitié d'ici 2030. Je vous demande d'approuver… »", "« Concrètement, pour votre objectif, cela signifie que… »"]
+        fr: ["« En bref : l'écart se réduit partout sauf dans le Nord. Si nous agissons cette année, nous pouvons le réduire de moitié d'ici 2030. Je vous demande d'approuver… »", "« Concrètement, pour votre objectif, cela signifie que… »"]
       }
     },
     {
@@ -165,23 +165,23 @@ export const DATA_STORY = {
           "Protect privacy: never show data that could identify a person or a small community, especially on sensitive topics such as gender-based violence."
         ],
         fr: [
-          "Connaissez les limites de vos données avant de présenter : taille de l'échantillon, année de l'enquête, marge d'erreur et ce qui n'a pas été mesuré.",
+          "Connaissez les limites de vos données avant de présenter : taille de l'échantillon, année de l'enquête, marge d'erreur et ce qui n'a pas été mesuré.",
           "Dites ce que les données ne permettent pas d'affirmer. Cela renforce la confiance au lieu de l'affaiblir.",
-          "Séparez les faits de votre interprétation : « L'enquête montre… ; notre lecture est… »",
+          "Séparez les faits de votre interprétation : « L'enquête montre… ; notre lecture est… »",
           "Si vous ne savez pas, dites-le et promettez une réponse précise à une date fixée. Puis tenez parole.",
           "Quand quelqu'un avance un autre chiffre, demandez la source et comparez définitions et années avant de débattre.",
-          "Protégez la vie privée : ne montrez jamais de données permettant d'identifier une personne ou une petite communauté, surtout sur des sujets sensibles comme les violences basées sur le genre."
+          "Protégez la vie privée : ne montrez jamais de données permettant d'identifier une personne ou une petite communauté, surtout sur des sujets sensibles comme les violences basées sur le genre."
         ]
       },
       say: {
         en: ["\"That's a fair challenge. The survey covers 2023, so it doesn't yet show this year's campaign.\"", "\"I don't have that breakdown with me. You'll have it by Thursday.\""],
-        fr: ["« La remarque est juste. L'enquête porte sur 2023 : elle ne montre pas encore la campagne de cette année. »", "« Je n'ai pas cette ventilation sous la main. Vous l'aurez jeudi. »"]
+        fr: ["« La remarque est juste. L'enquête porte sur 2023 : elle ne montre pas encore la campagne de cette année. »", "« Je n'ai pas cette ventilation sous la main. Vous l'aurez jeudi. »"]
       }
     }
   ],
   templates: [
     {
-      title: { en: "Data story one-pager", fr: "Fiche « histoire de données » en une page" },
+      title: { en: "Data story one-pager", fr: "Fiche « histoire de données » en une page" },
       text: {
         en: `AUDIENCE: [who decides]          DECISION NEEDED: [what, by when]
 MESSAGE (one sentence with a verb):
@@ -200,8 +200,8 @@ HUMAN SCALE: [1 in X … / per day … / one person's story, with consent]
 LIMITS: [sample, year, what was not measured]
 
 THE ASK: [who does what by when]`,
-        fr: `PUBLIC : [qui décide]          DÉCISION ATTENDUE : [quoi, pour quand]
-MESSAGE (une phrase avec un verbe) :
+        fr: `PUBLIC : [qui décide]          DÉCISION ATTENDUE : [quoi, pour quand]
+MESSAGE (une phrase avec un verbe) :
   [ ]
 
 PREUVES CLÉS (3 au maximum)
@@ -209,14 +209,14 @@ PREUVES CLÉS (3 au maximum)
   2. [ ]
   3. [ ]
 
-GRAPHIQUE : titre = le message : « [ ] »
-  Type : [courbe / barres / points / carte]   Mise en relief : [ce qui est coloré]
+GRAPHIQUE : titre = le message : « [ ] »
+  Type : [courbe / barres / points / carte]   Mise en relief : [ce qui est coloré]
 
-ÉCHELLE HUMAINE : [1 sur X … / par jour … / récit d'une personne, avec son accord]
+ÉCHELLE HUMAINE : [1 sur X … / par jour … / récit d'une personne, avec son accord]
 
-LIMITES : [échantillon, année, ce qui n'a pas été mesuré]
+LIMITES : [échantillon, année, ce qui n'a pas été mesuré]
 
-LA DEMANDE : [qui fait quoi, pour quand]`
+LA DEMANDE : [qui fait quoi, pour quand]`
       }
     },
     {
@@ -228,12 +228,12 @@ LA DEMANDE : [qui fait quoi, pour quand]`
 1:15  HUMAN SCALE    "[1 in X … / a short story]."
 1:35  NOW WHAT?      "I propose … I am asking you to [decision] by [date]."
 1:55  CLOSE          "Here is a one-page summary. Happy to take questions."`,
-        fr: `0:00  LA RÉPONSE       « [Message en une phrase.] »
-0:15  QUOI ?           « [La comparaison ou tendance], selon [source, année]. »
-0:45  ET ALORS ?       « C'est important pour [son objectif / budget / mandat] parce que… »
-1:15  ÉCHELLE HUMAINE  « [1 sur X… / un court récit]. »
-1:35  ET MAINTENANT ?  « Je propose… Je vous demande de [décision] d'ici [date]. »
-1:55  CONCLUSION       « Voici une synthèse d'une page. Je réponds volontiers à vos questions. »`
+        fr: `0:00  LA RÉPONSE       « [Message en une phrase.] »
+0:15  QUOI ?           « [La comparaison ou tendance], selon [source, année]. »
+0:45  ET ALORS ?       « C'est important pour [son objectif / budget / mandat] parce que… »
+1:15  ÉCHELLE HUMAINE  « [1 sur X… / un court récit]. »
+1:35  ET MAINTENANT ?  « Je propose… Je vous demande de [décision] d'ici [date]. »
+1:55  CONCLUSION       « Voici une synthèse d'une page. Je réponds volontiers à vos questions. »`
       }
     },
     {
@@ -251,7 +251,7 @@ LA DEMANDE : [qui fait quoi, pour quand]`
         fr: `[ ] Une idée par graphique
 [ ] Le titre énonce le message, pas le thème
 [ ] Bon type de graphique (évolution = courbe, comparaison = barres)
-[ ] Une couleur de mise en relief ; le reste en gris
+[ ] Une couleur de mise en relief ; le reste en gris
 [ ] Étiquettes directes, sans légende, quadrillage ni 3D inutiles
 [ ] L'axe des barres commence à zéro
 [ ] Source et année sous le graphique
@@ -307,8 +307,8 @@ export const WRITING = {
           "Write the way you would explain it to a respected colleague over coffee, then tidy it up."
         ],
         fr: [
-          "Avant d'écrire, répondez à trois questions : qui va lire, que sait-il déjà, et que doit-il faire après la lecture ?",
-          "Placez l'essentiel en premier : la conclusion ou la demande dans les deux premières lignes. La plupart des dirigeants s'arrêtent là.",
+          "Avant d'écrire, répondez à trois questions : qui va lire, que sait-il déjà, et que doit-il faire après la lecture ?",
+          "Placez l'essentiel en premier : la conclusion ou la demande dans les deux premières lignes. La plupart des dirigeants s'arrêtent là.",
           "Écrivez l'idée principale, puis les raisons, puis les détails. Le contexte va à la fin ou en annexe.",
           "Un document, un objectif. Si vous demandez deux décisions, envisagez deux notes.",
           "Écrivez comme si vous l'expliquiez à un collègue respecté autour d'un café, puis mettez en forme."
@@ -316,7 +316,7 @@ export const WRITING = {
       },
       say: {
         en: ["\"Decision needed by Friday: approve the revised workplan so funds can be released.\"", "\"In short: we recommend option B, for three reasons.\""],
-        fr: ["« Décision requise d'ici vendredi : approuver le plan de travail révisé pour débloquer les fonds. »", "« En bref : nous recommandons l'option B, pour trois raisons. »"]
+        fr: ["« Décision requise d'ici vendredi : approuver le plan de travail révisé pour débloquer les fonds. »", "« En bref : nous recommandons l'option B, pour trois raisons. »"]
       }
     },
     {
@@ -333,7 +333,7 @@ export const WRITING = {
           "Respect the format and length your office uses. Two pages read in full beat six pages skimmed."
         ],
         fr: [
-          "Utilisez une structure fixe pour que le lecteur sache où regarder : objet, messages clés, contexte, enjeux et options, recommandation, annexes.",
+          "Utilisez une structure fixe pour que le lecteur sache où regarder : objet, messages clés, contexte, enjeux et options, recommandation, annexes.",
           "Les messages clés sont les phrases que votre responsable peut dire à voix haute. Rédigez-les en phrases complètes, pas en titres.",
           "Pour chaque option, indiquez en une ligne l'avantage, le risque et le coût. Recommandez-en une et dites pourquoi.",
           "Pour une réunion, ajoutez qui sera présent, ce que chacun veut, et la question difficile probable avec une réponse suggérée.",
@@ -343,7 +343,7 @@ export const WRITING = {
       },
       say: {
         en: ["\"Key message 1: UNFPA welcomes the Ministry's new strategy and is ready to support its rollout in the three priority regions.\"", "\"Likely question: why not nationwide? Suggested answer: …\""],
-        fr: ["« Message clé 1 : l'UNFPA salue la nouvelle stratégie du ministère et se tient prêt à appuyer son déploiement dans les trois régions prioritaires. »", "« Question probable : pourquoi pas à l'échelle nationale ? Réponse suggérée : … »"]
+        fr: ["« Message clé 1 : l'UNFPA salue la nouvelle stratégie du ministère et se tient prêt à appuyer son déploiement dans les trois régions prioritaires. »", "« Question probable : pourquoi pas à l'échelle nationale ? Réponse suggérée : … »"]
       }
     },
     {
@@ -360,8 +360,8 @@ export const WRITING = {
           "In bilingual settings, write both versions yourself or have them checked. A literal translation often sounds wrong when spoken."
         ],
         fr: [
-          "Trois messages clés, chacun appuyé par une preuve : un fait, un exemple ou un récit.",
-          "Écrivez pour l'oreille : phrases courtes, une idée chacune, des mots de la conversation courante.",
+          "Trois messages clés, chacun appuyé par une preuve : un fait, un exemple ou un récit.",
+          "Écrivez pour l'oreille : phrases courtes, une idée chacune, des mots de la conversation courante.",
           "Lisez chaque point à voix haute. Si vous manquez de souffle, coupez la phrase.",
           "Ajoutez une phrase d'ouverture et une phrase de conclusion qui reprend le message principal.",
           "Préparez des réponses aux trois questions les plus difficiles, et une formule pour ce que vous ne pouvez pas aborder.",
@@ -370,7 +370,7 @@ export const WRITING = {
       },
       say: {
         en: ["\"If you remember one thing today, let it be this: …\"", "\"That's a matter for the government to decide. What I can tell you is what the evidence shows: …\""],
-        fr: ["« Si vous ne retenez qu'une chose aujourd'hui, retenez ceci : … »", "« Cette décision revient au gouvernement. Ce que je peux vous dire, c'est ce que montrent les données : … »"]
+        fr: ["« Si vous ne retenez qu'une chose aujourd'hui, retenez ceci : … »", "« Cette décision revient au gouvernement. Ce que je peux vous dire, c'est ce que montrent les données : … »"]
       }
     },
     {
@@ -387,17 +387,17 @@ export const WRITING = {
           "Write the subject and greeting in the reader's working language when you can, and keep the tone courteous: emails are often forwarded."
         ],
         fr: [
-          "Faites travailler l'objet : dites ce dont vous avez besoin et pour quand, par exemple « DÉCISION avant le 14 nov. : lieu de l'atelier régional ».",
+          "Faites travailler l'objet : dites ce dont vous avez besoin et pour quand, par exemple « DÉCISION avant le 14 nov. : lieu de l'atelier régional ».",
           "Placez la demande dans la première phrase, puis la raison, puis les détails.",
           "Un courriel, une demande. S'il y en a plusieurs, numérotez-les pour que le lecteur réponde par numéro.",
-          "Proposez des options avec un choix par défaut : « Sauf avis contraire d'ici jeudi, je retiens l'option A. »",
+          "Proposez des options avec un choix par défaut : « Sauf avis contraire d'ici jeudi, je retiens l'option A. »",
           "Restez assez court pour être lu sur un téléphone sans faire défiler. Joignez les détails plutôt que de les coller.",
-          "Rédigez l'objet et la salutation dans la langue de travail du destinataire si possible, et restez courtois : les courriels sont souvent transférés."
+          "Rédigez l'objet et la salutation dans la langue de travail du destinataire si possible, et restez courtois : les courriels sont souvent transférés."
         ]
       },
       say: {
         en: ["\"Could you confirm by Wednesday whether we can use your budget line for the venue?\"", "\"No reply needed unless you disagree.\""],
-        fr: ["« Pourriez-vous confirmer d'ici mercredi si nous pouvons utiliser votre ligne budgétaire pour la salle ? »", "« Pas de réponse nécessaire, sauf désaccord. »"]
+        fr: ["« Pourriez-vous confirmer d'ici mercredi si nous pouvons utiliser votre ligne budgétaire pour la salle ? »", "« Pas de réponse nécessaire, sauf désaccord. »"]
       }
     },
     {
@@ -426,7 +426,7 @@ export const WRITING = {
       },
       say: {
         en: ["\"Every year on 11 July we count people. This year, let's count the choices they don't have.\"", "\"Some will say the cost is too high. The cost of waiting is higher: …\""],
-        fr: ["« Chaque 11 juillet, nous comptons les gens. Cette année, comptons les choix qui leur manquent. »", "« Certains diront que le coût est trop élevé. Le coût de l'attente l'est davantage : … »"]
+        fr: ["« Chaque 11 juillet, nous comptons les gens. Cette année, comptons les choix qui leur manquent. »", "« Certains diront que le coût est trop élevé. Le coût de l'attente l'est davantage : … »"]
       }
     },
     {
@@ -446,7 +446,7 @@ export const WRITING = {
         fr: [
           "Laissez reposer le brouillon, même dix minutes, puis relisez-le comme le destinataire.",
           "Supprimez chaque mot qui n'ajoute pas de sens. La plupart des premiers jets peuvent perdre un quart de leur longueur.",
-          "Préférez la voix active et des verbes concrets : « Le ministère a approuvé le plan », plutôt que « L'approbation du plan a été donnée ».",
+          "Préférez la voix active et des verbes concrets : « Le ministère a approuvé le plan », plutôt que « L'approbation du plan a été donnée ».",
           "Développez les sigles à leur première occurrence, ou supprimez-les.",
           "Utilisez un langage inclusif et vérifiez les noms, titres et l'ordre protocolaire.",
           "Suivez le Manuel de rédaction des Nations Unies pour les documents officiels, et UNTERM pour la terminologie officielle en français et en anglais.",
@@ -455,7 +455,7 @@ export const WRITING = {
       },
       say: {
         en: ["\"Can you read this in two minutes and tell me the one thing it asks you to do?\"", "\"I cut it from three pages to one. Here's what moved to the annex.\""],
-        fr: ["« Pouvez-vous lire ceci en deux minutes et me dire la seule chose qu'on vous demande ? »", "« Je l'ai réduit de trois pages à une. Voici ce qui est passé en annexe. »"]
+        fr: ["« Pouvez-vous lire ceci en deux minutes et me dire la seule chose qu'on vous demande ? »", "« Je l'ai réduit de trois pages à une. Voici ce qui est passé en annexe. »"]
       }
     }
   ],
@@ -486,8 +486,8 @@ SUBJECT: [meeting / decision]                PREPARED BY: [ ]
 6. FOR MEETINGS: participants and what they want; likely hard question and suggested answer
 
 ANNEXES: [data, bios, previous correspondence]`,
-        fr: `NOTE D'INFORMATION À L'ATTENTION DE : [nom, fonction]     DATE : [ ]
-OBJET : [réunion / décision]                PRÉPARÉE PAR : [ ]
+        fr: `NOTE D'INFORMATION À L'ATTENTION DE : [nom, fonction]     DATE : [ ]
+OBJET : [réunion / décision]                PRÉPARÉE PAR : [ ]
 
 1. OBJET (une ligne)
    [Vous informer en vue de… / Solliciter votre décision sur…]
@@ -500,15 +500,15 @@ OBJET : [réunion / décision]                PRÉPARÉE PAR : [ ]
 3. CONTEXTE (3 à 5 lignes, faits avec sources et dates)
 
 4. ENJEUX ET OPTIONS
-   Option A : [avantage] / [risque] / [coût]
-   Option B : [avantage] / [risque] / [coût]
+   Option A : [avantage] / [risque] / [coût]
+   Option B : [avantage] / [risque] / [coût]
 
 5. RECOMMANDATION
    [Option retenue et pourquoi, en deux lignes]
 
-6. POUR LES RÉUNIONS : participants et leurs attentes ; question difficile probable et réponse suggérée
+6. POUR LES RÉUNIONS : participants et leurs attentes ; question difficile probable et réponse suggérée
 
-ANNEXES : [données, biographies, correspondance antérieure]`
+ANNEXES : [données, biographies, correspondance antérieure]`
       }
     },
     {
@@ -531,23 +531,23 @@ HARD QUESTIONS
   Q: [ ]  A: [ ]
   Q: [ ]  A: [ ]
 DO NOT DISCUSS: [topic] → "That is a matter for …"`,
-        fr: `OCCASION : [ ]     ORATEUR : [ ]     DURÉE : [x min]
+        fr: `OCCASION : [ ]     ORATEUR : [ ]     DURÉE : [x min]
 
-OUVERTURE : [une ligne : remerciements, pourquoi nous sommes là]
+OUVERTURE : [une ligne : remerciements, pourquoi nous sommes là]
 
-MESSAGE 1 : [ ]
-  Preuve : [fait / exemple / récit]
-MESSAGE 2 : [ ]
-  Preuve : [ ]
-MESSAGE 3 : [ ]
-  Preuve : [ ]
+MESSAGE 1 : [ ]
+  Preuve : [fait / exemple / récit]
+MESSAGE 2 : [ ]
+  Preuve : [ ]
+MESSAGE 3 : [ ]
+  Preuve : [ ]
 
-CONCLUSION : [reprendre le message principal + la demande]
+CONCLUSION : [reprendre le message principal + la demande]
 
 QUESTIONS DIFFICILES
-  Q : [ ]  R : [ ]
-  Q : [ ]  R : [ ]
-À NE PAS ABORDER : [sujet] → « Cette question relève de… »`
+  Q : [ ]  R : [ ]
+  Q : [ ]  R : [ ]
+À NE PAS ABORDER : [sujet] → « Cette question relève de… »`
       }
     },
     {
@@ -570,7 +570,7 @@ Unless I hear otherwise by [date], I will proceed with [option].
 
 Thank you,
 [name]`,
-        fr: `OBJET : [ACTION / DÉCISION / POUR INFO] avant le [date] : [sujet en 5 mots]
+        fr: `OBJET : [ACTION / DÉCISION / POUR INFO] avant le [date] : [sujet en 5 mots]
 
 Madame, Monsieur / Cher [nom],
 
@@ -583,7 +583,7 @@ Madame, Monsieur / Cher [nom],
   2. [ ]
 Sauf avis contraire d'ici le [date], je retiendrai [option].
 
-[Détails ou pièce jointe : …]
+[Détails ou pièce jointe : …]
 
 Bien cordialement,
 [nom]`
@@ -604,18 +604,18 @@ CLOSING LINE: [echo the opening image or argument]
 
 AUTHOR LINE: [name, title]      LENGTH: [600–800 words]
 CLEARANCE: [who must approve, by when]`,
-        fr: `ACCROCHE D'ACTUALITÉ : [événement / date / nouvelles données]
-IDÉE DE TITRE : [ ]
+        fr: `ACCROCHE D'ACTUALITÉ : [événement / date / nouvelles données]
+IDÉE DE TITRE : [ ]
 
-PARA 1 – L'ARGUMENT : [une affirmation claire]
-PARA 2 – POURQUOI MAINTENANT : [l'accroche, les enjeux]
-PARA 3–4 – PREUVES : [2 ou 3 faits sourcés] + [un exemple humain]
-PARA 5 – L'OBJECTION : « Certains diront que… Pourtant… »
-PARA 6 – CE QUI DOIT SE PASSER : [qui fait quoi]
-PHRASE FINALE : [reprendre l'image ou l'argument d'ouverture]
+PARA 1 – L'ARGUMENT : [une affirmation claire]
+PARA 2 – POURQUOI MAINTENANT : [l'accroche, les enjeux]
+PARA 3–4 – PREUVES : [2 ou 3 faits sourcés] + [un exemple humain]
+PARA 5 – L'OBJECTION : « Certains diront que… Pourtant… »
+PARA 6 – CE QUI DOIT SE PASSER : [qui fait quoi]
+PHRASE FINALE : [reprendre l'image ou l'argument d'ouverture]
 
-SIGNATURE : [nom, fonction]      LONGUEUR : [600 à 800 mots]
-AUTORISATION : [qui doit approuver, pour quand]`
+SIGNATURE : [nom, fonction]      LONGUEUR : [600 à 800 mots]
+AUTORISATION : [qui doit approuver, pour quand]`
       }
     }
   ],

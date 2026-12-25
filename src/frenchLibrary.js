@@ -4,14 +4,14 @@
 // Text is [English, French]. Video titles stay as published on YouTube.
 
 export const FR_THEMES = [
-  { k: "learning", t: ["Start here: methods and advice", "Pour commencer : méthodes et conseils"],
+  { k: "learning", t: ["Start here: methods and advice", "Pour commencer : méthodes et conseils"],
     d: ["How to assess your level, keep progressing at an advanced level and speak without freezing.", "Évaluer son niveau, continuer à progresser à un niveau avancé et parler sans bloquer."] },
   { k: "pronunciation", t: ["Pronunciation, liaisons and accents", "Prononciation, liaisons et accents"],
     d: ["The sounds that cause misunderstanding (u/ou, the French r, nasal vowels), liaisons and regional accents.", "Les sons qui créent des malentendus (u/ou, le r, les voyelles nasales), les liaisons et les accents régionaux."] },
   { k: "grammar", t: ["Grammar and tenses", "Grammaire et temps"],
     d: ["The subjunctive, past tenses, pronouns en and y, and the structures of spoken French.", "Le subjonctif, les temps du passé, les pronoms en et y, et les structures du français parlé."] },
   { k: "errors", t: ["Common mistakes", "Fautes fréquentes"],
-    d: ["Mistakes learners and native speakers make: prepositions, verbs, spelling and expressions to avoid.", "Les fautes des apprenants et des francophones : prépositions, verbes, orthographe et formules à éviter."] },
+    d: ["Mistakes learners and native speakers make: prepositions, verbs, spelling and expressions to avoid.", "Les fautes des apprenants et des francophones : prépositions, verbes, orthographe et formules à éviter."] },
   { k: "vocab", t: ["Advanced vocabulary", "Vocabulaire avancé"],
     d: ["Precise words, nuances and level tests, from B2 to C2.", "Des mots précis, des nuances et des tests de niveau, du B2 au C2."] },
   { k: "expressions", t: ["Idiomatic expressions", "Expressions idiomatiques"],
@@ -20,8 +20,8 @@ export const FR_THEMES = [
     d: ["Emails, letters, dictations and tips for writing clearly in French.", "Courriels, lettres, dictées et conseils pour écrire clairement en français."] },
   { k: "culture", t: ["Cultural codes and interculturality", "Codes culturels et interculturalité"],
     d: ["Greetings, politeness, social occasions and the misunderstandings to avoid across the French-speaking world.", "Salutations, politesse, occasions sociales et malentendus à éviter dans le monde francophone."] },
-  { k: "listening", t: ["Listening: interviews and conversations", "Compréhension orale : interviews et conversations"],
-    d: ["Natural French on topics that matter: interviews, conversations and street interviews at B2–C1.", "Un français naturel sur des sujets de fond : interviews, conversations et micro-trottoirs de niveau B2-C1."] },
+  { k: "listening", t: ["Listening: interviews and conversations", "Compréhension orale : interviews et conversations"],
+    d: ["Natural French on topics that matter: interviews, conversations and street interviews at B2–C1.", "Un français naturel sur des sujets de fond : interviews, conversations et micro-trottoirs de niveau B2-C1."] },
   { k: "familiar", t: ["Informal French and slang", "Français familier et argot"],
     d: ["Informal language to understand rather than use at work.", "Une langue familière à comprendre plutôt qu'à employer au travail."] },
   { k: "exams", t: ["DELF, DALF and TCF", "DELF, DALF et TCF"],

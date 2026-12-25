@@ -1,7 +1,7 @@
 import { useState, useMemo } from "react";
 import { KeyRound, CheckCircle2, ShieldCheck } from "lucide-react";
 import AICoachModule from "./AICoachModule.jsx";
-import { aiMode, aiProvider, aiErrorKind, connectWithKey, disconnectKey, connectWithCode, disconnectCode } from "./aiClient.js";
+import { aiMode, aiProvider, aiErrorKind, aiErrorDetail, connectWithKey, disconnectKey, connectWithCode, disconnectCode } from "./aiClient.js";
 import { buildPortalMap, NAV_TABS } from "./portalContext.js";
 import { SM, CI } from "../data.js";
 import { FR_TITLES } from "../curriculumFr.js";
@@ -35,9 +35,11 @@ function Connection({ t, mode, onChange, notice }) {
     } catch (e) {
       // "other" can be something the key's owner must fix, such as a region or
       // plan limit, so Google's or Anthropic's own message is shown.
+      if (e.message === "key_id_not_key") { setErr(t.keyIdNotKey); setBusy(false); return; }
       const kind = aiErrorKind(e);
       const bad = mode === "code" ? t.badCode : t.badKey;
-      setErr(kind === "network" ? t.netError : kind === "auth" ? bad : (e.message || bad));
+      const detail = aiErrorDetail(e);
+      setErr(kind === "network" ? t.netError : kind === "auth" ? bad + (detail ? " (" + detail + ")" : "") : (e.message || bad));
     }
     setBusy(false);
   }

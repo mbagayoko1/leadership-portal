@@ -19,12 +19,12 @@ export const SKILLS = [
     title: { en: "Meeting facilitation", fr: "Animation de réunions" },
     sub: {
       en: "Run meetings that produce decisions: design the agenda, open well, guide the discussion, capture notes, wrap up and follow through.",
-      fr: "Animez des réunions qui aboutissent à des décisions : concevoir l'ordre du jour, bien ouvrir, guider les échanges, prendre des notes, conclure et assurer le suivi."
+      fr: "Animez des réunions qui aboutissent à des décisions : concevoir l'ordre du jour, bien ouvrir, guider les échanges, prendre des notes, conclure et assurer le suivi."
     },
     stages: [
       {
         id: "fac-prep",
-        title: { en: "Before: purpose and agenda", fr: "Avant : objectif et ordre du jour" },
+        title: { en: "Before: purpose and agenda", fr: "Avant : objectif et ordre du jour" },
         goal: { en: "Know why the meeting exists, what it must produce and who needs to be there.", fr: "Savoir pourquoi la réunion existe, ce qu'elle doit produire et qui doit y être." },
         tips: {
           en: [
@@ -37,23 +37,23 @@ export const SKILLS = [
             "Check the room and technology 15 minutes early: camera, microphone, screen sharing, seating."
           ],
           fr: [
-            "Écrivez l'objectif en une phrase et les résultats attendus comme des livrables : « une décision sur… », « une liste de… », « un accord sur… ». S'il n'y a pas de résultat attendu, envoyez plutôt un courriel.",
-            "Formulez les points de l'ordre du jour comme des questions auxquelles le groupe doit répondre (« Quels deux districts prioriser ? »), chacun avec une durée et un responsable.",
-            "N'invitez que les personnes nécessaires pour décider ou contribuer ; partagez le compte rendu avec les autres.",
-            "Attribuez les rôles à l'avance : animateur, preneur de notes, gardien du temps et, en réunion hybride, une personne qui suit le chat et les participants à distance.",
+            "Écrivez l'objectif en une phrase et les résultats attendus comme des livrables : « une décision sur… », « une liste de… », « un accord sur… ». S'il n'y a pas de résultat attendu, envoyez plutôt un courriel.",
+            "Formulez les points de l'ordre du jour comme des questions auxquelles le groupe doit répondre (« Quels deux districts prioriser ? »), chacun avec une durée et un responsable.",
+            "N'invitez que les personnes nécessaires pour décider ou contribuer ; partagez le compte rendu avec les autres.",
+            "Attribuez les rôles à l'avance : animateur, preneur de notes, gardien du temps et, en réunion hybride, une personne qui suit le chat et les participants à distance.",
             "Envoyez l'ordre du jour et les documents au moins 48 heures avant, avec la question sur laquelle vous voulez que chacun réfléchisse.",
-            "Prévoyez la langue et l'accessibilité : interprétation EN/FR, documents dans les deux langues si possible, sous-titres, salles et liens accessibles.",
-            "Vérifiez la salle et la technique 15 minutes avant : caméra, micro, partage d'écran, disposition."
+            "Prévoyez la langue et l'accessibilité : interprétation EN/FR, documents dans les deux langues si possible, sous-titres, salles et liens accessibles.",
+            "Vérifiez la salle et la technique 15 minutes avant : caméra, micro, partage d'écran, disposition."
           ]
         },
         say: {
           en: ["\"The purpose of this meeting is…; by the end we will have…\"", "\"Please read the two-page note before Thursday and come with your answer to one question: …\"", "\"Could you take the notes / keep time for us today?\""],
-          fr: ["« Cette réunion a pour objectif… ; à la fin, nous aurons… »", "« Merci de lire la note de deux pages avant jeudi et de venir avec votre réponse à une question : … »", "« Pourriez-vous prendre les notes / gérer le temps aujourd'hui ? »"]
+          fr: ["« Cette réunion a pour objectif… ; à la fin, nous aurons… »", "« Merci de lire la note de deux pages avant jeudi et de venir avec votre réponse à une question : … »", "« Pourriez-vous prendre les notes / gérer le temps aujourd'hui ? »"]
         }
       },
       {
         id: "fac-open",
-        title: { en: "Opening: the first five minutes", fr: "Ouverture : les cinq premières minutes" },
+        title: { en: "Opening: the first five minutes", fr: "Ouverture : les cinq premières minutes" },
         goal: { en: "Set direction, agreements and energy so the group can work.", fr: "Donner le cap, les règles et l'énergie pour que le groupe puisse travailler." },
         tips: {
           en: [
@@ -65,22 +65,22 @@ export const SKILLS = [
             "In hybrid meetings, greet remote participants first and by name."
           ],
           fr: [
-            "Commencez à l'heure, même s'il manque des personnes : cela récompense celles qui sont ponctuelles.",
-            "Rappelez l'objectif, les résultats attendus et l'ordre du jour, et validez-les avec le groupe : « Manque-t-il quelque chose ? »",
-            "Convenez de règles de travail : une personne parle à la fois, téléphones rangés, caméras allumées si possible, et la règle de Chatham House si le sujet est sensible.",
-            "Présentez les rôles (preneur de notes, gardien du temps) et le mode de décision : consensus, consultation puis décision du responsable, ou vote.",
-            "Faites un tour d'inclusion rapide pour que chacun s'exprime tôt : un mot, ou une attente.",
+            "Commencez à l'heure, même s'il manque des personnes : cela récompense celles qui sont ponctuelles.",
+            "Rappelez l'objectif, les résultats attendus et l'ordre du jour, et validez-les avec le groupe : « Manque-t-il quelque chose ? »",
+            "Convenez de règles de travail : une personne parle à la fois, téléphones rangés, caméras allumées si possible, et la règle de Chatham House si le sujet est sensible.",
+            "Présentez les rôles (preneur de notes, gardien du temps) et le mode de décision : consensus, consultation puis décision du responsable, ou vote.",
+            "Faites un tour d'inclusion rapide pour que chacun s'exprime tôt : un mot, ou une attente.",
             "En réunion hybride, saluez d'abord les participants à distance, par leur nom."
           ]
         },
         say: {
           en: ["\"Welcome. We have 60 minutes, and by the end we want…\"", "\"On decisions: we'll discuss together, and [name] will decide before we close.\"", "\"A quick round: in one word, how are you arriving today?\""],
-          fr: ["« Bienvenue. Nous avons 60 minutes et, à la fin, nous voulons… »", "« Pour les décisions : nous en discutons ensemble, et [nom] tranchera avant la fin. »", "« Un tour rapide : en un mot, dans quel état d'esprit arrivez-vous ? »"]
+          fr: ["« Bienvenue. Nous avons 60 minutes et, à la fin, nous voulons… »", "« Pour les décisions : nous en discutons ensemble, et [nom] tranchera avant la fin. »", "« Un tour rapide : en un mot, dans quel état d'esprit arrivez-vous ? »"]
         }
       },
       {
         id: "fac-run",
-        title: { en: "During: guide the discussion", fr: "Pendant : guider les échanges" },
+        title: { en: "During: guide the discussion", fr: "Pendant : guider les échanges" },
         goal: { en: "Keep the conversation focused, fair and moving toward the outcomes.", fr: "Garder des échanges ciblés, équitables et orientés vers les résultats." },
         tips: {
           en: [
@@ -93,18 +93,18 @@ export const SKILLS = [
             "When many want to speak, keep a speaking list, and invite quieter people by name, gently."
           ],
           fr: [
-            "Restez neutre sur le fond quand vous animez ; si vous voulez donner votre avis, dites que vous sortez de votre rôle.",
-            "Reformulez et résumez souvent : cela montre votre écoute et garde le groupe aligné.",
-            "Utilisez des formats qui donnent la parole à tous : un tour de table, 1-2-4-Tous (seul, à deux, à quatre, en plénière) ou l'écriture silencieuse avant la discussion.",
+            "Restez neutre sur le fond quand vous animez ; si vous voulez donner votre avis, dites que vous sortez de votre rôle.",
+            "Reformulez et résumez souvent : cela montre votre écoute et garde le groupe aligné.",
+            "Utilisez des formats qui donnent la parole à tous : un tour de table, 1-2-4-Tous (seul, à deux, à quatre, en plénière) ou l'écriture silencieuse avant la discussion.",
             "Demandez aux personnes les plus haut placées de parler en dernier sur les questions clés, pour libérer la parole des autres.",
-            "Tenez un « parking » pour les points utiles mais hors sujet, et revenez-y avant de conclure.",
-            "Gérez le temps à voix haute : « Il nous reste dix minutes sur ce point. »",
+            "Tenez un « parking » pour les points utiles mais hors sujet, et revenez-y avant de conclure.",
+            "Gérez le temps à voix haute : « Il nous reste dix minutes sur ce point. »",
             "Quand beaucoup veulent parler, tenez une liste des intervenants et invitez les plus discrets par leur nom, avec délicatesse."
           ]
         },
         say: {
           en: ["\"Let me check I've understood: you're saying… Is that right?\"", "\"We haven't heard from the field offices yet. [Name], what's your view?\"", "\"That's important; I'll put it in the parking lot so we can finish this decision.\""],
-          fr: ["« Je vérifie que j'ai bien compris : vous dites que… C'est bien cela ? »", "« Nous n'avons pas encore entendu les bureaux de terrain. [Nom], quel est votre avis ? »", "« C'est important ; je le mets au parking pour que nous terminions cette décision. »"]
+          fr: ["« Je vérifie que j'ai bien compris : vous dites que… C'est bien cela ? »", "« Nous n'avons pas encore entendu les bureaux de terrain. [Nom], quel est votre avis ? »", "« C'est important ; je le mets au parking pour que nous terminions cette décision. »"]
         }
       },
       {
@@ -121,9 +121,9 @@ export const SKILLS = [
             "If the technology fails, switch to the back-up (phone line, shared document) and say clearly what happens next."
           ],
           fr: [
-            "Le silence après une question est normal : comptez jusqu'à sept avant de reformuler.",
-            "Quand une personne monopolise la parole, remerciez-la, résumez son point et ouvrez : « Écoutons d'autres points de vue. »",
-            "Nommez un désaccord de façon neutre et distinguez positions et intérêts : de quoi chaque partie a-t-elle besoin ?",
+            "Le silence après une question est normal : comptez jusqu'à sept avant de reformuler.",
+            "Quand une personne monopolise la parole, remerciez-la, résumez son point et ouvrez : « Écoutons d'autres points de vue. »",
+            "Nommez un désaccord de façon neutre et distinguez positions et intérêts : de quoi chaque partie a-t-elle besoin ?",
             "Quand la discussion dérive, ramenez-la à l'objectif convenu.",
             "Si les émotions montent, ralentissez, reconnaissez-les et proposez une courte pause.",
             "Si la technique lâche, passez à la solution de secours (ligne téléphonique, document partagé) et dites clairement la suite."
@@ -131,7 +131,7 @@ export const SKILLS = [
         },
         say: {
           en: ["\"I'm hearing two different views. Let's set out what each one needs.\"", "\"Thank you, [name]. I'd like to hear from people who haven't spoken yet.\"", "\"Let's take five minutes and come back at 10:40.\""],
-          fr: ["« J'entends deux points de vue différents. Posons ce dont chacun a besoin. »", "« Merci, [nom]. J'aimerais entendre celles et ceux qui ne se sont pas encore exprimés. »", "« Prenons cinq minutes et reprenons à 10 h 40. »"]
+          fr: ["« J'entends deux points de vue différents. Posons ce dont chacun a besoin. »", "« Merci, [nom]. J'aimerais entendre celles et ceux qui ne se sont pas encore exprimés. »", "« Prenons cinq minutes et reprenons à 10 h 40. »"]
         }
       },
       {
@@ -149,23 +149,23 @@ export const SKILLS = [
             "Mark sensitive information and store it according to your office's rules."
           ],
           fr: [
-            "Consignez les décisions, les actions (qui, quoi, pour quand), les arguments clés et les questions ouvertes ; inutile de tout noter.",
-            "Utilisez toujours le même modèle pour que les lecteurs sachent où regarder : décisions d'abord, puis actions, puis un bref résumé.",
-            "Donnez à chaque action un responsable et une date ; « l'équipe assurera le suivi » n'est pas une action.",
+            "Consignez les décisions, les actions (qui, quoi, pour quand), les arguments clés et les questions ouvertes ; inutile de tout noter.",
+            "Utilisez toujours le même modèle pour que les lecteurs sachent où regarder : décisions d'abord, puis actions, puis un bref résumé.",
+            "Donnez à chaque action un responsable et une date ; « l'équipe assurera le suivi » n'est pas une action.",
             "Si possible, projetez les notes pendant la réunion pour corriger les erreurs en direct.",
             "Rédigez de façon neutre et factuelle, en respectant la règle d'attribution convenue (officielle ou Chatham House).",
-            "Pour vos notes personnelles, essayez la méthode Cornell : notes à droite, questions clés à gauche, résumé en bas.",
+            "Pour vos notes personnelles, essayez la méthode Cornell : notes à droite, questions clés à gauche, résumé en bas.",
             "Signalez les informations sensibles et conservez-les selon les règles de votre bureau."
           ]
         },
         say: {
           en: ["\"For the notes: the decision is… Is that wording right?\"", "\"Who owns this action, and by when?\"", "\"Can I record that as agreed, or is it still open?\""],
-          fr: ["« Pour le compte rendu : la décision est… La formulation vous convient-elle ? »", "« Qui porte cette action, et pour quand ? »", "« Puis-je noter que c'est convenu, ou est-ce encore ouvert ? »"]
+          fr: ["« Pour le compte rendu : la décision est… La formulation vous convient-elle ? »", "« Qui porte cette action, et pour quand ? »", "« Puis-je noter que c'est convenu, ou est-ce encore ouvert ? »"]
         }
       },
       {
         id: "fac-wrap",
-        title: { en: "Wrap-up: the last ten minutes", fr: "Conclusion : les dix dernières minutes" },
+        title: { en: "Wrap-up: the last ten minutes", fr: "Conclusion : les dix dernières minutes" },
         goal: { en: "Leave with shared clarity on what was decided and what happens next.", fr: "Repartir avec une compréhension commune de ce qui a été décidé et de la suite." },
         tips: {
           en: [
@@ -177,17 +177,17 @@ export const SKILLS = [
             "Thank people for specific contributions, and end on time or early."
           ],
           fr: [
-            "Protégez les dix dernières minutes ; ne laissez pas le dernier point les absorber.",
-            "Résumez les décisions et lisez les actions à voix haute : qui, quoi, pour quand.",
-            "Videz le parking : traitez chaque point, confiez-le à quelqu'un ou planifiez-le.",
-            "Vérifiez l'engagement : « Y a-t-il quelque chose sur lequel quelqu'un ne peut pas s'engager ? »",
-            "Demandez une évaluation rapide : une chose qui a bien marché, une chose à changer la prochaine fois.",
+            "Protégez les dix dernières minutes ; ne laissez pas le dernier point les absorber.",
+            "Résumez les décisions et lisez les actions à voix haute : qui, quoi, pour quand.",
+            "Videz le parking : traitez chaque point, confiez-le à quelqu'un ou planifiez-le.",
+            "Vérifiez l'engagement : « Y a-t-il quelque chose sur lequel quelqu'un ne peut pas s'engager ? »",
+            "Demandez une évaluation rapide : une chose qui a bien marché, une chose à changer la prochaine fois.",
             "Remerciez pour des contributions précises, et terminez à l'heure, voire en avance."
           ]
         },
         say: {
           en: ["\"Before we close, let's confirm what we decided…\"", "\"Let me read back the actions: [name] will… by [date].\"", "\"One thing that worked today, and one thing we should change?\""],
-          fr: ["« Avant de conclure, confirmons ce que nous avons décidé… »", "« Je relis les actions : [nom] va… d'ici le [date]. »", "« Une chose qui a bien marché aujourd'hui, et une chose à changer ? »"]
+          fr: ["« Avant de conclure, confirmons ce que nous avons décidé… »", "« Je relis les actions : [nom] va… d'ici le [date]. »", "« Une chose qui a bien marché aujourd'hui, et une chose à changer ? »"]
         }
       },
       {
@@ -207,14 +207,14 @@ export const SKILLS = [
             "Envoyez le compte rendu dans les 24 heures, décisions et actions en tête.",
             "Tenez un seul tableau de suivi partagé au lieu de disperser les actions dans les courriels.",
             "Relancez les responsables avant les échéances, pas après.",
-            "Ouvrez la réunion suivante en passant en revue les actions précédentes : faites, en cours ou bloquées.",
+            "Ouvrez la réunion suivante en passant en revue les actions précédentes : faites, en cours ou bloquées.",
             "Informez les personnes absentes de ce qui les concerne.",
-            "Tous les quelques mois, réexaminez vos réunions régulières : lesquelles raccourcir, espacer ou remplacer ?"
+            "Tous les quelques mois, réexaminez vos réunions régulières : lesquelles raccourcir, espacer ou remplacer ?"
           ]
         },
         say: {
           en: ["\"Attached are the notes; the three decisions and five actions are at the top.\"", "\"A quick reminder: the budget revision is due on Friday. Any blockers?\"", "\"Let's start with last week's actions: done, on track or stuck?\""],
-          fr: ["« Vous trouverez le compte rendu ci-joint ; les trois décisions et cinq actions sont en tête. »", "« Petit rappel : la révision budgétaire est attendue vendredi. Des obstacles ? »", "« Commençons par les actions de la semaine dernière : faites, en cours ou bloquées ? »"]
+          fr: ["« Vous trouverez le compte rendu ci-joint ; les trois décisions et cinq actions sont en tête. »", "« Petit rappel : la révision budgétaire est attendue vendredi. Des obstacles ? »", "« Commençons par les actions de la semaine dernière : faites, en cours ou bloquées ? »"]
         }
       }
     ],
@@ -237,20 +237,20 @@ TIME   ITEM (as a question)                        LEAD    METHOD
 0:25   [Question 2?]                               [ ]     1-2-4-All
 0:50   Wrap-up: decisions, actions, parking lot    Facil.
 0:55   Evaluation and close`,
-          fr: `RÉUNION : [titre]               DATE / HEURE : [ ] ([durée])
-OBJECTIF : [une phrase]
-RÉSULTATS – à la fin, nous aurons :
+          fr: `RÉUNION : [titre]               DATE / HEURE : [ ] ([durée])
+OBJECTIF : [une phrase]
+RÉSULTATS – à la fin, nous aurons :
   1. [une décision sur …]
   2. [une liste de …]
-RÔLES : Animation [ ] · Notes [ ] · Temps [ ] · Chat/distance [ ]
-À LIRE : [document] – question à préparer : [ ]
-LANGUES : [EN/FR, interprétation ?]   RÈGLE : [officielle / Chatham House]
+RÔLES : Animation [ ] · Notes [ ] · Temps [ ] · Chat/distance [ ]
+À LIRE : [document] – question à préparer : [ ]
+LANGUES : [EN/FR, interprétation ?]   RÈGLE : [officielle / Chatham House]
 
 HEURE  POINT (sous forme de question)              RESP.   MÉTHODE
 0:00   Accueil, objectif, tour d'inclusion         [ ]     Tour de table
 0:05   [Question 1 ?]                              [ ]     Discuter → décider
 0:25   [Question 2 ?]                              [ ]     1-2-4-Tous
-0:50   Conclusion : décisions, actions, parking    Anim.
+0:50   Conclusion : décisions, actions, parking    Anim.
 0:55   Évaluation et clôture`
         }
       },
@@ -279,8 +279,8 @@ OPEN QUESTIONS / PARKING LOT
 
 NEXT MEETING: [date]`,
           fr: `COMPTE RENDU – [réunion] – [date]
-Présents : [ ]     Excusés : [ ]     Notes : [ ]
-Règle : [officielle / règle de Chatham House]
+Présents : [ ]     Excusés : [ ]     Notes : [ ]
+Règle : [officielle / règle de Chatham House]
 
 DÉCISIONS
 1. [ ]
@@ -292,13 +292,13 @@ ACTIONS
 2   [ ]                            [ ]          [jj/mm]    Ouverte
 
 POINTS CLÉS (résumé, pas une transcription)
-- Point 1 : [ ]
-- Point 2 : [ ]
+- Point 1 : [ ]
+- Point 2 : [ ]
 
 QUESTIONS OUVERTES / PARKING
 - [ ] → [responsable / prochaine réunion]
 
-PROCHAINE RÉUNION : [date]`
+PROCHAINE RÉUNION : [date]`
         }
       },
       {
@@ -311,13 +311,13 @@ PROCHAINE RÉUNION : [date]`
 4. Evaluation – one thing that worked, one thing to change?
 5. Next steps – notes will go out by [time tomorrow]; next meeting [date].
 Thank you, especially for [specific contribution]. We'll close on time."`,
-          fr: `« Il nous reste dix minutes : concluons.
-1. Décisions – aujourd'hui, nous avons convenu : [lire chacune]. Est-ce exact ?
-2. Actions – [nom] va [action] d'ici le [date]… Manque-t-il quelque chose ?
+          fr: `« Il nous reste dix minutes : concluons.
+1. Décisions – aujourd'hui, nous avons convenu : [lire chacune]. Est-ce exact ?
+2. Actions – [nom] va [action] d'ici le [date]… Manque-t-il quelque chose ?
 3. Parking – [point] est confié à [responsable / prochaine réunion].
-4. Évaluation – une chose qui a bien marché, une chose à changer ?
-5. Suite – le compte rendu partira d'ici [heure demain] ; prochaine réunion le [date].
-Merci, en particulier pour [contribution précise]. Nous terminons à l'heure. »`
+4. Évaluation – une chose qui a bien marché, une chose à changer ?
+5. Suite – le compte rendu partira d'ici [heure demain] ; prochaine réunion le [date].
+Merci, en particulier pour [contribution précise]. Nous terminons à l'heure. »`
         }
       }
     ],
@@ -327,9 +327,9 @@ Merci, en particulier pour [contribution précise]. Nous terminons à l'heure. �
       { text: "The way we gather matters.", fr: "La façon dont nous nous réunissons compte.", by: "Priya Parker", source: "The Art of Gathering, 2018" },
       { text: "Seek first to understand, then to be understood.", fr: "Cherchez d'abord à comprendre, ensuite à être compris.", by: "Stephen R. Covey", source: "The 7 Habits of Highly Effective People, 1989" },
       { text: "Plans are worthless, but planning is everything.", fr: "Les plans ne valent rien, mais la planification est tout.", by: "Dwight D. Eisenhower", source: "Speech to the National Defense Executive Reserve Conference, 1957" },
-      { text: "Their work was done and their undertakings were successful, while the people all said, 'We are as we are, of ourselves!'", fr: "L'œuvre était accomplie et les entreprises réussies, et le peuple disait : « Nous sommes ainsi par nous-mêmes ! »", by: "Lao Tzu", source: "Tao Te Ching, ch. 17, trans. Legge (verified)" },
+      { text: "Their work was done and their undertakings were successful, while the people all said, 'We are as we are, of ourselves!'", fr: "L'œuvre était accomplie et les entreprises réussies, et le peuple disait : « Nous sommes ainsi par nous-mêmes ! »", by: "Lao Tzu", source: "Tao Te Ching, ch. 17, trans. Legge (verified)" },
       { text: "The most important thing in communication is hearing what isn't said.", fr: "Le plus important dans la communication, c'est d'entendre ce qui n'est pas dit.", by: "Peter Drucker", source: "Widely attributed" },
-      { text: "If you want to go fast, go alone; if you want to go far, go together.", fr: "Seul on va plus vite, ensemble on va plus loin.", by: "Proverb", source: "Widely described as African" }
+      { text: "If you want to go fast, go alone; if you want to go far, go together.", fr: "Si tu veux aller vite, marche seul ; si tu veux aller loin, marchons ensemble.", by: "Proverb", source: "Widely described as African" }
     ],
     resources: [
       { t: "David Grady: How to save the world (or at least yourself) from bad meetings", u: ted("david_grady_how_to_save_the_world_or_at_least_yourself_from_bad_meetings"), by: "TED · 7 min", kind: "video" },
@@ -357,12 +357,12 @@ Merci, en particulier pour [contribution précise]. Nous terminons à l'heure. �
     title: { en: "Master of ceremonies", fr: "Maître de cérémonie" },
     sub: {
       en: "Host an event from first welcome to final word: brief, open, introduce speakers, keep time, handle surprises and close with energy.",
-      fr: "Animez un événement du premier mot d'accueil au mot de la fin : préparer, ouvrir, présenter les orateurs, tenir le temps, gérer les imprévus et clôturer avec énergie."
+      fr: "Animez un événement du premier mot d'accueil au mot de la fin : préparer, ouvrir, présenter les orateurs, tenir le temps, gérer les imprévus et clôturer avec énergie."
     },
     stages: [
       {
         id: "mc-brief",
-        title: { en: "Preparation and briefing", fr: "Préparation et briefing" },
+        title: { en: "Preparation and briefing", fr: "Préparation et consignes" },
         goal: { en: "Know the purpose, audience, programme and protocol before you write a word.", fr: "Connaître l'objectif, le public, le programme et le protocole avant d'écrire un mot." },
         tips: {
           en: [
@@ -375,18 +375,18 @@ Merci, en particulier pour [contribution précise]. Nous terminons à l'heure. �
             "Agree time signals with speakers (5 minutes, 1 minute, stop) and a plan if a dignitary is late."
           ],
           fr: [
-            "Rencontrez l'organisateur : objectif, public, ton (officiel, festif, technique), tenue et langue(s).",
+            "Rencontrez l'organisateur : objectif, public, ton (officiel, festif, technique), tenue et langue(s).",
             "Obtenez le programme final et construisez un déroulé minute par minute avec chaque orateur, transition, vidéo et pause.",
-            "Confirmez l'ordre protocolaire avec l'organisateur ou le service du protocole ; titres et préséances varient selon les pays et les événements.",
-            "Rassemblez noms, titres et courtes biographies ; vérifiez la prononciation avec chaque personne ou son cabinet et notez-la phonétiquement sur vos fiches.",
-            "Écrivez votre script sur fiches ou tablette en gros caractères : ouverture, présentations, transitions, clôture, et du contenu de réserve en cas de retard.",
-            "Répétez sur place : micro, pupitre, accès à la scène, diapositives, signaux sonores, cabines d'interprétation.",
+            "Confirmez l'ordre protocolaire avec l'organisateur ou le service du protocole ; titres et préséances varient selon les pays et les événements.",
+            "Rassemblez noms, titres et courtes biographies ; vérifiez la prononciation avec chaque personne ou son cabinet et notez-la phonétiquement sur vos fiches.",
+            "Écrivez votre script sur fiches ou tablette en gros caractères : ouverture, présentations, transitions, clôture, et du contenu de réserve en cas de retard.",
+            "Répétez sur place : micro, pupitre, accès à la scène, diapositives, signaux sonores, cabines d'interprétation.",
             "Convenez de signaux de temps avec les orateurs (5 minutes, 1 minute, fin) et d'un plan si une personnalité est en retard."
           ]
         },
         say: {
           en: ["\"How would you like to be introduced, and could you say your name for me so I pronounce it correctly?\"", "\"If the Minister is delayed, we'll move the panel forward. Are you comfortable with that?\"", "\"I'll show you a card at five minutes and at one minute.\""],
-          fr: ["« Comment souhaitez-vous être présenté(e), et pourriez-vous prononcer votre nom pour que je le dise correctement ? »", "« Si la ministre est retardée, nous avancerons le panel. Cela vous convient-il ? »", "« Je vous montrerai un carton à cinq minutes et à une minute. »"]
+          fr: ["« Comment souhaitez-vous être présenté(e), et pourriez-vous prononcer votre nom pour que je le dise correctement ? »", "« Si la ministre est retardée, nous avancerons le panel. Cela vous convient-il ? »", "« Je vous montrerai un carton à cinq minutes et à une minute. »"]
         }
       },
       {
@@ -403,17 +403,17 @@ Merci, en particulier pour [contribution précise]. Nous terminons à l'heure. �
             "Introduce yourself briefly: your name and role, not your biography."
           ],
           fr: [
-            "Commencez à l'heure, ou annoncez un court retard précis : « Nous commencerons dans cinq minutes. »",
-            "Ouvrez par une première phrase forte : un accueil, une courte histoire, un fait marquant ou une question liée à l'objectif. Ne testez pas le micro en direct.",
-            "Saluez les personnalités dans l'ordre protocolaire convenu ; selon l'usage local, terminez par « toutes considérations protocolaires respectées ».",
-            "Informations pratiques : sorties de secours, téléphones en silencieux, canaux d'interprétation, Wi-Fi, photos et consentement, mot-dièse.",
+            "Commencez à l'heure, ou annoncez un court retard précis : « Nous commencerons dans cinq minutes. »",
+            "Ouvrez par une première phrase forte : un accueil, une courte histoire, un fait marquant ou une question liée à l'objectif. Ne testez pas le micro en direct.",
+            "Saluez les personnalités dans l'ordre protocolaire convenu ; selon l'usage local, terminez par « toutes considérations protocolaires respectées ».",
+            "Informations pratiques : sorties de secours, téléphones en silencieux, canaux d'interprétation, Wi-Fi, photos et consentement, mot-dièse.",
             "Présentez l'objectif de l'événement et le programme en quelques phrases.",
-            "Présentez-vous brièvement : votre nom et votre rôle, pas votre biographie."
+            "Présentez-vous brièvement : votre nom et votre rôle, pas votre biographie."
           ]
         },
         say: {
           en: ["\"Excellencies, distinguished guests, colleagues: good morning, and welcome to…\"", "\"Interpretation is available: English on channel 1, French on channel 2.\"", "\"Today has one purpose: … Here is how the morning will run.\""],
-          fr: ["« Excellences, distingués invités, chers collègues : bonjour et bienvenue à… »", "« L'interprétation est disponible : anglais sur le canal 1, français sur le canal 2. »", "« Cette journée a un seul objectif : … Voici comment se déroulera la matinée. »"]
+          fr: ["« Excellences, distingués invités, chers collègues : bonjour et bienvenue à… »", "« L'interprétation est disponible : anglais sur le canal 1, français sur le canal 2. »", "« Cette journée a un seul objectif : … Voici comment se déroulera la matinée. »"]
         }
       },
       {
@@ -430,9 +430,9 @@ Merci, en particulier pour [contribution précise]. Nous terminons à l'heure. �
             "For a panel, introduce the moderator, who introduces the panellists, unless agreed otherwise."
           ],
           fr: [
-            "Restez sous la minute : pourquoi ce sujet, pourquoi cet orateur, pourquoi maintenant. Ne lisez pas tout le CV.",
+            "Restez sous la minute : pourquoi ce sujet, pourquoi cet orateur, pourquoi maintenant. Ne lisez pas tout le CV.",
             "Prononcez clairement le titre et le nom, de préférence à la fin, puis lancez les applaudissements en vous tournant vers l'orateur.",
-            "Utilisez exactement le titre demandé ; en cas de doute, choisissez le plus officiel.",
+            "Utilisez exactement le titre demandé ; en cas de doute, choisissez le plus officiel.",
             "Restez au pupitre jusqu'à l'arrivée de l'orateur, puis cédez la place.",
             "Ensuite, remerciez l'orateur par son nom et donnez en une phrase l'idée à retenir, qui introduit le point suivant.",
             "Pour un panel, présentez le modérateur, qui présente les panélistes, sauf accord contraire."
@@ -440,7 +440,7 @@ Merci, en particulier pour [contribution précise]. Nous terminons à l'heure. �
         },
         say: {
           en: ["\"Our next speaker has spent fifteen years… Please welcome [title, full name].\"", "\"Thank you, [name], for reminding us that… That brings us to…\"", "\"Please join me in welcoming…\""],
-          fr: ["« Notre prochaine oratrice a consacré quinze ans à… Veuillez accueillir [titre, nom complet]. »", "« Merci, [nom], de nous avoir rappelé que… Ce qui nous amène à… »", "« Je vous invite à accueillir… »"]
+          fr: ["« Notre prochaine oratrice a consacré quinze ans à… Veuillez accueillir [titre, nom complet]. »", "« Merci, [nom], de nous avoir rappelé que… Ce qui nous amène à… »", "« Je vous invite à accueillir… »"]
         }
       },
       {
@@ -458,8 +458,8 @@ Merci, en particulier pour [contribution précise]. Nous terminons à l'heure. �
           ],
           fr: [
             "Reliez chaque séquence à la précédente par une courte transition, pour que le public vive une histoire et non une liste.",
-            "Suivez le temps sur votre déroulé et ajustez discrètement ; raccourcissez d'abord vos propres interventions.",
-            "Signalez les dépassements avec les cartons convenus ; si nécessaire, avancez poliment et remerciez l'orateur.",
+            "Suivez le temps sur votre déroulé et ajustez discrètement ; raccourcissez d'abord vos propres interventions.",
+            "Signalez les dépassements avec les cartons convenus ; si nécessaire, avancez poliment et remerciez l'orateur.",
             "Pour les questions, prenez-les par groupes de deux ou trois, équilibrez genre, région et langue, et demandez à chacun son nom et son organisation.",
             "Répétez ou résumez chaque question pour que la salle et l'enregistrement l'entendent.",
             "Annoncez les pauses avec l'heure exacte de reprise, et reprenez à l'heure."
@@ -467,7 +467,7 @@ Merci, en particulier pour [contribution précise]. Nous terminons à l'heure. �
         },
         say: {
           en: ["\"We have time for two more questions: one from the back and one online.\"", "\"Could you keep your question brief so more people can speak?\"", "\"We'll break for 15 minutes and resume at 11:15 sharp.\""],
-          fr: ["« Nous avons le temps pour deux questions : une au fond de la salle et une en ligne. »", "« Pourriez-vous être bref pour que davantage de personnes puissent intervenir ? »", "« Nous faisons une pause de 15 minutes et reprenons à 11 h 15 précises. »"]
+          fr: ["« Nous avons le temps pour deux questions : une au fond de la salle et une en ligne. »", "« Pourriez-vous être bref pour que davantage de personnes puissent intervenir ? »", "« Nous faisons une pause de 15 minutes et reprenons à 11 h 15 précises. »"]
         }
       },
       {
@@ -484,17 +484,17 @@ Merci, en particulier pour [contribution précise]. Nous terminons à l'heure. �
             "Have a back-up for a missing speaker: move a segment, open Q&A early or show a short video."
           ],
           fr: [
-            "Gardez deux ou trois minutes de contenu de réserve : un fait sur le thème, une question au public, un court récapitulatif.",
-            "Si la technique lâche, dites ce qui se passe et ce qui suit ; ne blâmez jamais les techniciens en public.",
+            "Gardez deux ou trois minutes de contenu de réserve : un fait sur le thème, une question au public, un court récapitulatif.",
+            "Si la technique lâche, dites ce qui se passe et ce qui suit ; ne blâmez jamais les techniciens en public.",
             "Si une personnalité arrive en retard, saluez-la à une pause naturelle, selon le protocole.",
-            "Si vous faites une erreur, corrigez-la simplement et poursuivez : le public suit votre calme.",
+            "Si vous faites une erreur, corrigez-la simplement et poursuivez : le public suit votre calme.",
             "Connaissez la procédure d'urgence et qui donne les consignes.",
-            "Prévoyez une solution si un orateur manque : déplacer une séquence, ouvrir plus tôt les questions ou diffuser une courte vidéo."
+            "Prévoyez une solution si un orateur manque : déplacer une séquence, ouvrir plus tôt les questions ou diffuser une courte vidéo."
           ]
         },
         say: {
           en: ["\"While we fix the screen, let me ask you: …\"", "\"My apologies: Dr Diallo is the Director of… Thank you.\"", "\"We'll move the next session forward and return to this presentation after the break.\""],
-          fr: ["« Pendant que nous réglons l'écran, une question pour vous : … »", "« Toutes mes excuses : le Dr Diallo est directeur de… Merci. »", "« Nous avançons la séance suivante et reviendrons à cette présentation après la pause. »"]
+          fr: ["« Pendant que nous réglons l'écran, une question pour vous : … »", "« Toutes mes excuses : le Dr Diallo est directeur de… Merci. »", "« Nous avançons la séance suivante et reviendrons à cette présentation après la pause. »"]
         }
       },
       {
@@ -512,16 +512,16 @@ Merci, en particulier pour [contribution précise]. Nous terminons à l'heure. �
           ],
           fr: [
             "Résumez deux ou trois messages clés de la journée avec vos propres mots.",
-            "Remerciez dans l'ordre : personnalités et orateurs, partenaires et organisateurs, puis interprètes, techniciens, logistique et bénévoles.",
-            "Annoncez les prochaines étapes et appels à l'action : formulaires d'évaluation, documents de suivi, engagements pris.",
-            "Donnez les informations pratiques : attestations, déjeuner, transport, photos.",
-            "Si le protocole le prévoit, invitez la plus haute autorité à clôturer officiellement ; terminez ensuite par une phrase courte et marquante.",
-            "Terminez à l'heure : une clôture brève marque davantage qu'une longue."
+            "Remerciez dans l'ordre : personnalités et orateurs, partenaires et organisateurs, puis interprètes, techniciens, logistique et bénévoles.",
+            "Annoncez les prochaines étapes et appels à l'action : formulaires d'évaluation, documents de suivi, engagements pris.",
+            "Donnez les informations pratiques : attestations, déjeuner, transport, photos.",
+            "Si le protocole le prévoit, invitez la plus haute autorité à clôturer officiellement ; terminez ensuite par une phrase courte et marquante.",
+            "Terminez à l'heure : une clôture brève marque davantage qu'une longue."
           ]
         },
         say: {
           en: ["\"Three messages stay with me from today: …\"", "\"Our sincere thanks to… and to the interpreters and technical team who made today possible.\"", "\"I now invite [title, name] to deliver the closing remarks.\""],
-          fr: ["« Je retiens trois messages de cette journée : … »", "« Nos sincères remerciements à… ainsi qu'aux interprètes et à l'équipe technique qui ont rendu cette journée possible. »", "« J'invite maintenant [titre, nom] à prononcer le discours de clôture. »"]
+          fr: ["« Je retiens trois messages de cette journée : … »", "« Nos sincères remerciements à… ainsi qu'aux interprètes et à l'équipe technique qui ont rendu cette journée possible. »", "« J'invite maintenant [titre, nom] à prononcer le discours de clôture. »"]
         }
       },
       {
@@ -539,16 +539,16 @@ Merci, en particulier pour [contribution précise]. Nous terminons à l'heure. �
           ],
           fr: [
             "Échauffez votre voix avant de monter sur scène (fredonnement, vibration des lèvres, quelques virelangues) et gardez de l'eau au pupitre.",
-            "Parlez un peu plus lentement et plus fort qu'en conversation ; marquez une pause avant les noms et les messages clés.",
-            "Restez stable au pupitre et déplacez-vous avec intention ; ancrez vos pieds quand vous parlez.",
-            "Souriez à l'ouverture et à la clôture : le public lit votre visage avant d'entendre vos mots.",
-            "Lors d'événements bilingues, alternez les langues par séquence ou dites les phrases clés dans les deux ; ne traduisez pas chaque phrase vous-même, sauf accord.",
+            "Parlez un peu plus lentement et plus fort qu'en conversation ; marquez une pause avant les noms et les messages clés.",
+            "Restez stable au pupitre et déplacez-vous avec intention ; ancrez vos pieds quand vous parlez.",
+            "Souriez à l'ouverture et à la clôture : le public lit votre visage avant d'entendre vos mots.",
+            "Lors d'événements bilingues, alternez les langues par séquence ou dites les phrases clés dans les deux ; ne traduisez pas chaque phrase vous-même, sauf accord.",
             "Habillez-vous un cran plus formellement que le public."
           ]
         },
         say: {
           en: ["\"Ladies and gentlemen, mesdames et messieurs…\"", "\"[pause] It is my honour to welcome…\"", "\"Let me say that again, because it matters: …\""],
-          fr: ["« Mesdames et messieurs, ladies and gentlemen… »", "« [pause] J'ai l'honneur d'accueillir… »", "« Je le répète, car c'est important : … »"]
+          fr: ["« Mesdames et messieurs, ladies and gentlemen… »", "« [pause] J'ai l'honneur d'accueillir… »", "« Je le répète, car c'est important : … »"]
         }
       }
     ],
@@ -574,7 +574,7 @@ SPARE MATERIAL (2–3 min): [ ]
 DELAY PLAN: if [dignitary] is late → [move segment]
 EMERGENCY: [procedure, who announces]`,
           fr: `DÉROULÉ – [événement] – [date] – lieu [ ]
-MC : [ ]   Contact protocole : [ ]   Régie : [ ]   Interprétation : EN/FR
+MC : [ ]   Contact protocole : [ ]   Régie : [ ]   Interprétation : EN/FR
 
 HEURE   SÉQUENCE                     QUI               TEXTE MC / SIGNAL     TECHNIQUE
 08:30   Ouverture des portes         Logistique        –                     Musique
@@ -582,14 +582,14 @@ HEURE   SÉQUENCE                     QUI               TEXTE MC / SIGNAL     TE
 09:05   Mot de bienvenue             [titre, nom]      Fiche 1               Pupitre
 09:15   Discours principal           [titre, nom]      Fiche 2               Diapositives
 10:00   Panel                        Modérateur [ ]    Fiche 3               4 micros
-10:45   Pause (15 min)               –                 « Reprise à 11 h »    Musique
+10:45   Pause (15 min)               –                 « Reprise à 11 h »    Musique
 ...
 12:20   Discours de clôture          [plus haute autorité] Invitation        –
 12:30   Fin                          MC                Script de clôture     Musique
 
-RÉSERVE (2–3 min) : [ ]
-PLAN EN CAS DE RETARD : si [personnalité] est en retard → [déplacer séquence]
-URGENCE : [procédure, qui annonce]`
+RÉSERVE (2–3 min) : [ ]
+PLAN EN CAS DE RETARD : si [personnalité] est en retard → [déplacer séquence]
+URGENCE : [procédure, qui annonce]`
         }
       },
       {
@@ -603,14 +603,14 @@ We are here to [purpose]. By the end of today, [what participants will leave wit
 A few practical points: emergency exits are [ ]; please set your phones to silent; interpretation is on channel 1 (English) and channel 2 (French); [photography / hashtag].
 Here is how the morning will run: [two or three highlights].
 To open our event, it is my pleasure to invite [title, full name]."`,
-          fr: `« [Pause, sourire.] Excellences, distingués invités, chers collègues et amis : bonjour.
+          fr: `« [Pause, sourire.] Excellences, distingués invités, chers collègues et amis : bonjour.
 [Saluer les personnalités dans l'ordre protocolaire convenu.]
 Je m'appelle [nom], [fonction], et j'ai l'honneur d'être votre maître de cérémonie aujourd'hui.
-[Première phrase forte : un fait, une courte histoire ou une question liée à l'objectif.]
+[Première phrase forte : un fait, une courte histoire ou une question liée à l'objectif.]
 Nous sommes réunis pour [objectif]. À la fin de cette journée, [ce que les participants emporteront].
-Quelques informations pratiques : les sorties de secours sont [ ] ; merci de mettre vos téléphones en silencieux ; l'interprétation est sur le canal 1 (anglais) et le canal 2 (français) ; [photos / mot-dièse].
-Voici le déroulement de la matinée : [deux ou trois temps forts].
-Pour ouvrir notre événement, j'ai le plaisir d'inviter [titre, nom complet]. »`
+Quelques informations pratiques : les sorties de secours sont [ ] ; merci de mettre vos téléphones en silencieux ; l'interprétation est sur le canal 1 (anglais) et le canal 2 (français) ; [photos / mot-dièse].
+Voici le déroulement de la matinée : [deux ou trois temps forts].
+Pour ouvrir notre événement, j'ai le plaisir d'inviter [titre, nom complet]. »`
         }
       },
       {
@@ -624,12 +624,12 @@ Link to this audience (1 sentence): [ ]
 Closing line: "Please join me in welcoming [title, full name]."
 AFTER: thank by name + one-sentence takeaway + link to the next item`,
           fr: `FICHE DE PRÉSENTATION
-Nom (phonétique) : [ ]        Titre à utiliser : [ ]
-Pourquoi ce sujet compte maintenant (1 phrase) : [ ]
-Pourquoi cet orateur (1–2 faits) : [ ]
-Lien avec ce public (1 phrase) : [ ]
-Phrase finale : « Je vous invite à accueillir [titre, nom complet]. »
-APRÈS : remercier par le nom + idée à retenir en une phrase + lien avec le point suivant`
+Nom (phonétique) : [ ]        Titre à utiliser : [ ]
+Pourquoi ce sujet compte maintenant (1 phrase) : [ ]
+Pourquoi cet orateur (1–2 faits) : [ ]
+Lien avec ce public (1 phrase) : [ ]
+Phrase finale : « Je vous invite à accueillir [titre, nom complet]. »
+APRÈS : remercier par le nom + idée à retenir en une phrase + lien avec le point suivant`
         }
       },
       {
@@ -642,13 +642,13 @@ Next steps: [evaluation form / materials / commitments and dates].
 Practical information: [certificates, lunch, transport, group photo].
 [If protocol requires:] I now invite [title, name] to deliver the closing remarks.
 [After the closing remarks:] Thank you all. [Short, memorable last line.] Safe travels home."`,
-          fr: `« Mesdames et messieurs, nous arrivons au terme de [événement].
-Je retiens trois messages de cette journée : [un], [deux], [trois].
+          fr: `« Mesdames et messieurs, nous arrivons au terme de [événement].
+Je retiens trois messages de cette journée : [un], [deux], [trois].
 Nos sincères remerciements à [personnalités et orateurs, dans l'ordre protocolaire], à [partenaires et organisateurs], ainsi qu'aux interprètes, à l'équipe technique, à la logistique et aux bénévoles qui ont rendu cette journée possible.
-Prochaines étapes : [formulaire d'évaluation / documents / engagements et dates].
-Informations pratiques : [attestations, déjeuner, transport, photo de groupe].
+Prochaines étapes : [formulaire d'évaluation / documents / engagements et dates].
+Informations pratiques : [attestations, déjeuner, transport, photo de groupe].
 [Si le protocole le prévoit :] J'invite maintenant [titre, nom] à prononcer le discours de clôture.
-[Après le discours :] Merci à toutes et à tous. [Phrase finale courte et marquante.] Bon retour. »`
+[Après le discours :] Merci à toutes et à tous. [Phrase finale courte et marquante.] Bon retour. »`
         }
       }
     ],
@@ -657,7 +657,7 @@ Informations pratiques : [attestations, déjeuner, transport, photo de groupe].
       { text: "Be sincere; be brief; be seated.", fr: "Soyez sincère, soyez bref, asseyez-vous.", by: "Franklin D. Roosevelt", source: "Widely attributed, as advice on public speaking" },
       { text: "It usually takes me more than three weeks to prepare a good impromptu speech.", fr: "Il me faut généralement plus de trois semaines pour préparer un bon discours improvisé.", by: "Mark Twain", source: "Widely attributed" },
       { text: "Now the general who wins a battle makes many calculations in his temple ere the battle is fought.", fr: "Le général qui gagne une bataille a fait de nombreux calculs dans son temple avant qu'elle ne soit livrée.", by: "Sun Tzu", source: "The Art of War I, trans. Giles (verified)" },
-      { text: "Sincere words are not fine; fine words are not sincere.", fr: "Les paroles sincères ne sont pas belles ; les belles paroles ne sont pas sincères.", by: "Lao Tzu", source: "Tao Te Ching, ch. 81, trans. Legge (verified)" },
+      { text: "Sincere words are not fine; fine words are not sincere.", fr: "Les paroles sincères ne sont pas belles ; les belles paroles ne sont pas sincères.", by: "Lao Tzu", source: "Tao Te Ching, ch. 81, trans. Legge (verified)" },
       { text: "Plans are worthless, but planning is everything.", fr: "Les plans ne valent rien, mais la planification est tout.", by: "Dwight D. Eisenhower", source: "Speech to the National Defense Executive Reserve Conference, 1957" }
     ],
     resources: [

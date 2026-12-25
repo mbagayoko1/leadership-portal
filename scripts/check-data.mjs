@@ -156,6 +156,49 @@ for (const [lang, guides] of [["en", GUIDES_EN], ["fr", GUIDES_FR]]) for (const 
   }
 }
 
+// French text rules (prompts/translation-qa.md, docs/translation-glossary.md).
+// Collected from the interface labels and every { en, fr } pair in the content.
+{
+  const frTexts = [];
+  const pairs = [];
+  const quotes = []; // { text, fr } objects: quotes shown with their author
+  const walkPairs = (v, where, d = 0) => {
+    if (d > 12 || v == null || typeof v !== "object") return;
+    if (Array.isArray(v)) return v.forEach((x, i) => walkPairs(x, where, d + 1));
+    if (typeof v.en === "string" && typeof v.fr === "string") pairs.push([v.en, v.fr, where]);
+    if (typeof v.text === "string" && typeof v.fr === "string") { pairs.push([v.text, v.fr, where]); quotes.push([v.text, v.fr, where]); }
+    for (const [k, x] of Object.entries(v)) if (k !== "en") walkPairs(x, where, d + 1);
+  };
+  // Video titles ("pw") and links ("u") stay exactly as published.
+  const walkStr = (v, where) => typeof v === "string" ? frTexts.push([v, where]) : v && typeof v === "object" && Object.entries(v).forEach(([k, x]) => k !== "pw" && k !== "u" && walkStr(x, where));
+  // Interface labels, side by side
+  const par = (a, b, k) => typeof a === "string" && typeof b === "string" ? pairs.push([a, b, "i18n " + k]) : a && b && typeof a === "object" && Object.keys(a).forEach(x => par(a[x], b[x], k ? k + "." + x : x));
+  par(STR.en, STR.fr, "");
+  [[SPEAKERS, "voices"], [SKILLS, "skills"], [MONEY, "money"], [SPEECHES, "speeches"], [LIBRARY, "library"], [COMPETENCIES, "competencies"], [PD_PLAN, "plan"]].forEach(([o, w]) => walkPairs(o, w));
+  pairs.forEach(([, fr, w]) => frTexts.push([fr, w]));
+  walkStr(GUIDES_FR, "guides/fr"); walkStr(VOCAB_FR, "guides/vocab-fr");
+  const W = "(?<![\\p{L}\\p{N}-])", X = "(?![\\p{L}\\p{N}])";
+  const avoid = JSON.parse(fs.readFileSync(new URL("../docs/translation-glossary.json", import.meta.url), "utf8"));
+  for (const [t, w] of frTexts) {
+    const s = t.replace(/https?:\S+/g, "");
+    if (/ [:;!?](?=\s|$|»)/.test(s)) p("French: ordinary space before : ; ! ? (use a non-breaking space):", w, JSON.stringify(t.slice(0, 60)));
+    if (/« | »/.test(s)) p("French: ordinary space inside « » (use a non-breaking space):", w, JSON.stringify(t.slice(0, 60)));
+    if (/\p{L}·\p{L}/u.test(s)) p("French: middle-dot inclusive form (see the glossary):", w, JSON.stringify(t.slice(0, 60)));
+    const sq = s.replace(/«[^»]*»/g, ""); // a term quoted to discuss it is fine
+    for (const a of avoid) if (new RegExp(W + a.re + X, "iu").test(sq)) p("French: '" + a.term + "' (glossary says: " + a.use + "):", w, JSON.stringify(t.slice(0, 60)));
+  }
+  // Same placeholders and numbers on both sides
+  const ph = s => (s.match(/\{[a-zA-Z0-9_]+\}/g) || []).sort().join();
+  for (const [en, fr, w] of pairs) if (ph(en) !== ph(fr)) p("placeholders differ EN/FR:", w, ph(en), "|", ph(fr));
+  // A quote has one French version everywhere it appears
+  const sp = x => x.replace(/[\u00a0\u202f]/g, " ");
+  const byEn = new Map();
+  for (const [en, fr, w] of quotes) { const k = sp(en); if (!byEn.has(k)) byEn.set(k, new Map()); byEn.get(k).set(sp(fr), w); }
+  for (const [en, frs] of byEn) if (frs.size > 1) p("quote translated " + frs.size + " ways:", JSON.stringify(en.slice(0, 50)), "in", [...new Set(frs.values())].join(", "));
+  // Interface labels address the user as "vous"
+  for (const [, fr, w] of pairs.filter(x => x[2].startsWith("i18n"))) if (new RegExp(W + "(tu|toi)" + X + "|-tu" + X, "iu").test(fr)) p("French interface label uses 'tu':", w);
+}
+
 // Links that open a new tab must not give the opened page access to the
 // portal (rel="noopener", or "noreferrer" which implies it).
 {

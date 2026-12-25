@@ -77,6 +77,9 @@ function getClient() {
 // Checks the key against the provider's Models API (no tokens spent), then stores it.
 export async function connectWithKey(key) {
   const trimmed = key.trim();
+  // The Anthropic Console lists keys by an ID such as "apikey_01…". It is not a
+  // secret and no provider accepts it, so stop before sending it anywhere.
+  if (/^apikey_/i.test(trimmed)) throw new Error("key_id_not_key");
   if (isAnthropicKey(trimmed)) {
     await makeClient(trimmed).models.retrieve(AI_MODEL);
   } else {
@@ -130,9 +133,13 @@ export function aiErrorKind(e) {
 }
 
 // Google's own words when only the account owner can act on them, such as a
-// billing or region problem. Empty for everything else.
+// billing or region problem, or a refused key whose cause is not a typo: the
+// Gemini API switched off for the key's project, a website restriction on the
+// key, an expired key. Empty for everything else, including a mistyped key.
 export function aiErrorDetail(e) {
-  return e instanceof GeminiError && (e.kind === "billing" || e.kind === "other") ? e.message : "";
+  if (!(e instanceof GeminiError)) return "";
+  if (e.kind === "billing" || e.kind === "other") return e.message;
+  return e.kind === "auth" && e.reason !== "API_KEY_INVALID" ? e.message : "";
 }
 
 // The coach module distinguishes a user-cancelled request by name.

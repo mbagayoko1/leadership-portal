@@ -49,7 +49,7 @@ limited data and often without sound.
 ## Course
 
 - Course: {title and id, e.g. "Strategic Communication (m3)"}
-- What the course is: {paste the course guide's "What this module is" text}
+- What the course is: {paste the course guide's "What this module is about" text}
 - Three outcomes: {paste the guide's three outcomes}
 - Key concepts: {paste the concept names}
 - Free or paid: {free | paid, first lesson free}
