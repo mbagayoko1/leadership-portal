@@ -100,6 +100,14 @@ New participants can self-register via **Request Access** on the sign-in screen.
   check of the portal (automated checks, every tab in both languages, roles,
   phone width, accessibility, data, security), fixes what it finds and writes a
   dated report in `docs/`;
+  [`prompts/module-video-tutorials.md`](prompts/module-video-tutorials.md)
+  plans a short teaching video for each lesson of a module (EN and FR:
+  slides, voice-over, realistic scenes, subtitles, transcript) and tells
+  Claude Code how to embed them in the module guide with a click-to-load
+  player (no YouTube request before the learner presses play), chapters,
+  transcript and progress. The player is built: add each lesson's YouTube
+  IDs, lengths, chapters and transcripts to `src/tutorials.js` (format in
+  the file's header) and `npm run check` validates them;
   [`prompts/translation-qa.md`](prompts/translation-qa.md) reviews every French
   text against its English source (terminology list, automated checks, a
   translator's review, the French screens in the browser), fixes

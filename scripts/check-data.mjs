@@ -23,6 +23,8 @@ import { buildModuleQuiz } from "../src/quiz.js";
 import { STR as QUIZ_STR } from "../src/i18n.js";
 import VOCAB_EN from "../src/guides/vocab-en.js";
 import VOCAB_FR from "../src/guides/vocab-fr.js";
+import { TUTORIALS } from "../src/tutorials.js";
+import { validateTutorials } from "../src/tutorialsLib.js";
 import fs from "fs";
 
 const problems = [];
@@ -155,6 +157,9 @@ for (const [lang, guides] of [["en", GUIDES_EN], ["fr", GUIDES_FR]]) for (const 
     }
   }
 }
+
+// Lesson videos: known modules and lessons, well-formed ids, chapters, transcripts.
+validateTutorials(TUTORIALS, GUIDES_EN, GUIDE_IDS).forEach(x => p(x));
 
 // French text rules (prompts/translation-qa.md, docs/translation-glossary.md).
 // Collected from the interface labels and every { en, fr } pair in the content.

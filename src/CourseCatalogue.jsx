@@ -4,8 +4,9 @@
 // licences and scholarships. Course content comes from the module guides.
 // Payment is not open yet; learners ask the programme team for access.
 import { useState, useEffect, useMemo } from "react";
-import { Search, Lock, Check, Award } from "lucide-react";
-import { loadGuides } from "./ModuleGuide.jsx";
+import { Search, Lock, Check, Award, PlayCircle } from "lucide-react";
+import { loadGuides, loadTutorials } from "./ModuleGuide.jsx";
+import { lessonKeys, totalMinutes } from "./tutorialsLib.js";
 import { COURSES, FREE, WEEKS, HOURS_PER_WEEK, LEVEL, BUNDLES, ORG_SEAT, SCHOLARSHIPS_PER_COHORT, CONTACT_EMAIL } from "./catalogue/config.js";
 import { PRICES, BUNDLE_PRICES, PASS, formatXOF } from "./catalogue/pricing.js";
 import { canOpen } from "./catalogue/access.js";
@@ -23,14 +24,18 @@ export default function CourseCatalogue({ t, lang, user, modules, onOpenModule, 
   const [q, setQ] = useState("");
   const [sample, setSample] = useState(null); // course id of the sample certificate shown
   useEffect(() => { let live = true; loadGuides(lang).then(g => { if (live) setGuides(g); }).catch(() => {}); return () => { live = false; }; }, [lang]);
+  const [tut, setTut] = useState({});
+  useEffect(() => { let live = true; loadTutorials().then(x => { if (live) setTut(x); }).catch(() => {}); return () => { live = false; }; }, []);
   const title = id => (modules.find(m => m.id === id) || {}).title || id;
   const xof = n => formatXOF(n, lang);
 
   const courses = useMemo(() => COURSES.map(id => {
     const g = guides && guides[id];
     const lessons = g ? [k.lessonWhat, ...g.concepts.map(c => c.n), k.lessonExamples, k.lessonSteps] : [];
-    return { id, g, lessons, free: FREE.includes(id), open: canOpen(id, user) };
-  }), [guides, user, k]);
+    const vids = tut[id] || [];
+    const hasVid = g ? lessonKeys(g).map(key => vids.some(v => v.lesson === key)) : [];
+    return { id, g, lessons, hasVid, vidMin: totalMinutes(vids, lang), free: FREE.includes(id), open: canOpen(id, user) };
+  }), [guides, user, k, tut, lang]);
   const f = fold(q.trim());
   const shown = courses.filter(c => (show === "all" || (show === "free") === c.free) && (!f || fold(title(c.id) + " " + (c.g ? c.g.def : "")).includes(f)));
 
@@ -70,6 +75,7 @@ export default function CourseCatalogue({ t, lang, user, modules, onOpenModule, 
             <h3 className="font-semibold text-gray-900 mt-1">{title(c.id)}</h3>
             {c.g && <p className="text-sm text-gray-600 mt-1">{firstSentence(c.g.def)}</p>}
             <p className="text-xs text-gray-500 mt-2">{fill(k.hours, { n: WEEKS[c.id] * HOURS_PER_WEEK })}, {fill(k.lessons, { n: c.lessons.length || "…" }).toLowerCase()}</p>
+            {c.vidMin > 0 && <p className="text-xs text-gray-500 mt-0.5 flex items-center gap-1"><PlayCircle className="w-3.5 h-3.5 text-orange-600" aria-hidden="true" />{fill(t.vt.total, { n: c.vidMin })}</p>}
             <p className={"text-xs font-semibold mt-1 flex items-center gap-1 " + (c.open ? "text-green-700" : "text-orange-700")}>
               {c.open ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Lock className="w-3.5 h-3.5" aria-hidden="true" />}
               {c.free ? k.free : c.open ? k.included : k.preview}
@@ -81,7 +87,7 @@ export default function CourseCatalogue({ t, lang, user, modules, onOpenModule, 
                 <ul className="list-disc pl-5 text-gray-700 space-y-0.5">{c.g.outcomes.map((o, i) => <li key={i}>{o}</li>)}</ul>
                 <p className="font-semibold text-gray-900 mt-2">{k.lessonsTitle}</p>
                 <ol className="list-decimal pl-5 text-gray-700 space-y-0.5">
-                  {c.lessons.map((l, i) => <li key={i}>{l}{i === 0 && !c.free && <span className="ml-1.5 text-xs font-semibold text-green-700">({k.previewTag})</span>}</li>)}
+                  {c.lessons.map((l, i) => <li key={i}>{l}{c.hasVid[i] && <PlayCircle className="inline w-3.5 h-3.5 ml-1 -mt-0.5 text-orange-600" role="img" aria-label={t.vt.icon} />}{i === 0 && !c.free && <span className="ml-1.5 text-xs font-semibold text-green-700">({k.previewTag})</span>}</li>)}
                   <li>{k.lessonQuiz}</li>
                 </ol>
                 <p className="mt-2 text-gray-700 flex gap-1.5"><Award className="w-4 h-4 text-orange-600 flex-shrink-0 mt-0.5" aria-hidden="true" /><span><span className="font-semibold">{k.certificate}{t.mg.c}</span>{k.certificateRule} <button onClick={() => setSample(c.id)} className="font-semibold text-blue-700 hover:underline">{k.sample}</button></span></p>

@@ -3,9 +3,12 @@
 // copyable template, and a self-check. Content lives in src/guides/{en,fr}.js and is
 // loaded on first use, so it stays out of the main bundle. Steps ticked off
 // are saved with the participant's progress (category "mg", key "m3:2").
+// Lesson videos (src/tutorials.js, TutorialVideo.jsx) sit in the section they
+// teach; opened videos are saved in category "vt" (key "m3:c0").
 import { useState, useEffect } from "react";
 import { CheckCircle2, Circle, Check, Flag, Lock } from "lucide-react";
 import CopyBlock from "./CopyBlock.jsx";
+import TutorialVideo from "./TutorialVideo.jsx";
 
 import { GUIDE_IDS } from "./guides/ids.js";
 export { GUIDE_IDS };
@@ -14,6 +17,9 @@ const loaders = { en: () => import("./guides/en.js"), fr: () => import("./guides
 const cache = {};
 // Loads (once per language) the guides of every module; shared with ModuleQuiz.
 export const loadGuides = lang => cache[lang] ? Promise.resolve(cache[lang]) : loaders[lang]().then(m => (cache[lang] = m.default));
+// Lesson videos, loaded once on first use (transcripts stay out of the main bundle).
+let tutorials = null;
+export const loadTutorials = () => tutorials ? Promise.resolve(tutorials) : import("./tutorials.js").then(m => (tutorials = m.TUTORIALS));
 
 // Renders **term** as bold; used for the term inside vocabulary examples.
 export function Bolded({ text }) {
@@ -29,8 +35,10 @@ function Section({ title, id, children }) {
   );
 }
 
-export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz, preview }) {
+export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz, preview, watched = {}, onWatch, moduleTitle }) {
   const k = t.mg;
+  const [tut, setTut] = useState(tutorials);
+  useEffect(() => { if (tut) return; let live = true; loadTutorials().then(x => { if (live) setTut(x); }).catch(() => {}); return () => { live = false; }; }, [tut]);
   const [data, setData] = useState(cache[lang] || null);
   const [failed, setFailed] = useState(false);
   const [exIdx, setExIdx] = useState(0);
@@ -50,18 +58,26 @@ export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz, 
   const doneCount = g.steps.filter((_, i) => done[id + ":" + i]).length;
   const exI = exIdx < g.examples.length ? exIdx : 0;
   const ex = g.examples[exI];
+  const lessonVids = (tut && tut[id]) || [];
+  const vid = (lesson, title) => {
+    const e = lessonVids.find(x => x.lesson === lesson);
+    return e ? <TutorialVideo entry={e} lang={lang} t={t} title={title} watched={!!watched[id + ":" + lesson]} onWatch={onWatch ? () => onWatch(id + ":" + lesson) : null} /> : null;
+  };
+  const lockedVids = lessonVids.filter(x => x.lesson !== "what").length;
 
   // Paid course without access: the first lesson in full, the key concepts as
   // locked titles only (see src/catalogue/access.js and CourseLock.jsx).
   if (preview) return (
     <div className="space-y-4 max-w-3xl">
       <Section title={k.what}>
+        {vid("what", moduleTitle || k.what)}
         <p className="text-[15px] leading-relaxed text-gray-800">{g.def}</p>
         <p className="text-sm font-semibold text-gray-900 mt-4 mb-2">{k.outcomes}</p>
         <ul className="space-y-1.5">{g.outcomes.map((o, i) => <li key={i} className="flex gap-2 text-sm text-gray-700"><Check className="w-4 h-4 text-green-600 mt-0.5 flex-shrink-0" aria-hidden="true" />{o}</li>)}</ul>
       </Section>
       <Section title={k.concepts}>
         <ul className="space-y-1.5">{g.concepts.map((c, i) => <li key={i} className="flex gap-2 text-sm text-gray-500"><Lock className="w-4 h-4 mt-0.5 flex-shrink-0" aria-hidden="true" />{c.n}</li>)}</ul>
+        {lockedVids > 0 && <p className="text-xs text-gray-500 mt-3">{t.vt.locked(lockedVids)}</p>}
       </Section>
     </div>
   );
@@ -69,6 +85,7 @@ export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz, 
   return (
     <div className="space-y-4 max-w-3xl">
       <Section title={k.what}>
+        {vid("what", moduleTitle || k.what)}
         <p className="text-[15px] leading-relaxed text-gray-800">{g.def}</p>
         <p className="text-sm font-semibold text-gray-900 mt-4 mb-2">{k.outcomes}</p>
         <ul className="space-y-1.5">
@@ -84,6 +101,7 @@ export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz, 
             <div key={i} className="py-3 first:pt-0 last:pb-0">
               <dt className="font-semibold text-gray-900">{c.n}</dt>
               <dd className="mt-1 space-y-1.5 text-sm leading-relaxed">
+                {vid("c" + i, c.n)}
                 <p className="text-gray-800">{c.d}</p>
                 <p className="text-gray-600"><span className="font-semibold text-gray-700">{k.why}{k.c}</span>{c.why}</p>
                 <p className="text-gray-600"><span className="font-semibold text-orange-700">{k.miss}{k.c}</span>{c.miss}</p>
@@ -113,6 +131,7 @@ export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz, 
       )}
 
       <Section title={k.examples.replace("{n}", g.examples.length)}>
+        {vid("examples", t.cat.lessonExamples)}
         <div role="group" aria-label={k.examples.replace("{n}", g.examples.length)} className="flex flex-wrap gap-2 mb-4">
           {g.examples.map((x, i) => (
             <button key={i} onClick={() => setExIdx(i)} aria-pressed={i === exI}
@@ -140,6 +159,7 @@ export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz, 
 
       <Section title={k.steps}>
         <p className="text-xs text-gray-500 -mt-1 mb-3" aria-live="polite">{k.progress.replace("{n}", doneCount).replace("{total}", g.steps.length)}</p>
+        {vid("steps", t.cat.lessonSteps)}
         <ol className="space-y-3">
           {g.steps.map((s, i) => {
             const key = id + ":" + i, on = !!done[key];

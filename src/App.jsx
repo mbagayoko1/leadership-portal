@@ -591,6 +591,8 @@ export default function App() {
   // Best module-quiz score, kept only when a new score beats it.
   function saveBest(id,sc,n){setProg(p=>{const b=(p.mq||{})[id];if(b&&b.s/b.n>=sc/n)return p;return {...p,mq:{...(p.mq||{}),[id]:{s:sc,n}}};})}
   function tp(cat,id){setProg(p=>{const c=p[cat]||{};return {...p,[cat]:{...c,[id]:!c[id]}};})}
+  // Marks a lesson video as watched (never unmarks).
+  function markWatched(id){setProg(p=>(p.vt||{})[id]?p:{...p,vt:{...(p.vt||{}),[id]:true}});}
   function pct(){let tt=0,d=0;Object.values(L.CUR).forEach(ph=>ph.modules.forEach(m=>{tt++;if(prog.mod[m.id])d++;}));return tt?Math.round(d/tt*100):0;}
   const pts=Object.values(users).filter(u=>u.role==="participant");
   const dg=mg.filter(g=>g.done).length;
@@ -1040,7 +1042,7 @@ export default function App() {
       <div className="ldp-subtabs">
         {sgTabs.map(a=>{const Icon={learn:BookOpen,quiz:ListChecks,words:BookA,practice:Gamepad2,guide:FileText,videos:Play,articles:Link,readings:Book,reflect:Edit2}[a[0]]||FileText;return <button key={a[0]} onClick={()=>setSt(a[0])} aria-pressed={stE===a[0]} className="ldp-subtab"><Icon className="w-4 h-4" aria-hidden="true"/>{a[1]}</button>;})}
       </div>
-      {stE==="learn"&&<ModuleGuide id={cur.id} t={t} lang={lang} done={prog.mg||{}} onToggle={k=>tp("mg",k)} onQuiz={locked?null:()=>{setSt("quiz");window.scrollTo({top:0,behavior:"smooth"});}} preview={locked}/>}
+      {stE==="learn"&&<ModuleGuide id={cur.id} t={t} lang={lang} done={prog.mg||{}} onToggle={k=>tp("mg",k)} onQuiz={locked?null:()=>{setSt("quiz");window.scrollTo({top:0,behavior:"smooth"});}} preview={locked} watched={prog.vt||{}} onWatch={markWatched} moduleTitle={cur.title}/>}
       {stE==="learn"&&locked&&<CourseLock t={t} lang={lang} id={cur.id} user={me} title={cur.title} onCatalogue={()=>{setTab("catalogue");window.scrollTo(0,0);}}/>}
       {stE==="quiz"&&<Suspense fallback={<p className="text-sm text-gray-500" role="status">{t.mg.loading}</p>}><ModuleQuiz id={cur.id} t={t} lang={lang} best={(prog.mq||{})[cur.id]} onScore={(sc,n)=>saveBest(cur.id,sc,n)}/></Suspense>}
       {stE==="guide"&&(
