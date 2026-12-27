@@ -1,7 +1,9 @@
-# Leadership Development Portal
+# Kuma Institute: Leadership Development Portal
 
 A leadership & communication development dashboard for a 12-month
-mentorship programme.
+mentorship programme, by **Kuma Institute** (*kuma*: the spoken word, in
+Bambara). The brand kit (logo files, colours, type, voice) is in
+[`brand/`](brand/README.md): open `brand/brand-guide.html`.
 
 **Open the portal:** <https://mbagayoko1.github.io/leadership-portal/>
 

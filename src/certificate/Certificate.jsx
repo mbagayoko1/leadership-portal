@@ -10,6 +10,7 @@ import { SM, CI } from "../data.js";
 import { FR_TITLES } from "../curriculumFr.js";
 import { WEEKS, HOURS_PER_WEEK, QUIZ_PASS, CERT, PROGRAMME } from "../catalogue/config.js";
 import Emblem from "../modules/Emblem.jsx";
+import KumaMark from "../KumaMark.jsx";
 import { PHASES, phaseOf } from "../modules/look.js";
 import { loadGuides, cachedGuides } from "../guideKit.jsx";
 import { rosette, field } from "./guilloche.js";
@@ -70,13 +71,19 @@ function Rosette({ seed, colour, children }) {
   );
 }
 
-// The four phase colours around the programme monogram.
+// The four phase colours around the Kuma Institute mark.
 function ProgrammeCentre() {
   const arc = i => { const a0 = (i * 90 - 90 + 6) * Math.PI / 180, a1 = (i * 90 + 6 - 12) * Math.PI / 180, r = 8; return `M${28 + r * Math.cos(a0)} ${28 + r * Math.sin(a0)}A${r} ${r} 0 0 1 ${28 + r * Math.cos(a1)} ${28 + r * Math.sin(a1)}`; };
   return (
     <svg viewBox="-1 -1 58 58" className="absolute inset-0 w-full h-full">
       {PHASE_ORDER.map((ph, i) => <path key={ph} d={arc(i)} fill="none" stroke={PHASES[ph].ink} strokeWidth="1.3" strokeLinecap="round" />)}
-      <text x="28" y="29.6" textAnchor="middle" fontFamily={SERIF} fontSize="4.6" fontWeight="600" fill={INK}>LCM</text>
+      <g transform="translate(22.2 22.2) scale(0.18)">
+        <line x1="14" y1="10" x2="14" y2="54" stroke={INK} strokeWidth="7" strokeLinecap="round" />
+        <g fill="none" strokeWidth="6" strokeLinecap="round">
+          <path d="M26.34 18.41A15 15 0 0 1 33.59 25.66M33.59 38.34A15 15 0 0 1 26.34 45.59" stroke="#B4235A" />
+          <path d="M30.99 8.44A26 26 0 0 1 43.56 21.01M43.56 42.99A26 26 0 0 1 30.99 55.56" stroke={GOLD} />
+        </g>
+      </g>
     </svg>
   );
 }
@@ -158,7 +165,7 @@ export default function Certificate({ id, first, certId, date, name, sample }) {
       {/* Main text */}
       <div className="absolute flex flex-col" style={{ left: mm(27), top: mm(20), width: mm(200) }}>
         <div className="flex items-center" style={{ gap: mm(3), height: mm(9) }}>
-          {CERT.logo ? <img src={CERT.logo} alt="" style={{ height: mm(9) }} /> : null}
+          {CERT.logo ? <img src={CERT.logo} alt="" style={{ height: mm(9) }} /> : <KumaMark size={mm(9)} />}
           <div className="font-semibold" lang={first} style={{ fontSize: mm(3.3), letterSpacing: "0.01em" }}>{CERT.issuer[first]}</div>
         </div>
         <div style={{ marginTop: mm(5), fontFamily: SERIF }}>

@@ -58,7 +58,7 @@ export const CONTACT_EMAIL = "";
 // name prints a placeholder; an empty signature prints a plain line. Use a
 // logo or a scanned signature only if it is supplied and may be used.
 export const CERT = {
-  issuer: { en: "Leadership & Communication Mastery", fr: "Leadership & Communication Mastery" },
+  issuer: { en: "Kuma Institute", fr: "Kuma Institute" },
   signatories: [
     { name: "", role: { en: "Programme coordinator", fr: "Coordination du programme" }, signature: "" },
     { name: "", role: { en: "Mentor", fr: "Mentor" }, signature: "" }

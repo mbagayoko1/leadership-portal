@@ -1,0 +1,12 @@
+# Kuma Institute brand kit
+
+Open [brand-guide.html](brand-guide.html) in a browser: name, logo, colour, type, graphic language, voice and examples.
+
+- Logos: `kuma-logo.svg` (primary), `kuma-logo-dark.svg`, `kuma-logo-stacked.svg`
+- Mark: `kuma-mark.svg`, `kuma-mark-dark.svg`, `kuma-mark-mono-ink.svg`, `kuma-mark-mono-white.svg`
+- App icon and avatar: `kuma-app-icon.svg`
+- PNG exports in `png/`, made by `npm run brand:png` (Chrome needed)
+
+In the portal: the name, tagline and programme name are in `src/brand.js`, the mark is `src/KumaMark.jsx`, the favicon is `public/favicon.svg`, and the certificate issuer is `CERT.issuer` in `src/catalogue/config.js`.
+
+Colours: indigo ink `#1C2541`, hibiscus `#B4235A`, millet gold `#BC8A26` (text: `#8A6418`), baobab green `#25624A`, indigo blue `#34508A`, slate `#434860`, morning haze `#F4F5F9`. Fonts: Newsreader (headings), Public Sans (text).

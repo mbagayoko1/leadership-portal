@@ -13,11 +13,11 @@ let pass = 0, fail = 0; const ok = (n, c, x = "") => { c ? pass++ : (fail++, con
 
 // IDs
 const A = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-ok("format", /^LCM-2026-M3-00017-[0-9A-Z]$/.test(makeId(2026, "m3", 17)), makeId(2026, "m3", 17));
-ok("sample id", sampleId(2026, "m3") === "LCM-2026-M3-SAMPLE" && checkId("lcm-2026-m3-sample") === "sample");
+ok("format", /^KUMA-2026-M3-00017-[0-9A-Z]$/.test(makeId(2026, "m3", 17)), makeId(2026, "m3", 17));
+ok("sample id", sampleId(2026, "m3") === "KUMA-2026-M3-SAMPLE" && checkId("kuma-2026-m3-sample") === "sample");
 ok("programme sample id", checkId(sampleId(2026, "PRG")) === "sample");
-ok("normalise", normaliseId("  lcm-2026-m3 -00017-0 ") === "LCM-2026-M3-00017-0");
-ok("garbage is invalid", ["", "hello", "LCM-2026-M3-17", "LCM-2026-M3-00017"].every(x => checkId(x) === "invalid"));
+ok("normalise", normaliseId("  kuma-2026-m3 -00017-0 ") === "KUMA-2026-M3-00017-0");
+ok("garbage is invalid", ["", "hello", "KUMA-2026-M3-17", "KUMA-2026-M3-00017"].every(x => checkId(x) === "invalid"));
 let singles = 0, singleMiss = 0, swaps = 0, swapMiss = 0;
 for (let n = 0; n < 200; n++) {
   const id = makeId(2026, ["m1", "m10", "vocal", "prg"][n % 4], n * 53);
@@ -36,10 +36,10 @@ for (let n = 0; n < 200; n++) {
 }
 ok("every single wrong character is caught (" + singles + ")", singleMiss === 0, singleMiss);
 ok("every swap of neighbours is caught (" + swaps + ")", swapMiss === 0, swapMiss);
-ok("check character is from the alphabet", A.includes(checkChar("LCM-2026-M3-00017")));
+ok("check character is from the alphabet", A.includes(checkChar("KUMA-2026-M3-00017")));
 
 // Rosette: same ID, same drawing; different IDs, different drawings
-const r1 = JSON.stringify(rosette("LCM-2026-M3-00017-0")), r2 = JSON.stringify(rosette("LCM-2026-M3-00017-0"));
+const r1 = JSON.stringify(rosette("KUMA-2026-M3-00017-0")), r2 = JSON.stringify(rosette("KUMA-2026-M3-00017-0"));
 ok("rosette is stable", r1 === r2);
 const many = new Set(Array.from({ length: 50 }, (_, n) => JSON.stringify(rosette(makeId(2026, "m3", n)))));
 ok("rosettes differ by ID", many.size === 50, many.size);

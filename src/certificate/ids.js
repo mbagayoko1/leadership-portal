@@ -1,5 +1,5 @@
 // Certificate IDs (prompts/certificate-design.md, section 1.4).
-// Format: LCM-YYYY-MOD-NNNNN-C, where C is a Luhn mod 36 check character over
+// Format: KUMA-YYYY-MOD-NNNNN-C, where C is a Luhn mod 36 check character over
 // the characters before it (hyphens ignored), so most typing mistakes are caught.
 // Samples keep the word SAMPLE in place of the number and check character.
 const ALPHA = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
@@ -22,13 +22,13 @@ export function checkChar(body) {
 
 const code = mod => String(mod).toUpperCase();
 
-// A real certificate ID: makeId(2026, "m3", 17) -> "LCM-2026-M3-00017-C".
+// A real certificate ID: makeId(2026, "m3", 17) -> "KUMA-2026-M3-00017-C".
 export function makeId(year, mod, n) {
-  const body = "LCM-" + year + "-" + code(mod) + "-" + String(n).padStart(5, "0");
+  const body = "KUMA-" + year + "-" + code(mod) + "-" + String(n).padStart(5, "0");
   return body + "-" + checkChar(body);
 }
-// The sample ID shown in the catalogue: "LCM-2026-M3-SAMPLE".
-export const sampleId = (year, mod) => "LCM-" + year + "-" + code(mod) + "-SAMPLE";
+// The sample ID shown in the catalogue: "KUMA-2026-M3-SAMPLE".
+export const sampleId = (year, mod) => "KUMA-" + year + "-" + code(mod) + "-SAMPLE";
 
 // Cleans what a person typed or scanned: upper case, no spaces.
 export const normaliseId = id => String(id || "").trim().toUpperCase().replace(/\s+/g, "");
@@ -36,7 +36,7 @@ export const normaliseId = id => String(id || "").trim().toUpperCase().replace(/
 // "sample" | "valid" (well formed, check character right) | "invalid".
 export function checkId(raw) {
   const id = normaliseId(raw);
-  if (/^LCM-\d{4}-[A-Z0-9]{1,5}-SAMPLE$/.test(id)) return "sample";
-  const m = id.match(/^(LCM-\d{4}-[A-Z0-9]{1,5}-\d{5})-([0-9A-Z])$/);
+  if (/^KUMA-\d{4}-[A-Z0-9]{1,5}-SAMPLE$/.test(id)) return "sample";
+  const m = id.match(/^(KUMA-\d{4}-[A-Z0-9]{1,5}-\d{5})-([0-9A-Z])$/);
   return m && checkChar(m[1]) === m[2] ? "valid" : "invalid";
 }

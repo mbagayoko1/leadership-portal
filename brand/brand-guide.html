@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuma Institute: brand guide</title>
+<link rel="icon" type="image/svg+xml" href="kuma-mark.svg">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#1C2541; --hib:#B4235A; --gold:#BC8A26; --goldt:#8A6418; --baobab:#25624A; --blue:#34508A; --haze:#F4F5F9; --slate:#434860; --line:#DCDFEA; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Public Sans", Arial, sans-serif; color: var(--ink); background: #fff; line-height: 1.6; }
+  h1, h2, h3, .serif { font-family: Newsreader, Georgia, serif; font-weight: 600; letter-spacing: -0.01em; }
+  h2 { font-size: 2rem; margin: 0 0 .25rem; }
+  h3 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
+  p { max-width: 68ch; }
+  a { color: var(--blue); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+  header.hero { background: var(--ink); color: #fff; padding: 72px 0 64px; }
+  header.hero .wrap { display: grid; grid-template-columns: auto 1fr; gap: 40px; align-items: center; }
+  header.hero h1 { font-size: clamp(2.6rem, 6vw, 4.5rem); margin: 0; line-height: 1; }
+  header.hero p { color: #C6CEE4; font-size: 1.15rem; margin: .75rem 0 0; }
+  nav.toc { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: #fff; z-index: 5; }
+  nav.toc .wrap { display: flex; gap: 22px; overflow-x: auto; padding-top: 12px; padding-bottom: 12px; font-size: .9rem; font-weight: 600; white-space: nowrap; }
+  nav.toc a { color: var(--ink); text-decoration: none; }
+  section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  .lede { color: var(--slate); font-size: 1.1rem; }
+  .grid { display: grid; gap: 20px; }
+  .g2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .g3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .g4 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+  .tile { border: 1px solid var(--line); border-radius: 14px; padding: 28px; display: flex; align-items: center; justify-content: center; min-height: 200px; }
+  .tile.dark { background: var(--ink); border-color: var(--ink); }
+  .tile.haze { background: var(--haze); }
+  .cap { font-size: .85rem; color: var(--slate); margin-top: 8px; }
+  .swatch { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+  .swatch .chip { height: 120px; }
+  .swatch .meta { padding: 14px 16px; font-size: .85rem; }
+  .swatch .meta b { display: block; font-size: 1rem; font-family: Newsreader, Georgia, serif; }
+  .swatch code { font-family: ui-monospace, Menlo, monospace; font-size: .8rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; }
+  .ok { color: var(--baobab); font-weight: 600; }
+  .no { color: var(--hib); font-weight: 600; }
+  .dont { position: relative; }
+  .dont::after { content: ""; position: absolute; inset: 14px; background: linear-gradient(to top right, transparent calc(50% - 1.5px), var(--hib) calc(50% - 1.5px), var(--hib) calc(50% + 1.5px), transparent calc(50% + 1.5px)); opacity: .8; pointer-events: none; }
+  .bar { display: flex; height: 56px; border-radius: 10px; overflow: hidden; margin: 12px 0 4px; }
+  .say { border-left: 3px solid var(--baobab); padding: 6px 14px; margin: 8px 0; }
+  .avoid { border-left: 3px solid var(--hib); padding: 6px 14px; margin: 8px 0; color: var(--slate); }
+  .card { aspect-ratio: 85 / 55; border-radius: 10px; border: 1px solid var(--line); padding: 22px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 10px 30px rgba(28,37,65,.08); }
+  .card.dark { background: var(--ink); color: #fff; border-color: var(--ink); align-items: center; justify-content: center; }
+  .phase { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .phase i { width: 28px; height: 28px; border-radius: 8px; display: inline-block; }
+  footer { padding: 40px 0 64px; color: var(--slate); font-size: .9rem; }
+  @media print { nav.toc { display: none; } section { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mk" viewBox="0 0 64 64"><line x1="14" y1="10" x2="14" y2="54" stroke="var(--s, #1C2541)" stroke-width="7" stroke-linecap="round"/><g fill="none" stroke-width="6" stroke-linecap="round"><path d="M26.34 18.41A15 15 0 0 1 33.59 25.66M33.59 38.34A15 15 0 0 1 26.34 45.59" stroke="var(--i, #B4235A)"/><path d="M30.99 8.44A26 26 0 0 1 43.56 21.01M43.56 42.99A26 26 0 0 1 30.99 55.56" stroke="var(--o, #BC8A26)"/></g></symbol>
+</svg>
+<style>.on-dark { --s:#FFFFFF; --i:#E58AA8; --o:#E3BF63; } .mono-ink { --s:#1C2541; --i:#1C2541; --o:#1C2541; } .mono-white { --s:#fff; --i:#fff; --o:#fff; }</style>
+
+<header class="hero">
+  <div class="wrap">
+    <svg class="on-dark" width="140" height="140" aria-hidden="true"><use href="#mk"/></svg>
+    <div>
+      <h1>Kuma Institute</h1>
+      <p>Brand guide, version 1.0, 27 December 2026. Words that lead. <span lang="fr">La parole qui mène.</span></p>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections"><div class="wrap">
+  <a href="#name">1 Name</a><a href="#logo">2 Logo</a><a href="#colour">3 Colour</a><a href="#type">4 Type</a><a href="#graphics">5 Graphic language</a><a href="#voice">6 Voice</a><a href="#use">7 In use</a><a href="#files">8 Files</a>
+</div></nav>
+
+<main>
+<section id="name"><div class="wrap">
+  <h2>1 The name</h2>
+  <p class="lede"><b>Kuma</b> (said <i>KOO-mah</i>) is the Bambara (Mande) word for speech, the spoken word, to speak. Across West Africa, speech is how a leader leads: the word that gathers people, settles a dispute and sets a direction. Kuma Institute teaches leaders to lead through how they speak, listen and decide, for professionals across Africa and the world.</p>
+  <div class="grid g2" style="margin-top:24px">
+    <div>
+      <h3>How to write it</h3>
+      <table>
+        <tr><td class="ok">Kuma Institute</td><td>Full name, every time it first appears, in every language</td></tr>
+        <tr><td class="ok">Kuma</td><td>Short form, after the full name, in running text</td></tr>
+        <tr><td class="no">KUMA, Kuma institute, Kuma Inst., KI</td><td>Not in text. (KUMA appears only as the prefix of certificate IDs.)</td></tr>
+      </table>
+      <p class="cap">Keep "Kuma Institute" in French too, as a proper name; "l'Institut Kuma" is acceptable in running French text only.</p>
+    </div>
+    <div>
+      <h3>Tagline</h3>
+      <p class="serif" style="font-size:1.8rem;margin:.2rem 0">Words that lead.</p>
+      <p class="serif" style="font-size:1.8rem;margin:.2rem 0;color:var(--slate)" lang="fr">La parole qui mène.</p>
+      <h3>What we offer</h3>
+      <p>The Kuma Institute Leadership &amp; Communication programme: 11 modules in 4 phases, plus vocal training and polished English and French, with certificates that can be verified.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="logo"><div class="wrap">
+  <h2>2 Logo</h2>
+  <p class="lede">The mark is called <b>the speaker</b>: a standing figure, the stem of the K, whose voice travels out in two arcs, the arms of the K. Indigo for the person, hibiscus for the voice close by, millet gold for the voice that reaches far.</p>
+  <div class="grid g2" style="margin-top:24px">
+    <div><div class="tile"><img src="png/kuma-logo-600.png" alt="Kuma Institute logo" style="width:300px"></div><p class="cap">Primary logo, horizontal. Use it first.</p></div>
+    <div><div class="tile dark"><img src="png/kuma-logo-dark-2000.png" alt="Kuma Institute logo on indigo" style="width:300px"></div><p class="cap">On indigo ink or any dark background.</p></div>
+  </div>
+  <div class="grid g4" style="margin-top:20px">
+    <div><div class="tile"><img src="png/kuma-logo-stacked-1200.png" alt="" style="width:140px"></div><p class="cap">Stacked: square spaces, posters, the certificate back.</p></div>
+    <div><div class="tile"><svg width="110" height="110" aria-hidden="true"><use href="#mk"/></svg></div><p class="cap">Mark alone: favicon, avatar, seals, once the name is known.</p></div>
+    <div><div class="tile haze"><svg class="mono-ink" width="110" height="110" aria-hidden="true"><use href="#mk"/></svg></div><p class="cap">One colour: stamps, embossing, single-colour print.</p></div>
+    <div><div class="tile" style="background:#34508A;border-color:#34508A"><svg class="mono-white" width="110" height="110" aria-hidden="true"><use href="#mk"/></svg></div><p class="cap">Reversed one colour: photos, coloured backgrounds.</p></div>
+  </div>
+
+  <h3>Clear space and minimum size</h3>
+  <div class="grid g2">
+    <div class="tile" style="min-height:240px"><div style="position:relative;padding:30px;outline:1.5px dashed var(--hib);outline-offset:0"><img src="png/kuma-logo-600.png" alt="" style="width:260px;display:block"></div></div>
+    <div>
+      <p>Keep clear space on every side equal to <b>half the height of the mark</b>. Nothing enters it: no text, page edge or other logo.</p>
+      <table>
+        <tr><th>Version</th><th>Screen</th><th>Print</th></tr>
+        <tr><td>Horizontal logo</td><td>120 px wide</td><td>30 mm wide</td></tr>
+        <tr><td>Stacked logo</td><td>80 px wide</td><td>20 mm wide</td></tr>
+        <tr><td>Mark alone</td><td>16 px</td><td>6 mm</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <h3>Don't</h3>
+  <div class="grid g4">
+    <div><div class="tile dont"><img src="png/kuma-logo-600.png" alt="" style="width:200px;transform:scaleX(1.5)"></div><p class="cap">Stretch or squash it.</p></div>
+    <div><div class="tile dont"><svg width="100" height="100" style="--s:#2F7A5C;--i:#4366AF;--o:#D45985" aria-hidden="true"><use href="#mk"/></svg></div><p class="cap">Change its colours.</p></div>
+    <div><div class="tile dont"><svg width="100" height="100" style="transform:rotate(90deg)" aria-hidden="true"><use href="#mk"/></svg></div><p class="cap">Rotate it or flip the arcs.</p></div>
+    <div><div class="tile dont" style="background:#B4235A"><img src="png/kuma-logo-600.png" alt="" style="width:200px"></div><p class="cap">Put the colour logo on a colour that hides it. Use the one-colour version.</p></div>
+  </div>
+  <p class="cap">Also don't add shadows, glows, outlines or gradients, rearrange the parts, rewrite the name in another font, or place the logo on a busy photo without a clear area.</p>
+</div></section>
+
+<section id="colour"><div class="wrap">
+  <h2>3 Colour</h2>
+  <p class="lede">The palette comes from West African dyes and plants: indigo cloth, hibiscus (bissap), millet and the baobab. Indigo ink leads; hibiscus and gold speak; the rest support.</p>
+  <h3>Core</h3>
+  <div class="grid g3">
+    <div class="swatch"><div class="chip" style="background:#1C2541"></div><div class="meta"><b>Indigo ink</b><code>#1C2541</code><br>RGB 28 37 65<br>CMYK 57 43 0 75<br>Text, the mark's stem, dark backgrounds.</div></div>
+    <div class="swatch"><div class="chip" style="background:#B4235A"></div><div class="meta"><b>Hibiscus</b><code>#B4235A</code><br>RGB 180 35 90<br>CMYK 0 81 50 29<br>Main action buttons, the near voice arc, highlights.</div></div>
+    <div class="swatch"><div class="chip" style="background:#BC8A26"></div><div class="meta"><b>Millet gold</b><code>#BC8A26</code><br>RGB 188 138 38<br>CMYK 0 27 80 26<br>The far voice arc, rules, seals. Not for small text on white: use <code>#8A6418</code>.</div></div>
+  </div>
+  <h3>Supporting</h3>
+  <div class="grid g4">
+    <div class="swatch"><div class="chip" style="background:#25624A;height:80px"></div><div class="meta"><b>Baobab green</b><code>#25624A</code><br>Done, success, Mastery phase.</div></div>
+    <div class="swatch"><div class="chip" style="background:#34508A;height:80px"></div><div class="meta"><b>Indigo blue</b><code>#34508A</code><br>Links, Skill Building phase.</div></div>
+    <div class="swatch"><div class="chip" style="background:#434860;height:80px"></div><div class="meta"><b>Slate</b><code>#434860</code><br>Secondary text.</div></div>
+    <div class="swatch"><div class="chip" style="background:#F4F5F9;height:80px"></div><div class="meta"><b>Morning haze</b><code>#F4F5F9</code><br>Page backgrounds, panels.</div></div>
+  </div>
+  <p class="cap">On dark backgrounds the mark uses light hibiscus <code>#E58AA8</code> and light gold <code>#E3BF63</code>. CMYK values are converted from the screen colours: confirm them with your printer on a proof.</p>
+
+  <h3>Proportions</h3>
+  <div class="bar" aria-hidden="true"><div style="flex:60;background:#fff;border:1px solid var(--line)"></div><div style="flex:25;background:#1C2541"></div><div style="flex:9;background:#B4235A"></div><div style="flex:6;background:#BC8A26"></div></div>
+  <p class="cap">About 60% white or haze, 25% indigo ink, under 10% hibiscus, a touch of gold. One hibiscus action per screen or page.</p>
+
+  <h3>Readable pairs</h3>
+  <table>
+    <tr><th>Text colour</th><th>On white</th><th>On indigo ink</th></tr>
+    <tr><td>Indigo ink #1C2541</td><td class="ok">15.1 : 1, any size</td><td>–</td></tr>
+    <tr><td>Slate #434860</td><td class="ok">9.0 : 1, any size</td><td class="no">1.7 : 1, never</td></tr>
+    <tr><td>Hibiscus #B4235A</td><td class="ok">6.3 : 1, any size</td><td class="no">2.4 : 1, never</td></tr>
+    <tr><td>Gold text #8A6418</td><td class="ok">5.4 : 1, any size</td><td class="no">2.8 : 1, never</td></tr>
+    <tr><td>Millet gold #BC8A26</td><td>3.1 : 1, large text and graphics only</td><td class="ok">4.9 : 1, any size</td></tr>
+    <tr><td>Light gold #E3BF63</td><td class="no">1.8 : 1, never</td><td class="ok">8.6 : 1, any size</td></tr>
+    <tr><td>White</td><td>–</td><td class="ok">15.1 : 1, any size</td></tr>
+  </table>
+  <p class="cap">WCAG 2.1 AA needs 4.5 : 1 for body text and 3 : 1 for large text (24 px, or 19 px bold) and graphics.</p>
+</div></section>
+
+<section id="type"><div class="wrap">
+  <h2>4 Typography</h2>
+  <div class="grid g2" style="margin-top:28px">
+    <div>
+      <p class="serif" style="font-size:3.4rem;line-height:1;margin:0">Newsreader</p>
+      <p>Headings, names, titles, quotes, the logo. Weights 500 and 600. A serif with the warmth of print and a voice of its own at large sizes.</p>
+      <p class="serif" style="font-size:1.6rem;margin:.2rem 0">Aminata leads the meeting.</p>
+    </div>
+    <div>
+      <p style="font-size:3.4rem;line-height:1;margin:0;font-weight:600">Public Sans</p>
+      <p>Body text, interface, captions, forms. Weights 400, 500 and 600. Plain, very legible, made for public services.</p>
+      <p style="font-size:1.1rem;margin:.2rem 0">Eight lessons, one quiz, about four hours.</p>
+    </div>
+  </div>
+  <h3>Rules</h3>
+  <table>
+    <tr><td>Sizes</td><td>Body 16 px (11 pt print); headings step up by about 1.25: 20, 25, 31, 39, 49.</td></tr>
+    <tr><td>Case</td><td>Sentence case everywhere. No all-caps labels or letter-spaced headings.</td></tr>
+    <tr><td>Italics</td><td>Newsreader is loaded without italics: don't set it in italic (the browser would fake a slant). Use weight or colour for emphasis.</td></tr>
+    <tr><td>Line length</td><td>Under 75 characters per line.</td></tr>
+    <tr><td>French</td><td>Non-breaking space before : and narrow non-breaking spaces before ; ! ? and inside « ».</td></tr>
+    <tr><td>Fallbacks</td><td>Georgia for Newsreader; Arial for Public Sans (in Word, PowerPoint and email). Both families are free on Google Fonts.</td></tr>
+  </table>
+</div></section>
+
+<section id="graphics"><div class="wrap">
+  <h2>5 Graphic language</h2>
+  <div class="grid g2">
+    <div>
+      <h3>Voice arcs</h3>
+      <p>The arcs of the mark can be used alone as a motif: one or two arcs at a slide corner, a section break, the edge of a banner. Hibiscus near, gold far, never more than three arcs.</p>
+      <div class="tile haze" style="min-height:160px;justify-content:flex-end;overflow:hidden;position:relative">
+        <svg viewBox="0 0 200 120" width="260" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="7"><path d="M150 18A45 45 0 0 1 150 102" stroke="#B4235A" transform="translate(-60 0)"/><path d="M150 4A62 62 0 0 1 150 116" stroke="#BC8A26" transform="translate(-40 0)"/></g></svg>
+      </div>
+    </div>
+    <div>
+      <h3>Phase colours</h3>
+      <p>The programme's four phases each have one colour; every module shares its phase's colour.</p>
+      <div class="phase"><i style="background:#8A6418"></i>Foundation, millet gold</div>
+      <div class="phase"><i style="background:#34508A"></i>Skill Building, indigo blue</div>
+      <div class="phase"><i style="background:#941C4A"></i>Advanced Application, hibiscus</div>
+      <div class="phase"><i style="background:#25624A"></i>Mastery and Integration, baobab green</div>
+      <div class="phase"><i style="background:#1C2541"></i>Language and voice, indigo ink</div>
+    </div>
+  </div>
+  <div class="grid g2">
+    <div><h3>Module emblems</h3><p>Each module has an original line emblem drawn from its own model (a window for self-awareness, a pyramid for strategic communication, an iceberg for organisational navigation). Draw new emblems on a 48 grid with 2.5 px rounded strokes. Don't use icon sets or clip art for them.</p></div>
+    <div><h3>Guilloche</h3><p>The fine engraved rosette is reserved for certificates, where its shape comes from each certificate's ID. Don't use it as decoration elsewhere: it is part of how a certificate is recognised.</p></div>
+  </div>
+  <h3>Images</h3>
+  <p>Real people in real working moments: a briefing in Dakar, a team call from Nairobi, a presentation in Geneva. Natural light, no staged handshakes, no stock "diverse team laughing at a laptop". Never use symbols with a specific meaning from one culture (for example Adinkra symbols or kente patterns) as decoration.</p>
+</div></section>
+
+<section id="voice"><div class="wrap">
+  <h2>6 Voice and tone</h2>
+  <p class="lede">We sound like a respected mentor: warm, direct and practical. We write for busy professionals who may be reading in their second or third language.</p>
+  <div class="grid g3">
+    <div><h3>Plain</h3><div class="say">Write the decision in the first line.</div><div class="avoid">Leverage synergies to optimise stakeholder alignment.</div></div>
+    <div><h3>Encouraging, not flattering</h3><div class="say">Good structure. Now cut it to three points.</div><div class="avoid">Amazing!! You're a born leader!</div></div>
+    <div><h3>Open to the world</h3><div class="say">A briefing in Dakar, a call with Geneva.</div><div class="avoid">Exotic, tribal, the African way.</div></div>
+  </div>
+  <p>Same voice in French: <span lang="fr">« Écrivez la décision dès la première ligne. »</span> Use the portal's glossary for terms.</p>
+</div></section>
+
+<section id="use"><div class="wrap">
+  <h2>7 In use</h2>
+  <div class="grid g2">
+    <div>
+      <div class="card">
+        <img src="png/kuma-logo-600.png" alt="" style="width:150px">
+        <div><div class="serif" style="font-size:1.2rem">Full name</div><div style="font-size:.85rem;color:var(--slate)">Programme coordinator</div><div style="font-size:.8rem;margin-top:6px">name@yourdomain<br>+000 00 00 00 00</div></div>
+      </div>
+      <p class="cap">Business card, front (85 × 55 mm).</p>
+    </div>
+    <div>
+      <div class="card dark"><img src="png/kuma-logo-dark-2000.png" alt="" style="width:190px"><div class="serif" style="color:#C6CEE4;margin-top:14px">Words that lead.</div></div>
+      <p class="cap">Business card, back.</p>
+    </div>
+  </div>
+  <div class="grid g3" style="margin-top:20px">
+    <div><div class="tile haze"><img src="kuma-app-icon.svg" alt="" style="width:120px;border-radius:26px"></div><p class="cap">App icon and social avatar.</p></div>
+    <div><div class="tile" style="justify-content:flex-start"><div style="font-size:.9rem;line-height:1.5"><b>Full name</b><br><span style="color:var(--slate)">Mentor, Kuma Institute</span><br><img src="png/kuma-logo-600.png" alt="" style="width:120px;margin-top:8px"><br><span class="serif" style="color:var(--slate)">Words that lead.</span></div></div><p class="cap">Email signature: text, then the logo at 120 px.</p></div>
+    <div><div class="tile dark" style="justify-content:flex-start;align-items:flex-end;min-height:200px;position:relative;overflow:hidden"><svg viewBox="0 0 200 120" width="160" style="position:absolute;right:-20px;top:10px" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="7"><path d="M90 18A45 45 0 0 1 90 102" stroke="#E58AA8"/><path d="M110 4A62 62 0 0 1 110 116" stroke="#E3BF63"/></g></svg><div style="color:#fff"><div class="serif" style="font-size:1.5rem;line-height:1.1">Lead with<br>your word</div><div style="font-size:.8rem;color:#C6CEE4;margin-top:6px">Kuma Institute</div></div></div><p class="cap">Slide or social post: indigo, voice arcs, one line.</p></div>
+  </div>
+  <p class="cap">The certificate design (A4, bilingual, verified by QR code) is described in <code>prompts/certificate-design.md</code>.</p>
+</div></section>
+
+<section id="files"><div class="wrap">
+  <h2>8 Files</h2>
+  <table>
+    <tr><th>File</th><th>Use</th></tr>
+    <tr><td><a href="kuma-logo.svg">kuma-logo.svg</a>, <a href="png/kuma-logo-2000.png">PNG 2000</a>, <a href="png/kuma-logo-600.png">PNG 600</a></td><td>Primary logo on light backgrounds</td></tr>
+    <tr><td><a href="kuma-logo-dark.svg">kuma-logo-dark.svg</a>, <a href="png/kuma-logo-dark-2000.png">PNG 2000</a></td><td>Logo on dark backgrounds</td></tr>
+    <tr><td><a href="kuma-logo-stacked.svg">kuma-logo-stacked.svg</a>, <a href="png/kuma-logo-stacked-1200.png">PNG 1200</a></td><td>Square spaces</td></tr>
+    <tr><td><a href="kuma-mark.svg">kuma-mark.svg</a>, <a href="kuma-mark-dark.svg">-dark</a>, <a href="kuma-mark-mono-ink.svg">-mono-ink</a>, <a href="kuma-mark-mono-white.svg">-mono-white</a></td><td>The mark alone</td></tr>
+    <tr><td><a href="kuma-app-icon.svg">kuma-app-icon.svg</a>, <a href="png/kuma-app-icon-1024.png">PNG 1024</a>, <a href="png/kuma-avatar-400.png">avatar 400</a></td><td>App icon, social profiles</td></tr>
+  </table>
+  <p class="cap">The SVG logos with words need Newsreader and Public Sans installed. For print and for registering the trademark, use the PNGs or have the words converted to outlines. Regenerate the PNGs with <code>npm run brand:png</code>.</p>
+</div></section>
+</main>
+<footer><div class="wrap">Kuma Institute brand guide 1.0. The name, mark and palette are original to Kuma Institute. Before registering, search the trademark registers (WIPO, OAPI, USPTO, EUIPO) for "Kuma" in education and training (class 41), and check that "Institute" may be used in the company name where you register it.</div></footer>
+</body>
+</html>

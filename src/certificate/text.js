@@ -5,7 +5,7 @@ export const CERT_TEXT = {
   en: {
     heading: "Certificate of completion", headingProgramme: "Programme certificate of completion",
     completed: "has completed the online course", completedProgramme: "has completed the full programme",
-    programmeTitle: "Leadership & Communication Mastery",
+    programmeTitle: "Leadership & Communication programme",
     took: "{lessons} lessons, the module quiz passed ({pass} or more), {hours} hours of learning",
     tookProgramme: "{modules} modules in {phases} phases, {hours} hours of learning",
     issued: "Issued by {issuer} on {date}", id: "Certificate ID", verify: "Scan or visit to verify",
@@ -16,7 +16,7 @@ export const CERT_TEXT = {
   fr: {
     heading: "Certificat de réussite", headingProgramme: "Certificat de réussite du programme",
     completed: "a suivi avec succès le cours en ligne", completedProgramme: "a suivi avec succès l'ensemble du programme",
-    programmeTitle: "Leadership & Communication Mastery",
+    programmeTitle: "Programme Leadership et communication",
     took: "{lessons} leçons, quiz du module réussi ({pass} ou plus), {hours} heures de formation",
     tookProgramme: "{modules} modules en {phases} phases, {hours} heures de formation",
     issued: "Délivré par {issuer} le {date}", id: "Identifiant du certificat", verify: "Scannez ou consultez l'adresse pour vérifier",

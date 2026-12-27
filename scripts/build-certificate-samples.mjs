@@ -22,7 +22,7 @@ const clickText = async text => {
 const done = [];
 for (const s of SAMPLES) {
   for (const first of ["en", "fr"]) {
-    await page.goto(BASE + "?verify=LCM-2026-" + s + "-SAMPLE", { waitUntil: "networkidle0" });
+    await page.goto(BASE + "?verify=KUMA-2026-" + s + "-SAMPLE", { waitUntil: "networkidle0" });
     await clickText("See the sample certificate");
     await page.waitForSelector(".cert-page svg path");
     if (first === "fr") await clickText("French first");

@@ -16,6 +16,8 @@ import { COMPETENCIES } from "./competencies.js";
 import { SPEAKERS, PD_PLAN } from "./development.js";
 import { LIBRARY } from "./library.js";
 import { GUIDE_IDS } from "./guides/ids.js";
+import { BRAND } from "./brand.js";
+import KumaMark from "./KumaMark.jsx";
 const ModuleGuide = lazy(() => import("./ModuleGuide.jsx"));
 // Public certificate verification (?verify=<ID>), opened by a certificate's QR code.
 const VerifyCertificate = lazy(() => import("./certificate/VerifyCertificate.jsx"));
@@ -60,15 +62,8 @@ function Band() {
   );
 }
 // The three-bar mark from the band, used as the portal's logo.
-function Mark() {
-  return (
-    <div className="flex flex-col gap-0.5 flex-shrink-0" aria-hidden="true">
-      <div className="h-4 w-1 bg-orange-500 rounded-full"/>
-      <div className="h-2 w-1 bg-yellow-400 rounded-full"/>
-      <div className="h-1.5 w-1 bg-green-500 rounded-full"/>
-    </div>
-  );
-}
+// The Kuma Institute mark, on the dark indigo of the header and sign-in page.
+function Mark({ size = 30 }) { return <KumaMark size={size} tone="dark" className="flex-shrink-0"/>; }
 const ROMAN = { p1:"I", p2:"II", p3:"III", p4:"IV" };
 const modulesOf = cur => Object.entries(cur).flatMap(([pk,ph])=>ph.modules.map(m=>({...m,pk,phase:ph.name})));
 const modNum = id => Number(id.slice(1));
@@ -540,7 +535,7 @@ export default function App() {
   // On narrow screens the tab bar scrolls sideways; keep the active tab visible.
   // A new section always starts at the top of the page.
   useEffect(()=>{ window.scrollTo(0,0); },[tab]);
-  useEffect(()=>{ const tb=tabs.find(x=>x.k===tab); const vf=new URLSearchParams(window.location.search).has("verify"); document.title=(vf?t.cat.verifyTitle+" · ":li&&tb?tb.l+" · ":"")+"Leadership & Communication Mastery"; document.documentElement.lang=lang; },[tab,lang,li]);
+  useEffect(()=>{ const tb=tabs.find(x=>x.k===tab); const vf=new URLSearchParams(window.location.search).has("verify"); document.title=(vf?t.cat.verifyTitle+" · ":li&&tb?tb.l+" · ":"")+BRAND.name; document.documentElement.lang=lang; },[tab,lang,li]);
   const [openMods,setOpenMods]=useState({});
   // Opens a module in the Curriculum (from the Route) and scrolls to it.
   function openModule(id){ setTab("curriculum"); setOpenMods(o=>({...o,[id]:true})); setTimeout(()=>{ const el=document.getElementById("mod-"+id); if(el) el.scrollIntoView({block:"start"}); },60); }
@@ -665,7 +660,7 @@ export default function App() {
         <aside className="relative overflow-hidden bg-purple-700 text-white flex flex-col px-6 py-6 lg:px-14 lg:py-12">
           <div aria-hidden="true" className="absolute -right-10 -top-10 w-32 h-32 border-[12px] lg:-right-24 lg:-top-24 lg:w-80 lg:h-80 lg:border-[28px] rounded-full border-orange-500 opacity-90"/>
           <div aria-hidden="true" className="hidden lg:block absolute right-52 top-10 w-28 h-28 rounded-full border-[7px] border-yellow-400 opacity-80"/>
-          <div className="relative flex items-center gap-3"><Mark/></div>
+          <div className="relative flex items-center gap-3"><Mark size={36}/><span className="font-serif text-xl font-semibold">{BRAND.name}</span></div>
           <div className="relative mt-6 lg:mt-auto">
             <h1 className="text-3xl lg:text-5xl font-semibold leading-[1.08] max-w-xl">Leadership &amp; Communication Development Portal</h1>
             <p className="text-blue-100 mt-3 lg:mt-5 max-w-lg lg:text-lg">{t.loginIntro}</p>
@@ -732,7 +727,8 @@ export default function App() {
       <div className="flex gap-3 px-5 pt-5 pb-4">
         <Mark/>
         <div className="min-w-0">
-          <h1 className="font-serif text-lg font-semibold leading-tight">Leadership &amp; Communication Mastery</h1>
+          <h1 className="font-serif text-xl font-semibold leading-tight">{BRAND.name}</h1>
+          <p className="text-xs text-blue-100 mt-0.5">{BRAND.tagline[lang]}</p>
         </div>
       </div>
       <nav className="flex-1 overflow-y-auto px-3 pb-3 space-y-3">
@@ -783,7 +779,7 @@ export default function App() {
   const topbar=(
     <div className="lg:hidden bg-purple-700 text-white">
       <div className="px-4 py-3 flex items-center justify-between gap-3">
-        <div className="flex items-center gap-2.5 min-w-0"><Mark/><h1 className="font-serif text-base font-semibold leading-tight">Leadership &amp; Communication Mastery</h1></div>
+        <div className="flex items-center gap-2.5 min-w-0"><Mark size={26}/><h1 className="font-serif text-lg font-semibold leading-tight">{BRAND.name}</h1></div>
         <div className="flex items-center gap-2 flex-shrink-0">
           <LangSwitch lang={lang} setLang={setLang}/>
           <button onClick={logout} aria-label={t.logout} title={t.logout} className="ldp-btn-ghost text-white"><LogOut className="w-4 h-4"/></button>
