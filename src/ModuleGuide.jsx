@@ -3,7 +3,7 @@
 // copyable template, and a self-check. Content lives in src/guides/{en,fr}.js and is
 // loaded on first use, so it stays out of the main bundle. Steps ticked off
 // are saved with the participant's progress (category "mg", key "m3:2");
-// self-check notes in category "sc" (key "m3:0").
+// self-check notes are private to this browser (App.jsx, key "scnotes_<user>", note key "m3:0").
 // Lesson videos (src/tutorials.js, TutorialVideo.jsx) sit in the section they
 // teach; opened videos are saved in category "vt" (key "m3:c0").
 // Each key concept has a diagram (src/diagrams/, prompts/module-diagrams.md),

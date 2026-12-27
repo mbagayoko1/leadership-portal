@@ -30,7 +30,7 @@ Built from [`prompts/module-visual-design.md`](../prompts/module-visual-design.m
   - `src/modules/ModuleHeader.jsx`
   - `src/guideKit.jsx` (the guide loaders and `Bolded`, moved here so the guide view loads lazily)
 - **New labels:** `t.ml` in English and French.
-- **Self-check notes:** saved in the progress category `sc` (key `m1:0`), in the same storage as the rest of the progress: this device, or the shared backend if one is configured. Empty notes are removed.
+- **Self-check notes:** private to the browser, under `scnotes_<username>` (note key `m1:0`), never in the shared progress record, so they don't sync to a backend. Renaming or deleting an account moves or removes them. Notes saved inside progress by the first published version are moved to the private key at the next sign-in. Empty notes are removed.
 - **Checks:**
   - `check-data`: every module has a look, a known phase, a drawn emblem and a signature diagram
   - `test/look.test.mjs` (33 tests):

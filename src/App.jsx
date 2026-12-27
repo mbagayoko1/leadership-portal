@@ -8,7 +8,7 @@ import {
   Compass, BookOpen, PenLine, Wallet, BarChart3, Flag, Folder, Search, AudioLines, BookA, Gamepad2, ListChecks, GraduationCap
 } from "lucide-react";
 import { RC, ROLES, TC, EF, IU, CUR, SM, CI, DS, DDC, DEFAULT_GOALS } from "./data.js";
-import { loadUsers, saveUsers, loadSession, saveSession, clearSession, loadJSON, saveJSON, moveUserData, deleteUserData } from "./storage.js";
+import { loadUsers, saveUsers, loadSession, saveSession, clearSession, loadJSON, saveJSON, moveUserData, deleteUserData, storeGet, storeSet } from "./storage.js";
 import { STR } from "./i18n.js";
 import { localizeCurriculum } from "./curriculumFr.js";
 import { DRILLS, VE_DRILL } from "./voice/drills.js";
@@ -493,6 +493,8 @@ export default function App() {
   const [rok,setRok]=useState(false);
   const [tab,setTab]=useState("dashboard");
   const [prog,setProg]=useState({mod:{},rt:{},ve:{}});
+  // Self-check notes: private, kept in this browser only (never in the shared progress record).
+  const [scn,setScn]=useState({});
   const [sm,setSm]=useState("m1");
   const [st,setSt]=useState("learn");
   const [libTheme,setLibTheme]=useState({}); // video-library theme filter, per language module
@@ -571,14 +573,18 @@ export default function App() {
     loadedRef.current=null;
     let alive = true;
     (async()=>{
-      const [p,s,g,n] = await Promise.all([
+      let [p,s,g,n] = await Promise.all([
         loadJSON("prog_"+meUsername,{mod:{},rt:{},ve:{}}),
         loadJSON("sessions_"+meUsername,[]),
         loadJSON("goals_"+meUsername,DEFAULT_GOALS),
         loadJSON("notes_"+meUsername,{})
       ]);
+      const priv=(await storeGet("scnotes_"+meUsername,false))||{};
       if(!alive) return;
-      setProg(p); setMs(s); setMg(g); setMn(n);
+      // Notes saved by an earlier version inside the shared progress move to the private key.
+      let notes=priv;
+      if(p&&p.sc){ notes={...p.sc,...priv}; const {sc,...rest}=p; p=rest; storeSet("scnotes_"+meUsername,notes,false); }
+      setProg(p); setMs(s); setMg(g); setMn(n); setScn(notes);
       loadedRef.current=meUsername;
     })();
     return ()=>{ alive=false; };
@@ -587,6 +593,7 @@ export default function App() {
   useEffect(()=>{ if(meUsername&&loadedRef.current===meUsername) saveJSON("sessions_"+meUsername,ms); },[ms]);
   useEffect(()=>{ if(meUsername&&loadedRef.current===meUsername) saveJSON("goals_"+meUsername,mg); },[mg]);
   useEffect(()=>{ if(meUsername&&loadedRef.current===meUsername) saveJSON("notes_"+meUsername,mn); },[mn]);
+  useEffect(()=>{ if(meUsername&&loadedRef.current===meUsername) storeSet("scnotes_"+meUsername,scn,false); },[scn]);
 
   function login() { const un=lf.username.trim().toLowerCase(); const u=Object.values(users).find(u=>u.username.toLowerCase()===un&&u.password===lf.password); if(u){setMe({...u});setLi(true);setLe("");saveSession(u.username);}else setLe(t.invalidCreds); }
   function reg() {
@@ -605,13 +612,13 @@ export default function App() {
   // Clears the signed-in user's data and screen state so nothing carries over
   // to the next person who signs in on this browser.
   function logout(){setLi(false);setMe(null);setLf({username:"",password:""});setLe("");setTab("dashboard");setCoachOpened(false);clearSession();
-    setProg({mod:{},rt:{},ve:{}});setMs([]);setMg(DEFAULT_GOALS);setMn({});
+    setProg({mod:{},rt:{},ve:{}});setScn({});setMs([]);setMg(DEFAULT_GOALS);setMn({});
     setSm("m1");setSt("learn");setCp(0);setPdSel(0);setPdView("plan");setSpSel("s01");setSkStage({});setOpenMods({});setMt("overview");setUv("list");setUt(null);}
   // Best module-quiz score, kept only when a new score beats it.
   function saveBest(id,sc,n){setProg(p=>{const b=(p.mq||{})[id];if(b&&b.s/b.n>=sc/n)return p;return {...p,mq:{...(p.mq||{}),[id]:{s:sc,n}}};})}
   function tp(cat,id){setProg(p=>{const c=p[cat]||{};return {...p,[cat]:{...c,[id]:!c[id]}};})}
   // Marks a lesson video as watched (never unmarks).
-  function saveNote(key,v){setProg(p=>{const c=p.sc||{};if((c[key]||"")===v)return p;const n={...c};if(v)n[key]=v;else delete n[key];return {...p,sc:n};});}
+  function saveNote(key,v){setScn(c=>{if((c[key]||"")===v)return c;const n={...c};if(v)n[key]=v;else delete n[key];return n;});}
   function markWatched(id){setProg(p=>(p.vt||{})[id]?p:{...p,vt:{...(p.vt||{}),[id]:true}});}
   function pct(){let tt=0,d=0;Object.values(L.CUR).forEach(ph=>ph.modules.forEach(m=>{tt++;if(prog.mod[m.id])d++;}));return tt?Math.round(d/tt*100):0;}
   const pts=Object.values(users).filter(u=>u.role==="participant");
@@ -1062,7 +1069,7 @@ export default function App() {
       <SubTabs active={stE}>
         {sgTabs.map(a=>{const Icon={learn:BookOpen,quiz:ListChecks,words:BookA,practice:Gamepad2,guide:FileText,videos:Play,articles:Link,readings:Book,reflect:Edit2}[a[0]]||FileText;return <button key={a[0]} onClick={()=>setSt(a[0])} aria-pressed={stE===a[0]} className="ldp-subtab"><Icon className="w-4 h-4" aria-hidden="true"/>{a[1]}</button>;})}
       </SubTabs>
-      {stE==="learn"&&<Suspense fallback={<div className="ldp-card h-96 max-w-3xl animate-pulse motion-reduce:animate-none" aria-busy="true"><span className="sr-only" role="status">{t.mg.loading}</span></div>}><ModuleGuide id={cur.id} t={t} lang={lang} done={prog.mg||{}} onToggle={k=>tp("mg",k)} onQuiz={locked?null:()=>{setSt("quiz");window.scrollTo({top:0,behavior:"smooth"});}} preview={locked} watched={prog.vt||{}} onWatch={markWatched} moduleTitle={cur.title} notes={prog.sc||{}} onNote={saveNote} quizBest={(prog.mq||{})[cur.id]}/></Suspense>}
+      {stE==="learn"&&<Suspense fallback={<div className="ldp-card h-96 max-w-3xl animate-pulse motion-reduce:animate-none" aria-busy="true"><span className="sr-only" role="status">{t.mg.loading}</span></div>}><ModuleGuide id={cur.id} t={t} lang={lang} done={prog.mg||{}} onToggle={k=>tp("mg",k)} onQuiz={locked?null:()=>{setSt("quiz");window.scrollTo({top:0,behavior:"smooth"});}} preview={locked} watched={prog.vt||{}} onWatch={markWatched} moduleTitle={cur.title} notes={scn} onNote={saveNote} quizBest={(prog.mq||{})[cur.id]}/></Suspense>}
       {stE==="learn"&&locked&&<CourseLock t={t} lang={lang} id={cur.id} user={me} title={cur.title} onCatalogue={()=>{setTab("catalogue");window.scrollTo(0,0);}}/>}
       {stE==="quiz"&&<Suspense fallback={<p className="text-sm text-gray-500" role="status">{t.mg.loading}</p>}><ModuleQuiz id={cur.id} t={t} lang={lang} best={(prog.mq||{})[cur.id]} onScore={(sc,n)=>saveBest(cur.id,sc,n)}/></Suspense>}
       {stE==="guide"&&(
