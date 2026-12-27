@@ -53,3 +53,18 @@ export const QUIZ_PASS = 0.8;
 // page tells learners to contact their programme coordinator. The address is
 // shown publicly on the site.
 export const CONTACT_EMAIL = "";
+
+// Certificate settings (prompts/certificate-design.md). An empty signatory
+// name prints a placeholder; an empty signature prints a plain line. Use a
+// logo or a scanned signature only if it is supplied and may be used.
+export const CERT = {
+  issuer: { en: "Leadership & Communication Mastery", fr: "Leadership & Communication Mastery" },
+  signatories: [
+    { name: "", role: { en: "Programme coordinator", fr: "Coordination du programme" }, signature: "" },
+    { name: "", role: { en: "Mentor", fr: "Mentor" }, signature: "" }
+  ],
+  verifyBase: "https://mbagayoko1.github.io/leadership-portal/?verify=",
+  logo: ""
+};
+// The programme certificate: issued when every one of these is complete.
+export const PROGRAMME = ["m1", "m2", "m3", "m4", "m5", "m6", "m7", "m8", "m9", "m10", "m11"];

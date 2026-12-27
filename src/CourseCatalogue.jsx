@@ -3,7 +3,7 @@
 // XOF, which courses are free, bundles, the programme pass, organisation
 // licences and scholarships. Course content comes from the module guides.
 // Payment is not open yet; learners ask the programme team for access.
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo, lazy, Suspense } from "react";
 import { Search, Lock, Check, Award, PlayCircle } from "lucide-react";
 import { loadGuides, loadTutorials } from "./guideKit.jsx";
 import { lessonKeys, totalMinutes } from "./tutorialsLib.js";
@@ -14,7 +14,8 @@ import { COURSES, FREE, WEEKS, HOURS_PER_WEEK, LEVEL, BUNDLES, ORG_SEAT, SCHOLAR
 import { PRICES, BUNDLE_PRICES, PASS, formatXOF } from "./catalogue/pricing.js";
 import { canOpen } from "./catalogue/access.js";
 import { accessMailto } from "./CourseLock.jsx";
-import CertificateSample from "./CertificateSample.jsx";
+// Loaded only when a sample is opened (QR encoder and drawings stay out of the main bundle).
+const CertificateSample = lazy(() => import("./CertificateSample.jsx"));
 
 const fold = s => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 const fill = (s, o) => Object.entries(o).reduce((x, [k, v]) => x.replace("{" + k + "}", v), s);
@@ -119,6 +120,7 @@ export default function CourseCatalogue({ t, lang, user, modules, onOpenModule, 
         <div className="mt-3 rounded-lg bg-gray-50 p-3">
           <p className="font-semibold text-gray-900">{k.pass}</p>
           <p className="text-sm text-gray-700">{fill(k.passSub, { x: xof(PASS.price), y: xof(PASS.full) })}</p>
+          <button onClick={() => setSample("programme")} className="mt-1 py-1 inline-flex items-center gap-1.5 text-sm font-semibold text-blue-700 hover:underline"><Award className="w-4 h-4 text-orange-600" aria-hidden="true" />{k.sampleProgramme}</button>
         </div>
         <dl className="grid md:grid-cols-3 gap-3 mt-4 text-sm">
           <div><dt className="font-semibold text-gray-900">{k.org}</dt><dd className="text-gray-700">{fill(k.orgText, { n: ORG_SEAT.minSeats, p: Math.round((1 - ORG_SEAT.discount) * 100) + (lang === "fr" ? " %" : "%") })}</dd></div>
@@ -127,7 +129,7 @@ export default function CourseCatalogue({ t, lang, user, modules, onOpenModule, 
         </dl>
         {CONTACT_EMAIL ? <a href={accessMailto(t, lang, user, [], title)} className="ldp-btn mt-4 inline-flex">{k.access}</a> : <p className="text-sm font-semibold text-gray-800 mt-4">{k.accessNoEmail}</p>}
       </section>
-      {sample && <CertificateSample t={t} lang={lang} id={sample} onClose={() => setSample(null)} />}
+      {sample && <Suspense fallback={null}><CertificateSample t={t} lang={lang} id={sample} onClose={() => setSample(null)} /></Suspense>}
     </div>
   );
 }

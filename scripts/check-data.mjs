@@ -29,6 +29,8 @@ import { DIAGRAMS } from "../src/diagrams/specs.js";
 import { validateDiagrams, missingDiagrams } from "../src/diagrams/types.js";
 import { DIAGRAM_COUNTS } from "../src/diagrams/counts.js";
 import { LOOK, PHASES } from "../src/modules/look.js";
+import { CERT_TEXT } from "../src/certificate/text.js";
+import { CERT, COURSES } from "../src/catalogue/config.js";
 import fs from "fs";
 
 const problems = [];
@@ -39,6 +41,16 @@ const keys = o => Object.entries(o).flatMap(([k, v]) => v && typeof v === "objec
 const en = keys(STR.en), fr = keys(STR.fr);
 en.filter(x => !fr.includes(x)).forEach(x => p("i18n missing in FR:", x));
 fr.filter(x => !en.includes(x)).forEach(x => p("i18n missing in EN:", x));
+{ const ce = keys(CERT_TEXT.en), cf = keys(CERT_TEXT.fr);
+  ce.filter(x => !cf.includes(x)).forEach(x => p("certificate text missing in FR:", x));
+  cf.filter(x => !ce.includes(x)).forEach(x => p("certificate text missing in EN:", x));
+  ["took", "tookProgramme", "issued"].forEach(x => { const ph = s => (s.match(/\{\w+\}/g) || []).sort().join(); if (ph(CERT_TEXT.en[x]) !== ph(CERT_TEXT.fr[x])) p("certificate text: different placeholders in", x); });
+  if (CERT_TEXT.en.sigPh.length !== CERT.signatories.length || CERT_TEXT.fr.sigPh.length !== CERT.signatories.length) p("certificate: one signatory placeholder per signatory");
+}
+// Certificate settings (src/catalogue/config.js, CERT)
+if (!CERT.issuer || !CERT.issuer.en || !CERT.issuer.fr) p("CERT.issuer needs en and fr");
+CERT.signatories.forEach((s, i) => { if (!s.role || !s.role.en || !s.role.fr) p("CERT.signatories[" + i + "] needs a role in en and fr"); });
+if (!/^https:\/\//.test(CERT.verifyBase)) p("CERT.verifyBase must start with https://");
 
 // Voices
 const ids = SPEAKERS.map(s => s.id);
@@ -200,6 +212,7 @@ for (const id of GUIDE_IDS) if ((DIAGRAM_COUNTS[id] || 0) !== Object.keys(DIAGRA
   // Interface labels, side by side
   const par = (a, b, k) => typeof a === "string" && typeof b === "string" ? pairs.push([a, b, "i18n " + k]) : a && b && typeof a === "object" && Object.keys(a).forEach(x => par(a[x], b[x], k ? k + "." + x : x));
   par(STR.en, STR.fr, "");
+  par(CERT_TEXT.en, CERT_TEXT.fr, "cert");
   [[DIAGRAMS, "diagrams"], [SPEAKERS, "voices"], [SKILLS, "skills"], [MONEY, "money"], [SPEECHES, "speeches"], [LIBRARY, "library"], [COMPETENCIES, "competencies"], [PD_PLAN, "plan"]].forEach(([o, w]) => walkPairs(o, w));
   pairs.forEach(([, fr, w]) => frTexts.push([fr, w]));
   walkStr(GUIDES_FR, "guides/fr"); walkStr(VOCAB_FR, "guides/vocab-fr");

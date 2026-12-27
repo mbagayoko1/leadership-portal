@@ -92,6 +92,14 @@ New participants can self-register via **Request Access** on the sign-in screen.
   rewrites [`docs/course-pricing.md`](docs/course-pricing.md)). Admins give
   full course access account by account in Users; existing accounts keep it.
   Online payment is not open yet;
+  [`prompts/certificate-design.md`](prompts/certificate-design.md) redesigns
+  the certificate of completion (the learner's name as the hero, a rosette
+  generated from each certificate's ID, a real QR code and verification view,
+  print and PDF checks) and adds a programme certificate. Both are built: the
+  samples open from **Online courses**, the verification page is
+  `?verify=<ID>`, signatories and issuer are set in `CERT` in
+  [`src/catalogue/config.js`](src/catalogue/config.js), and
+  `npm run pdf:certificates` prints every sample to PDF (dev server running);
   [`prompts/course-intro-video.md`](prompts/course-intro-video.md) plans a 60–90-second
   AI introduction video for each course (script in English and French, shot
   list, shared characters and places, video prompts, voice-over, subtitles and

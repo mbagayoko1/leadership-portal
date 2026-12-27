@@ -17,6 +17,8 @@ import { SPEAKERS, PD_PLAN } from "./development.js";
 import { LIBRARY } from "./library.js";
 import { GUIDE_IDS } from "./guides/ids.js";
 const ModuleGuide = lazy(() => import("./ModuleGuide.jsx"));
+// Public certificate verification (?verify=<ID>), opened by a certificate's QR code.
+const VerifyCertificate = lazy(() => import("./certificate/VerifyCertificate.jsx"));
 import ModuleHeader from "./modules/ModuleHeader.jsx";
 import { EmblemTile } from "./modules/Emblem.jsx";
 import { phaseOf } from "./modules/look.js";
@@ -538,7 +540,7 @@ export default function App() {
   // On narrow screens the tab bar scrolls sideways; keep the active tab visible.
   // A new section always starts at the top of the page.
   useEffect(()=>{ window.scrollTo(0,0); },[tab]);
-  useEffect(()=>{ const tb=tabs.find(x=>x.k===tab); document.title=(li&&tb?tb.l+" · ":"")+"Leadership & Communication Mastery"; document.documentElement.lang=lang; },[tab,lang,li]);
+  useEffect(()=>{ const tb=tabs.find(x=>x.k===tab); const vf=new URLSearchParams(window.location.search).has("verify"); document.title=(vf?t.cat.verifyTitle+" · ":li&&tb?tb.l+" · ":"")+"Leadership & Communication Mastery"; document.documentElement.lang=lang; },[tab,lang,li]);
   const [openMods,setOpenMods]=useState({});
   // Opens a module in the Curriculum (from the Route) and scrolls to it.
   function openModule(id){ setTab("curriculum"); setOpenMods(o=>({...o,[id]:true})); setTimeout(()=>{ const el=document.getElementById("mod-"+id); if(el) el.scrollIntoView({block:"start"}); },60); }
@@ -654,6 +656,8 @@ export default function App() {
   const firstName=me?me.name.split(" ")[0]:"";
   const tabs=[{k:"dashboard",l:t.nav.dashboard,I:TrendingUp},{k:"curriculum",l:t.nav.curriculum,I:Calendar},{k:"study-guide",l:t.nav.study,I:Book},{k:"catalogue",l:t.nav.catalogue,I:GraduationCap},{k:"development",l:t.nav.development,I:Lightbulb},{k:"assessment",l:t.nav.assessment,I:Compass},{k:"coach",l:t.nav.coach,I:Sparkles},{k:"resources",l:t.nav.resources,I:Trophy},{k:"drive",l:t.nav.drive,I:FolderOpen},...(me&&me.role==="admin"?[{k:"users",l:t.nav.users,I:Users}]:[])];
 
+  const verifyParam=new URLSearchParams(window.location.search).get("verify");
+  if(verifyParam!==null) return <Suspense fallback={null}><VerifyCertificate t={t} lang={lang} initial={verifyParam} langSwitch={<LangSwitch lang={lang} setLang={setLang}/>}/></Suspense>;
   if(!ready){ return <div className="min-h-screen bg-purple-700 flex items-center justify-center"><div className="text-center text-white"><div className="w-12 h-12 border-4 border-white/30 border-t-white rounded-full animate-spin mx-auto mb-4"/><p className="font-semibold">{t.loading}</p></div></div>; }
   if(!li){
     return (

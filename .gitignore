@@ -11,3 +11,6 @@ ebook/baobab/dist/
 
 # Supabase CLI scratch
 supabase/.temp/
+
+# Sample certificate PDFs (npm run pdf:certificates)
+docs/certificate-samples/
