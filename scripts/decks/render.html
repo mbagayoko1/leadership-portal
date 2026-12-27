@@ -1,0 +1,19 @@
+<!doctype html>
+<!-- Render page for the phase decks (scripts/decks/build-decks.mjs). Opened
+     only by puppeteer through the dev server; not part of the portal build. -->
+<html><head><meta charset="utf-8"><title>Deck images</title>
+<style>
+  /* Larger text than on screen, so the diagrams read well on a slide
+     (smallest text at least 12 pt once placed; see build-decks.mjs). */
+  html { font-size: 22px; background: transparent !important; }
+  body { margin: 0; background: transparent !important; }
+  [data-shot] .text-\[11px\] { font-size: 14px; }
+  [data-shot] .text-\[13px\] { font-size: 17px; }
+  [data-shot] .text-\[15px\] { font-size: 19px; }
+  [data-shot] * { hyphens: manual !important; }
+  /* The slide gives the diagram its frame and its credit line. */
+  [data-shot] figure.ldp-diagram { margin: 0 !important; padding: 0 !important; border: 0 !important; background: transparent !important; }
+  [data-shot] figure.ldp-diagram > figcaption { display: none !important; }
+</style></head>
+<body><div id="root"></div>
+<script type="module" src="./render.jsx"></script></body></html>

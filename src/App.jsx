@@ -24,6 +24,7 @@ const VerifyCertificate = lazy(() => import("./certificate/VerifyCertificate.jsx
 import ModuleHeader from "./modules/ModuleHeader.jsx";
 import { EmblemTile } from "./modules/Emblem.jsx";
 import { phaseOf } from "./modules/look.js";
+import PhaseDeck from "./PhaseDeck.jsx";
 import Glossary from "./Glossary.jsx";
 import { PACKS } from "./languagePacks.js";
 import AssessmentCard from "./AssessmentCard.jsx";
@@ -936,7 +937,7 @@ export default function App() {
               <div className="flex items-start gap-3 mt-1">
                 <EmblemTile id={nextMod.id} size={48}/>
                 <div className="min-w-0">
-                  <h3 className="text-2xl font-semibold font-serif text-gray-900 leading-snug">{t.moduleWord} {modNum(nextMod.id)}: {nextMod.title}</h3>
+                  <h3 className="text-2xl font-semibold font-serif text-gray-900 leading-snug">{t.moduleWord} {modNum(nextMod.id)}{lang==="fr"?"\u00a0: ":": "}{nextMod.title}</h3>
                   <p className="text-sm text-gray-500 mt-0.5">{phaseName(t,nextMod.pk)}, {nextMod.weeks} {t.weeksWord}</p>
                 </div>
               </div>
@@ -999,9 +1000,10 @@ export default function App() {
         {Object.entries(L.CUR).map(([pk,ph])=>(
           <section key={pk} aria-labelledby={"ph-"+pk}>
             <div className="flex flex-wrap items-center gap-x-3 mb-2">
-              <h3 id={"ph-"+pk} className="flex items-center gap-2 text-xl font-semibold font-serif text-gray-900"><span aria-hidden="true" className="w-1 self-stretch rounded-full" style={{background:phaseOf(ph.modules[0].id).ink}}/>{t.phaseLabel} {ROMAN[pk]}: {phaseName(t,pk)}</h3>
+              <h3 id={"ph-"+pk} className="flex items-center gap-2 text-xl font-semibold font-serif text-gray-900"><span aria-hidden="true" className="w-1 self-stretch rounded-full" style={{background:phaseOf(ph.modules[0].id).ink}}/>{t.phaseLabel} {ROMAN[pk]}{lang==="fr"?"\u00a0: ":": "}{phaseName(t,pk)}</h3>
               <p className="text-sm text-gray-500">{phaseMonths(t,ph)}, {ph.modules.filter(m=>prog.mod[m.id]).length}/{ph.modules.length}</p>
             </div>
+            <PhaseDeck t={t} lang={lang} pk={pk} label={t.phaseLabel+" "+ROMAN[pk]+(lang==="fr"?"\u00a0: ":": ")+phaseName(t,pk)} ink={phaseOf(ph.modules[0].id).ink}/>
             <ul className="space-y-2">
               {ph.modules.map(mod=>{
                 const open=openMods[mod.id]??(nextMod&&nextMod.id===mod.id);
@@ -1012,7 +1014,7 @@ export default function App() {
                       <button onClick={()=>tp("mod",mod.id)} aria-pressed={isDone} aria-label={t.markDone+": "+mod.title} title={t.markDone} className="p-1 flex-shrink-0">{isDone?<CheckCircle2 className="w-5 h-5 text-green-600"/>:<Circle className="w-5 h-5 text-gray-400"/>}</button>
                       <button onClick={()=>setOpenMods(o=>({...o,[mod.id]:!open}))} aria-expanded={!!open} className="flex-1 min-w-0 flex items-center gap-2 sm:gap-3 text-left py-1">
                         <EmblemTile id={mod.id} size={36}/>
-                        <span className="flex-1 min-w-0"><span className={"block font-semibold leading-snug "+(isDone?"text-gray-600":"text-gray-900")}>{t.moduleWord} {modNum(mod.id)}: {mod.title}</span><span className="block text-xs text-gray-500">{mod.weeks} {t.weeksWord}</span></span>
+                        <span className="flex-1 min-w-0"><span className={"block font-semibold leading-snug "+(isDone?"text-gray-600":"text-gray-900")}>{t.moduleWord} {modNum(mod.id)}{lang==="fr"?"\u00a0: ":": "}{mod.title}</span><span className="block text-xs text-gray-500">{mod.weeks} {t.weeksWord}</span></span>
                         <ChevronDown className={"w-4 h-4 text-gray-400 flex-shrink-0 transition-transform "+(open?"rotate-180":"")} aria-hidden="true"/>
                       </button>
                       <button onClick={()=>{setSm(mod.id);setSt("learn");setTab("study-guide");}} className="ldp-btn-outline hidden sm:inline-flex flex-shrink-0">{t.studyGuideBtn}</button>

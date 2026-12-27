@@ -279,6 +279,7 @@ export const STR = {
     journeyDesc: "12-month intensive programme. Use Study Guide for videos, articles and reflections per module.",
     overallProgress: "Overall Progress", readingTests: "Reading Tests Done", vocalSessions: "Vocal Sessions",
     quickAccessStudy: "Quick Access — Study Guide", phaseLabel: "Phase",
+    deck: { label: "Phase presentation", slides: "slides", formats: "Google Slides, PowerPoint or PDF", view: "View slides", hide: "Hide slides", open: "Open in Google Slides", download: "Download" },
     challenges: "Common Challenges",
     challengeItems: [
       ["Perfectionism:", "80/20 rule — 80% quality in 20% less time."],
@@ -733,6 +734,7 @@ export const STR = {
     journeyDesc: "Programme intensif de 12 mois. Utilisez le guide d'étude pour les vidéos, articles et réflexions de chaque module.",
     overallProgress: "Progression globale", readingTests: "Tests de lecture effectués", vocalSessions: "Séances vocales",
     quickAccessStudy: "Accès rapide — Guide d'étude", phaseLabel: "Phase",
+    deck: { label: "Présentation de la phase", slides: "diapositives", formats: "Google Slides, PowerPoint ou PDF", view: "Voir les diapositives", hide: "Masquer les diapositives", open: "Ouvrir dans Google Slides", download: "Télécharger" },
     challenges: "Défis courants",
     challengeItems: [
       ["Perfectionnisme :", "règle des 80/20 — 80 % de qualité en 20 % de temps en moins."],

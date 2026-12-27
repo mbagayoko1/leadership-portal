@@ -27,7 +27,9 @@
     "test:certificate": "node test/certificate.test.mjs",
     "brand:png": "node scripts/build-brand-assets.mjs",
     "brand:kit": "node scripts/build-brand-kit.mjs",
-    "brand:zip": "cd brand && rm -f kuma-brand-kit.zip && zip -qrX kuma-brand-kit.zip . -x kuma-brand-kit.zip '*.DS_Store'"
+    "brand:zip": "cd brand && rm -f kuma-brand-kit.zip && zip -qrX kuma-brand-kit.zip . -x kuma-brand-kit.zip '*.DS_Store'",
+    "decks": "node scripts/decks/render-images.mjs && node scripts/decks/build-decks.mjs && node scripts/decks/expect.mjs",
+    "decks:qa": "python3 scripts/decks/qa-decks.py"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.129.0",
@@ -41,6 +43,7 @@
     "@vitejs/plugin-react": "^4.3.4",
     "autoprefixer": "^10.4.20",
     "postcss": "^8.4.49",
+    "pptxgenjs": "^3.12.0",
     "puppeteer-core": "^23.11.1",
     "tailwindcss": "^3.4.17",
     "vite": "^6.0.7"

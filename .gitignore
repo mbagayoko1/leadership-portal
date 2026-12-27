@@ -14,3 +14,4 @@ supabase/.temp/
 
 # Sample certificate PDFs (npm run pdf:certificates)
 docs/certificate-samples/
+.decks-build/
