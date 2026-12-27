@@ -26,7 +26,8 @@
     "pdf:certificates": "node scripts/build-certificate-samples.mjs",
     "test:certificate": "node test/certificate.test.mjs",
     "brand:png": "node scripts/build-brand-assets.mjs",
-    "brand:kit": "node scripts/build-brand-kit.mjs"
+    "brand:kit": "node scripts/build-brand-kit.mjs",
+    "brand:zip": "cd brand && rm -f kuma-brand-kit.zip && zip -qrX kuma-brand-kit.zip . -x kuma-brand-kit.zip '*.DS_Store'"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.129.0",
