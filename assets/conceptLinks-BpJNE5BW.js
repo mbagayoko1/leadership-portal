@@ -1,0 +1,1 @@
+import c from"./englishVideos-DYes_f7P.js";import r from"./frenchVideos-C9scM5TF.js";import{au as e,av as E,ar as O}from"./index-CEsgD88b.js";const m=Object.fromEntries([...Object.values(c),...Object.values(r)].flat().map(t=>[t.id,t.t])),s={eng:E,fra:e},I=Object.keys(s),f=(t,o)=>((s[t]||[])[o]||[]).map(a=>({t:m[a],u:O(a)}));export{I as L,f as c};
