@@ -25,7 +25,8 @@
     "price:courses": "node scripts/price-courses.mjs",
     "pdf:certificates": "node scripts/build-certificate-samples.mjs",
     "test:certificate": "node test/certificate.test.mjs",
-    "brand:png": "node scripts/build-brand-assets.mjs"
+    "brand:png": "node scripts/build-brand-assets.mjs",
+    "brand:kit": "node scripts/build-brand-kit.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.129.0",

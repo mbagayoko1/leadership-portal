@@ -4,8 +4,8 @@ export const STR = {
   en: {
     // chrome
     logout: "Logout",
-    nav: { dashboard: "Dashboard", curriculum: "Curriculum", study: "Study Guide", development: "Personal Development", coach: "AI Coach", assessment: "Leadership profile", catalogue: "Online courses", resources: "Resources", drive: "Drive", users: "Users" },
-    navGroups: { programme: "Programme", growth: "Growth", library: "Library", admin: "Administration" },
+    nav: { dashboard: "Dashboard", curriculum: "Curriculum", study: "Study Guide", development: "Personal Development", coach: "AI Coach", assessment: "Leadership profile", catalogue: "Online courses", resources: "Resources", drive: "Drive", about: "About Kuma Institute", users: "Users" },
+    navGroups: { programme: "Programme", growth: "Growth", library: "Library", institute: "Kuma Institute", admin: "Administration" },
     pageSubs: {
       curriculum: "The full programme, phase by phase. Open a module to see its daily practice, readings and checkpoint.",
       study: "Videos, articles, readings and reflection questions for each module.",
@@ -460,8 +460,8 @@ export const STR = {
   },
   fr: {
     logout: "Déconnexion",
-    nav: { dashboard: "Tableau de bord", curriculum: "Programme", study: "Guide d'étude", development: "Développement personnel", coach: "Coach IA", assessment: "Profil de leadership", catalogue: "Cours en ligne", resources: "Ressources", drive: "Drive", users: "Utilisateurs" },
-    navGroups: { programme: "Programme", growth: "Développement", library: "Bibliothèque", admin: "Administration" },
+    nav: { dashboard: "Tableau de bord", curriculum: "Programme", study: "Guide d'étude", development: "Développement personnel", coach: "Coach IA", assessment: "Profil de leadership", catalogue: "Cours en ligne", resources: "Ressources", drive: "Drive", about: "À propos de Kuma Institute", users: "Utilisateurs" },
+    navGroups: { programme: "Programme", growth: "Développement", library: "Bibliothèque", institute: "Kuma Institute", admin: "Administration" },
     pageSubs: {
       curriculum: "Tout le programme, phase par phase. Ouvrez un module pour voir sa pratique quotidienne, ses lectures et son point d'étape.",
       study: "Vidéos, articles, lectures et questions de réflexion pour chaque module.",

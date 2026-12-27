@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Kuma Institute letterhead</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+@page { size: A4; margin: 0; }
+body { width: 210mm; height: 297mm; }
+.page { width: 210mm; height: 297mm; position: relative; overflow: hidden; background: #fff; }
+.top { position: absolute; left: 20mm; right: 20mm; top: 16mm; display: flex; justify-content: space-between; align-items: flex-start; }
+.top img { width: 62mm; }
+.addr { font-size: 8pt; line-height: 1.55; color: var(--slate); text-align: right; padding-top: 3mm; }
+.body { position: absolute; left: 25mm; right: 25mm; top: 62mm; font-size: 10.5pt; line-height: 1.6; color: var(--ink); }
+.body p { margin-bottom: 4mm; }
+.meta { font-size: 9.5pt; color: var(--slate); margin-bottom: 9mm !important; }
+.subject { font-family: Newsreader, Georgia, serif; font-weight: 600; font-size: 14pt; margin: 2mm 0 6mm !important; }
+.sign { margin-top: 10mm; }
+.sign .n { font-family: Newsreader, Georgia, serif; font-weight: 600; font-size: 12pt; }
+.foot { position: absolute; left: 20mm; right: 20mm; bottom: 12mm; display: flex; justify-content: space-between; align-items: flex-end; font-size: 7.5pt; color: var(--slate); }
+.foot b { color: var(--goldt); font-family: Newsreader, Georgia, serif; font-size: 9pt; font-weight: 500; }
+.phases { position: absolute; left: 0; right: 0; bottom: 0; height: 3mm; }
+.arcs { right: -24mm; top: 112mm; width: 46mm; opacity: .12; }
+.ph { color: #8E94A8; }
+</style></head>
+<body><div class="page">
+  <div class="top">
+    <img src="../../png/kuma-logo-2000.png" alt="Kuma Institute">
+    <div class="addr">[Street address]<br>[City, Country]<br>[Phone]<br>[Email] · [Website]</div>
+  </div>
+  <svg class="arcs" viewBox="0 0 120 160" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M20 30A62 62 0 0 1 20 130" stroke="#B4235A" stroke-width="9"/><path d="M52 6A92 92 0 0 1 52 154" stroke="#BC8A26" stroke-width="9"/></svg>
+  <div class="body">
+    <p class="meta">[City], 27 December 2026<br>Our reference: [KI-2026-000]</p>
+    <p>[Recipient name]<br>[Title]<br>[Organisation]<br>[Address]</p>
+    <p class="subject">Invitation to the Leadership &amp; Communication programme</p>
+    <p>Dear [Recipient name],</p>
+    <p>Kuma Institute helps professionals find their voice as leaders. Our 12-month programme, in English and French, combines practical modules, daily practice, vocal training and mentoring, with certificates any employer can verify online.</p>
+    <p>We would be glad to welcome members of your team to our next cohort. The programme runs in four phases, from foundations to mastery, and each module ends with something done: a speech given, a briefing written, a meeting led.</p>
+    <p>I would welcome the chance to discuss how we can support your organisation.</p>
+    <p>Yours sincerely,</p>
+    <div class="sign"><p class="n">[Full name]</p><p class="ph">[Title], Kuma Institute</p></div>
+  </div>
+  <div class="foot"><span>Kuma Institute · [Registration number] · [Registered address]</span><b>Where leaders find their voice</b></div>
+  <div class="phases"><i></i><i></i><i></i><i></i></div>
+</div></body></html>

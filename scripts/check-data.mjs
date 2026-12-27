@@ -30,6 +30,7 @@ import { validateDiagrams, missingDiagrams } from "../src/diagrams/types.js";
 import { DIAGRAM_COUNTS } from "../src/diagrams/counts.js";
 import { LOOK, PHASES } from "../src/modules/look.js";
 import { CERT_TEXT } from "../src/certificate/text.js";
+import { ABOUT_TEXT } from "../src/about/text.js";
 import { CERT, COURSES } from "../src/catalogue/config.js";
 import fs from "fs";
 
@@ -46,6 +47,12 @@ fr.filter(x => !en.includes(x)).forEach(x => p("i18n missing in EN:", x));
   cf.filter(x => !ce.includes(x)).forEach(x => p("certificate text missing in EN:", x));
   ["took", "tookProgramme", "issued"].forEach(x => { const ph = s => (s.match(/\{\w+\}/g) || []).sort().join(); if (ph(CERT_TEXT.en[x]) !== ph(CERT_TEXT.fr[x])) p("certificate text: different placeholders in", x); });
   if (CERT_TEXT.en.sigPh.length !== CERT.signatories.length || CERT_TEXT.fr.sigPh.length !== CERT.signatories.length) p("certificate: one signatory placeholder per signatory");
+}
+// About page wording (src/about/text.js): same keys and same list lengths in both languages
+{ const ae = keys(ABOUT_TEXT.en), af = keys(ABOUT_TEXT.fr);
+  ae.filter(x => !af.includes(x)).forEach(x => p("about text missing in FR:", x));
+  af.filter(x => !ae.includes(x)).forEach(x => p("about text missing in EN:", x));
+  ["practice", "values"].forEach(x => { if (ABOUT_TEXT.en[x].length !== ABOUT_TEXT.fr[x].length) p("about text: different number of items in", x); });
 }
 // Certificate settings (src/catalogue/config.js, CERT)
 if (!CERT.issuer || !CERT.issuer.en || !CERT.issuer.fr) p("CERT.issuer needs en and fr");
@@ -213,6 +220,7 @@ for (const id of GUIDE_IDS) if ((DIAGRAM_COUNTS[id] || 0) !== Object.keys(DIAGRA
   const par = (a, b, k) => typeof a === "string" && typeof b === "string" ? pairs.push([a, b, "i18n " + k]) : a && b && typeof a === "object" && Object.keys(a).forEach(x => par(a[x], b[x], k ? k + "." + x : x));
   par(STR.en, STR.fr, "");
   par(CERT_TEXT.en, CERT_TEXT.fr, "cert");
+  par(ABOUT_TEXT.en, ABOUT_TEXT.fr, "about");
   [[DIAGRAMS, "diagrams"], [SPEAKERS, "voices"], [SKILLS, "skills"], [MONEY, "money"], [SPEECHES, "speeches"], [LIBRARY, "library"], [COMPETENCIES, "competencies"], [PD_PLAN, "plan"]].forEach(([o, w]) => walkPairs(o, w));
   pairs.forEach(([, fr, w]) => frTexts.push([fr, w]));
   walkStr(GUIDES_FR, "guides/fr"); walkStr(VOCAB_FR, "guides/vocab-fr");

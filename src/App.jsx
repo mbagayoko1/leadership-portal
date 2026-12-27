@@ -5,7 +5,7 @@ import {
   Eye, EyeOff, Save, FolderOpen, ChevronRight, ChevronDown,
   Shield, Play, FileText, Link, ExternalLink, Sparkles,
   UserCheck, UsersRound, Mountain, Activity, Briefcase, Handshake, Megaphone, Lightbulb,
-  Compass, BookOpen, PenLine, Wallet, BarChart3, Flag, Folder, Search, AudioLines, BookA, Gamepad2, ListChecks, GraduationCap
+  Compass, BookOpen, PenLine, Wallet, BarChart3, Flag, Folder, Search, AudioLines, BookA, Gamepad2, ListChecks, GraduationCap, Info
 } from "lucide-react";
 import { RC, ROLES, TC, EF, IU, CUR, SM, CI, DS, DDC, DEFAULT_GOALS } from "./data.js";
 import { loadUsers, saveUsers, loadSession, saveSession, clearSession, loadJSON, saveJSON, moveUserData, deleteUserData, storeGet, storeSet } from "./storage.js";
@@ -43,6 +43,7 @@ const VideoLibrary = lazy(() => import("./VideoLibrary.jsx"));
 const WordBank = lazy(() => import("./WordBank.jsx"));
 const LanguagePractice = lazy(() => import("./LanguagePractice.jsx"));
 const ModuleQuiz = lazy(() => import("./ModuleQuiz.jsx"));
+const About = lazy(() => import("./about/About.jsx"));
 
 // ─── COMPONENTS ───────────────────────────────────────────────────────────────
 function Av({ user, size }) {
@@ -649,7 +650,7 @@ export default function App() {
   const nextMod=MODULES.find(m=>!prog.mod[m.id]);
   const nDone=MODULES.filter(m=>prog.mod[m.id]).length;
   const firstName=me?me.name.split(" ")[0]:"";
-  const tabs=[{k:"dashboard",l:t.nav.dashboard,I:TrendingUp},{k:"curriculum",l:t.nav.curriculum,I:Calendar},{k:"study-guide",l:t.nav.study,I:Book},{k:"catalogue",l:t.nav.catalogue,I:GraduationCap},{k:"development",l:t.nav.development,I:Lightbulb},{k:"assessment",l:t.nav.assessment,I:Compass},{k:"coach",l:t.nav.coach,I:Sparkles},{k:"resources",l:t.nav.resources,I:Trophy},{k:"drive",l:t.nav.drive,I:FolderOpen},...(me&&me.role==="admin"?[{k:"users",l:t.nav.users,I:Users}]:[])];
+  const tabs=[{k:"dashboard",l:t.nav.dashboard,I:TrendingUp},{k:"curriculum",l:t.nav.curriculum,I:Calendar},{k:"study-guide",l:t.nav.study,I:Book},{k:"catalogue",l:t.nav.catalogue,I:GraduationCap},{k:"development",l:t.nav.development,I:Lightbulb},{k:"assessment",l:t.nav.assessment,I:Compass},{k:"coach",l:t.nav.coach,I:Sparkles},{k:"resources",l:t.nav.resources,I:Trophy},{k:"drive",l:t.nav.drive,I:FolderOpen},{k:"about",l:t.nav.about,I:Info},...(me&&me.role==="admin"?[{k:"users",l:t.nav.users,I:Users}]:[])];
 
   const verifyParam=new URLSearchParams(window.location.search).get("verify");
   if(verifyParam!==null) return <Suspense fallback={null}><VerifyCertificate t={t} lang={lang} initial={verifyParam} langSwitch={<LangSwitch lang={lang} setLang={setLang}/>}/></Suspense>;
@@ -721,7 +722,7 @@ export default function App() {
     </div>
   ):null;
 
-  const groupsNav=[["programme",["dashboard","curriculum","study-guide","catalogue"]],["growth",["development","assessment","coach"]],["library",["resources","drive"]],...(me.role==="admin"?[["admin",["users"]]]:[])];
+  const groupsNav=[["programme",["dashboard","curriculum","study-guide","catalogue"]],["growth",["development","assessment","coach"]],["library",["resources","drive"]],["institute",["about"]],...(me.role==="admin"?[["admin",["users"]]]:[])];
   const rail=(
     <aside className="hidden lg:flex fixed inset-y-0 left-0 w-60 flex-col bg-purple-700 text-white z-40">
       <div className="flex gap-3 px-5 pt-5 pb-4">
@@ -1282,6 +1283,7 @@ export default function App() {
         {currTab}
         {studyTab}
         {tab==="catalogue"&&<Suspense fallback={<div className="ldp-card p-6 text-sm text-gray-500">…</div>}><CourseCatalogue t={t} lang={lang} user={me} modules={[...L.SM,...L.CI]} onOpenModule={id=>{setSm(id);setSt("learn");setTab("study-guide");window.scrollTo(0,0);}} onAssessment={()=>{setTab("assessment");window.scrollTo(0,0);}}/></Suspense>}
+        {tab==="about"&&<Suspense fallback={<div className="ldp-card p-6 text-sm text-gray-500">…</div>}><About lang={lang} onCourses={()=>{setTab("catalogue");window.scrollTo(0,0);}} onAssessment={()=>{setTab("assessment");window.scrollTo(0,0);}}/></Suspense>}
         {tab==="assessment"&&<Suspense fallback={<div className="ldp-card p-6 text-sm text-gray-500">…</div>}><Assessment t={t} lang={lang} username={me.username} modules={[...L.SM,...L.CI]} onOpenModule={id=>{setSm(id);setSt("learn");setTab("study-guide");window.scrollTo(0,0);}}/></Suspense>}
         {tab==="development"&&<PersonalDevelopment t={t} lang={lang} user={me} onConnect={()=>{setTab("coach");window.scrollTo(0,0);}} done={prog.pd||{}} onToggle={id=>tp("pd",id)} selected={pdSel} onSelect={setPdSel} onCoach={()=>{setTab("coach");window.scrollTo(0,0);}} view={pdView} onView={setPdView} speech={spSel} onSpeech={setSpSel} spDone={prog.sp||{}} onSpToggle={id=>tp("sp",id)} skDone={prog.sk||{}} onSkToggle={id=>tp("sk",id)} skStage={skStage} onSkStage={setSkStage} voiceDrill={voiceDrill} onVoiceDrill={setVoiceDrill}/>}
         {coachOpened&&(

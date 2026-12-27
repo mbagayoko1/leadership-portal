@@ -1,0 +1,21 @@
+/* Shared styles for the Kuma Institute brand kit templates (brand/kit/templates).
+   Exported to PNG and PDF by scripts/build-brand-kit.mjs (npm run brand:kit). */
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&family=Public+Sans:wght@400;500;600;700&display=block");
+:root {
+  --ink: #1C2541; --hib: #B4235A; --gold: #BC8A26; --goldt: #8A6418; --baobab: #25624A;
+  --blue: #34508A; --slate: #434860; --haze: #F4F5F9; --line: #DCDFEA;
+  --hib-l: #E58AA8; --gold-l: #E3BF63; --mist: #C6CEE4;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { font-family: "Public Sans", Arial, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+.serif { font-family: Newsreader, Georgia, serif; }
+.frame { position: relative; overflow: hidden; }
+.dark { background: var(--ink); color: #fff; }
+.haze { background: var(--haze); }
+.arcs { position: absolute; pointer-events: none; }
+/* The four phase colours, as a thin strip */
+.phases { display: flex; }
+.phases i { flex: 1; display: block; }
+.phases i:nth-child(1) { background: #8A6418; } .phases i:nth-child(2) { background: #34508A; }
+.phases i:nth-child(3) { background: #941C4A; } .phases i:nth-child(4) { background: #25624A; }
+.photo { background: repeating-linear-gradient(135deg, #E9EBF2 0 14px, #F1F2F7 14px 28px); border: 1px dashed #B9BFD3; color: #646A80; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 14px; }

@@ -2,6 +2,8 @@
 
 Open [brand-guide.html](brand-guide.html) in a browser: name, logo, colour, type, graphic language, voice and examples.
 
+**Brand kit:** [kit/index.html](kit/index.html) shows ready-made samples: A4 letterhead (PDF), business card, email signature, website homepage (desktop and phone), LinkedIn banner and post, Instagram posts and story, YouTube thumbnail, slides and a roll-up banner. The templates are HTML in `kit/templates/`; `npm run brand:kit` exports them to `kit/out/`.
+
 - Motto (in the logo, under "Institute"): *Where leaders find their voice* / *Là où les leaders trouvent leur voix*
 - Logos with the motto: `kuma-logo.svg` (primary), `kuma-logo-dark.svg`, `kuma-logo-stacked.svg` (the motto stays in English in every logo; the French line is for running text only)
 - Compact logos without the motto, for widths under 200 px: `kuma-logo-compact.svg`, `kuma-logo-compact-dark.svg`

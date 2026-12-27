@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Kuma Institute business card</title>
+<link rel="stylesheet" href="kit.css">
+<style>
+/* 85 × 55 mm at 12 px per mm. Each card is exported on its own. */
+body { background: #fff; display: flex; flex-direction: column; gap: 40px; padding: 0; }
+.card { width: 1020px; height: 660px; position: relative; overflow: hidden; }
+.front { background: #fff; padding: 72px 84px; display: flex; flex-direction: column; justify-content: space-between; }
+.front img { width: 330px; }
+.who .n { font-family: Newsreader, Georgia, serif; font-weight: 600; font-size: 50px; line-height: 1.1; }
+.who .r { font-size: 26px; color: var(--slate); margin-top: 6px; }
+.who .c { font-size: 24px; line-height: 1.6; margin-top: 26px; }
+.front .phases { position: absolute; left: 0; top: 0; bottom: 0; width: 16px; flex-direction: column; }
+.back { background: var(--ink); display: flex; align-items: center; justify-content: center; }
+.back img { width: 600px; position: relative; }
+.back .arcs { right: -60px; top: -40px; height: 740px; opacity: .22; }
+</style></head>
+<body>
+<div class="card front" id="front">
+  <div class="phases"><i></i><i></i><i></i><i></i></div>
+  <img src="../../png/kuma-logo-compact-600.png" alt="Kuma Institute">
+  <div class="who">
+    <p class="n">[Full name]</p>
+    <p class="r">[Title]</p>
+    <p class="c">[email]<br>[phone]<br>[website]</p>
+  </div>
+</div>
+<div class="card back" id="back">
+  <svg class="arcs" viewBox="0 0 120 160" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M20 30A62 62 0 0 1 20 130" stroke="#E58AA8" stroke-width="9"/><path d="M52 6A92 92 0 0 1 52 154" stroke="#E3BF63" stroke-width="9"/></svg>
+  <img src="../../png/kuma-logo-dark-2000.png" alt="Kuma Institute. Where leaders find their voice">
+</div>
+</body></html>
