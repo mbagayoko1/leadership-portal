@@ -30,7 +30,11 @@ export const ABOUT_TEXT = {
     ],
     promise: "At Kuma Institute, you find your voice as a leader and learn to use it with purpose.",
     cta: "See the online courses",
-    cta2: "Start the leadership profile"
+    cta2: "Start the leadership profile",
+    contactTitle: "Contact",
+    contactWeb: "Website",
+    contactEmail: "Email",
+    contactSocial: "LinkedIn and Facebook"
   },
   fr: {
     title: "À propos de Kuma Institute",
@@ -59,6 +63,10 @@ export const ABOUT_TEXT = {
     ],
     promise: "À Kuma Institute, vous trouvez votre voix de leader et apprenez à vous en servir avec intention.",
     cta: "Voir les cours en ligne",
-    cta2: "Commencer le profil de leadership"
+    cta2: "Commencer le profil de leadership",
+    contactTitle: "Contact",
+    contactWeb: "Site web",
+    contactEmail: "Courriel",
+    contactSocial: "LinkedIn et Facebook"
   }
 };

@@ -6,6 +6,8 @@
 // the prices and rewrite docs/course-pricing.md. Prices are indicative until
 // then, and the catalogue says so.
 
+import { BRAND } from "../brand.js";
+
 export const ASSUMPTIONS = {
   devCostPerWeek: 500000,       // XOF to turn one week of module content into an online course (video, voice-over, review)
   yearlyFixedCosts: 2400000,    // XOF a year: hosting, database plan, domain, learner support, maintenance
@@ -49,10 +51,11 @@ export const SCHOLARSHIPS_PER_COHORT = 5;
 export const ACCESS_MONTHS = 12;
 export const QUIZ_PASS = 0.8;
 
-// Where "Ask for access" sends learners. Empty: the button is hidden and the
-// page tells learners to contact their programme coordinator. The address is
-// shown publicly on the site.
-export const CONTACT_EMAIL = "";
+// Where "Ask for access" sends learners: the general address in src/brand.js.
+// Set it to "" to hide the button (the page then tells learners to contact
+// their programme coordinator). The address is shown publicly on the site,
+// so its mailbox must exist and be read.
+export const CONTACT_EMAIL = BRAND.email;
 
 // Certificate settings (prompts/certificate-design.md). An empty signatory
 // name prints a placeholder; an empty signature prints a plain line. Use a

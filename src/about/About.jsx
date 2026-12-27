@@ -89,6 +89,24 @@ export default function About({ lang, onCourses, onAssessment }) {
           <button type="button" onClick={onAssessment} className="ldp-btn-outline">{a.cta2}</button>
         </div>
       </section>
+
+      <section className="ldp-card p-6 md:p-7" aria-labelledby="about-contact">
+        <h3 id="about-contact" className="font-serif text-xl font-semibold text-gray-900">{a.contactTitle}</h3>
+        <dl className="flex flex-wrap gap-x-12 gap-y-4 mt-4">
+          <div>
+            <dt className="text-sm text-gray-500">{a.contactWeb}</dt>
+            <dd className="mt-1"><a href={BRAND.web} target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 hover:underline">{BRAND.domain}</a></dd>
+          </div>
+          <div>
+            <dt className="text-sm text-gray-500">{a.contactEmail}</dt>
+            <dd className="mt-1"><a href={"mailto:" + BRAND.email} className="font-semibold text-blue-700 hover:underline">{BRAND.email}</a></dd>
+          </div>
+          <div>
+            <dt className="text-sm text-gray-500">{a.contactSocial}</dt>
+            <dd className="mt-1 font-semibold text-gray-900">{BRAND.handle}</dd>
+          </div>
+        </dl>
+      </section>
     </div>
   );
 }

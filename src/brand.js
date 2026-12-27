@@ -7,5 +7,10 @@ export const BRAND = {
   motto: "Where leaders find their voice",
   // French translation, for running text in French only (never in the logo).
   mottoFr: "Là où les leaders trouvent leur voix",
-  programme: { en: "Leadership & Communication programme", fr: "Programme Leadership et communication" }
+  programme: { en: "Leadership & Communication programme", fr: "Programme Leadership et communication" },
+  // Web address, general email and social handle (domain chosen 2026-12-27).
+  domain: "kumainstitute.com",
+  web: "https://kumainstitute.com",
+  email: "hello@kumainstitute.com",
+  handle: "@kumainstitute"
 };
