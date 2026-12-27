@@ -16,6 +16,8 @@ const JOBS = [
   ["kuma-logo.svg", "kuma-logo-600.png", 600, ""],
   ["kuma-logo-dark.svg", "kuma-logo-dark-2000.png", 2000, ""],
   ["kuma-logo-stacked.svg", "kuma-logo-stacked-1200.png", 1200, ""],
+  ["kuma-logo-compact.svg", "kuma-logo-compact-600.png", 600, ""],
+  ["kuma-logo-compact-dark.svg", "kuma-logo-compact-dark-600.png", 600, ""],
   ["kuma-mark.svg", "kuma-mark-1024.png", 1024, ""],
   ["kuma-mark-dark.svg", "kuma-mark-dark-1024.png", 1024, ""],
   ["kuma-app-icon.svg", "kuma-app-icon-1024.png", 1024, ""],
@@ -33,7 +35,7 @@ for (const [file, name, width, bg] of JOBS) {
   const height = Math.round(width * h / w);
   await page.setViewport({ width, height, deviceScaleFactor: 1 });
   await page.setContent(`<!doctype html><html><head>${FONTS}<style>html,body{margin:0;background:${bg || "transparent"}}svg{display:block;width:${width}px;height:${height}px}</style></head><body>${svg}</body></html>`, { waitUntil: "load", timeout: 60000 });
-  await page.evaluate(async () => { await document.fonts.load("600 40px Newsreader"); await document.fonts.load("500 14px 'Public Sans'"); await document.fonts.ready; });
+  await page.evaluate(async () => { await document.fonts.load("600 40px Newsreader"); await document.fonts.load("500 12px Newsreader"); await document.fonts.load("500 14px 'Public Sans'"); await document.fonts.ready; });
   await page.screenshot({ path: new URL(name, out).pathname, omitBackground: !bg, clip: { x: 0, y: 0, width, height } });
 }
 await browser.close();

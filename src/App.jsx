@@ -660,7 +660,7 @@ export default function App() {
         <aside className="relative overflow-hidden bg-purple-700 text-white flex flex-col px-6 py-6 lg:px-14 lg:py-12">
           <div aria-hidden="true" className="absolute -right-10 -top-10 w-32 h-32 border-[12px] lg:-right-24 lg:-top-24 lg:w-80 lg:h-80 lg:border-[28px] rounded-full border-orange-500 opacity-90"/>
           <div aria-hidden="true" className="hidden lg:block absolute right-52 top-10 w-28 h-28 rounded-full border-[7px] border-yellow-400 opacity-80"/>
-          <div className="relative flex items-center gap-3"><Mark size={36}/><span className="font-serif text-xl font-semibold">{BRAND.name}</span></div>
+          <div className="relative flex items-center gap-3"><Mark size={40}/><div><div className="font-serif text-xl font-semibold leading-tight">{BRAND.name}</div><div className="font-serif text-sm text-yellow-300">{BRAND.motto}</div></div></div>
           <div className="relative mt-6 lg:mt-auto">
             <h1 className="text-3xl lg:text-5xl font-semibold leading-[1.08] max-w-xl">Leadership &amp; Communication Development Portal</h1>
             <p className="text-blue-100 mt-3 lg:mt-5 max-w-lg lg:text-lg">{t.loginIntro}</p>
@@ -728,7 +728,7 @@ export default function App() {
         <Mark/>
         <div className="min-w-0">
           <h1 className="font-serif text-xl font-semibold leading-tight">{BRAND.name}</h1>
-          <p className="text-xs text-blue-100 mt-0.5">{BRAND.tagline[lang]}</p>
+          <p className="font-serif text-[13px] leading-snug text-yellow-300 mt-1">{BRAND.motto}</p>
         </div>
       </div>
       <nav className="flex-1 overflow-y-auto px-3 pb-3 space-y-3">

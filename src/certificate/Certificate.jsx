@@ -11,12 +11,13 @@ import { FR_TITLES } from "../curriculumFr.js";
 import { WEEKS, HOURS_PER_WEEK, QUIZ_PASS, CERT, PROGRAMME } from "../catalogue/config.js";
 import Emblem from "../modules/Emblem.jsx";
 import KumaMark from "../KumaMark.jsx";
+import { BRAND } from "../brand.js";
 import { PHASES, phaseOf } from "../modules/look.js";
 import { loadGuides, cachedGuides } from "../guideKit.jsx";
 import { rosette, field } from "./guilloche.js";
 import { fitName, canvasMeasure } from "./layout.js";
 
-const INK = "#1C2541", GOLD = "#BC8A26", GOLD_DARK = "#9E721E";
+const INK = "#1C2541", GOLD = "#BC8A26", GOLD_DARK = "#9E721E", GOLD_TEXT = "#8A6418";
 const SERIF = "Newsreader, Georgia, serif", SANS = "'Public Sans', system-ui, sans-serif";
 const mm = n => (n / 2.97).toFixed(3) + "cqw";
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] ?? ""));
@@ -164,11 +165,19 @@ export default function Certificate({ id, first, certId, date, name, sample }) {
 
       {/* Main text */}
       <div className="absolute flex flex-col" style={{ left: mm(27), top: mm(20), width: mm(200) }}>
-        <div className="flex items-center" style={{ gap: mm(3), height: mm(9) }}>
-          {CERT.logo ? <img src={CERT.logo} alt="" style={{ height: mm(9) }} /> : <KumaMark size={mm(9)} />}
-          <div className="font-semibold" lang={first} style={{ fontSize: mm(3.3), letterSpacing: "0.01em" }}>{CERT.issuer[first]}</div>
+        {/* Issuer: the Kuma Institute logo (mark, "Kuma", "Institute", motto), as in brand/kuma-logo.svg */}
+        <div className="flex items-center" style={{ gap: mm(2.6), height: mm(15) }}>
+          {CERT.logo ? <img src={CERT.logo} alt="" style={{ height: mm(12) }} /> : <KumaMark size={mm(12)} />}
+          {CERT.issuer.en === BRAND.name ? (
+            <div style={{ lineHeight: 1 }}>
+              <div style={{ fontFamily: SERIF, fontWeight: 600, fontSize: mm(6.8), letterSpacing: "-0.01em" }}>{BRAND.short}</div>
+              <div style={{ fontWeight: 500, fontSize: mm(2.5), letterSpacing: "0.02em", marginTop: mm(0.7) }}>{BRAND.name.replace(BRAND.short, "").trim()}</div>
+              <div aria-hidden="true" style={{ width: mm(6), height: mm(0.25), background: GOLD, marginTop: mm(1.8) }} />
+              <div lang="en" style={{ fontFamily: SERIF, fontWeight: 500, fontSize: mm(2.6), color: GOLD_TEXT, marginTop: mm(1.1) }}>{BRAND.motto}</div>
+            </div>
+          ) : <div className="font-semibold" lang={first} style={{ fontSize: mm(3.3), letterSpacing: "0.01em" }}>{CERT.issuer[first]}</div>}
         </div>
-        <div style={{ marginTop: mm(5), fontFamily: SERIF }}>
+        <div style={{ marginTop: mm(6), fontFamily: SERIF }}>
           <h3 lang={first} className="font-semibold" style={{ fontSize: mm(8.6), lineHeight: 1.05, margin: 0 }}>{programme ? P.headingProgramme : P.heading}</h3>
           <div lang={other} style={{ fontSize: mm(5.2), opacity: 0.7, marginTop: mm(1) }}>{programme ? S.headingProgramme : S.heading}</div>
         </div>

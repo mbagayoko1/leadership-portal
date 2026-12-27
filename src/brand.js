@@ -3,6 +3,9 @@ export const BRAND = {
   name: "Kuma Institute",
   // "Kuma" is the Bambara (Mande) word for speech, the spoken word, to speak.
   short: "Kuma",
-  tagline: { en: "Words that lead", fr: "La parole qui mène" },
+  // The motto is part of the logo and stays in English in every language.
+  motto: "Where leaders find their voice",
+  // French translation, for running text in French only (never in the logo).
+  mottoFr: "Là où les leaders trouvent leur voix",
   programme: { en: "Leadership & Communication programme", fr: "Programme Leadership et communication" }
 };

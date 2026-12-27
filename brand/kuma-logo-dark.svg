@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 182 72" role="img" aria-label="Kuma Institute">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 239 94" role="img" aria-label="Kuma Institute. Where leaders find their voice">
   <!-- Kuma Institute. Original drawing: 'the speaker', a standing figure (the stem of the K) whose voice travels out in two arcs (the arms of the K). See brand-guide.html. -->
   <!-- The words use Newsreader and Public Sans (Google Fonts). Word widths are fixed (textLength) so another font can't overflow. Convert text to outlines before sending to a printer, or use the PNG exports. -->
   <g transform="translate(4 4)"><line x1="14" y1="10" x2="14" y2="54" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
@@ -8,4 +8,6 @@
   </g></g>
   <text x="68" y="44" font-family="Newsreader, Georgia, serif" font-size="40" font-weight="600" textLength="106.2" lengthAdjust="spacingAndGlyphs" fill="#FFFFFF" letter-spacing="-0.4">Kuma</text>
   <text x="70" y="63" font-family="'Public Sans', Arial, sans-serif" font-size="14.5" font-weight="500" textLength="59.9" lengthAdjust="spacingAndGlyphs" fill="#FFFFFF" letter-spacing="0.3">Institute</text>
+  <line x1="70" y1="72.5" x2="94" y2="72.5" stroke="#E3BF63" stroke-width="1"/>
+  <text x="70" y="87" font-family="Newsreader, Georgia, serif" font-size="11" font-weight="500" textLength="163.4" lengthAdjust="spacingAndGlyphs" fill="#E3BF63" letter-spacing="0.1">Where leaders find their voice</text>
 </svg>
