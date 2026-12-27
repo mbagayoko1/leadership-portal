@@ -25,6 +25,9 @@ import VOCAB_EN from "../src/guides/vocab-en.js";
 import VOCAB_FR from "../src/guides/vocab-fr.js";
 import { TUTORIALS } from "../src/tutorials.js";
 import { validateTutorials } from "../src/tutorialsLib.js";
+import { DIAGRAMS } from "../src/diagrams/specs.js";
+import { validateDiagrams, missingDiagrams } from "../src/diagrams/types.js";
+import { DIAGRAM_COUNTS } from "../src/diagrams/counts.js";
 import fs from "fs";
 
 const problems = [];
@@ -161,6 +164,11 @@ for (const [lang, guides] of [["en", GUIDES_EN], ["fr", GUIDES_FR]]) for (const 
 // Lesson videos: known modules and lessons, well-formed ids, chapters, transcripts.
 validateTutorials(TUTORIALS, GUIDES_EN, GUIDE_IDS).forEach(x => p(x));
 
+// Concept diagrams: every concept has one, specs well formed, catalogue counts in step.
+validateDiagrams(DIAGRAMS, GUIDES_EN, GUIDE_IDS).forEach(x => p(x));
+missingDiagrams(DIAGRAMS, GUIDES_EN, GUIDE_IDS).forEach(([m, c]) => p("diagrams: no diagram for", m + ":" + c));
+for (const id of GUIDE_IDS) if ((DIAGRAM_COUNTS[id] || 0) !== Object.keys(DIAGRAMS[id] || {}).length) p("diagrams: src/diagrams/counts.js is out of date for", id);
+
 // French text rules (prompts/translation-qa.md, docs/translation-glossary.md).
 // Collected from the interface labels and every { en, fr } pair in the content.
 {
@@ -179,7 +187,7 @@ validateTutorials(TUTORIALS, GUIDES_EN, GUIDE_IDS).forEach(x => p(x));
   // Interface labels, side by side
   const par = (a, b, k) => typeof a === "string" && typeof b === "string" ? pairs.push([a, b, "i18n " + k]) : a && b && typeof a === "object" && Object.keys(a).forEach(x => par(a[x], b[x], k ? k + "." + x : x));
   par(STR.en, STR.fr, "");
-  [[SPEAKERS, "voices"], [SKILLS, "skills"], [MONEY, "money"], [SPEECHES, "speeches"], [LIBRARY, "library"], [COMPETENCIES, "competencies"], [PD_PLAN, "plan"]].forEach(([o, w]) => walkPairs(o, w));
+  [[DIAGRAMS, "diagrams"], [SPEAKERS, "voices"], [SKILLS, "skills"], [MONEY, "money"], [SPEECHES, "speeches"], [LIBRARY, "library"], [COMPETENCIES, "competencies"], [PD_PLAN, "plan"]].forEach(([o, w]) => walkPairs(o, w));
   pairs.forEach(([, fr, w]) => frTexts.push([fr, w]));
   walkStr(GUIDES_FR, "guides/fr"); walkStr(VOCAB_FR, "guides/vocab-fr");
   const W = "(?<![\\p{L}\\p{N}-])", X = "(?![\\p{L}\\p{N}])";

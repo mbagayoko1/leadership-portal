@@ -5,10 +5,13 @@
 // are saved with the participant's progress (category "mg", key "m3:2").
 // Lesson videos (src/tutorials.js, TutorialVideo.jsx) sit in the section they
 // teach; opened videos are saved in category "vt" (key "m3:c0").
-import { useState, useEffect } from "react";
+// Each key concept has a diagram (src/diagrams/, prompts/module-diagrams.md),
+// loaded lazily in its own chunk.
+import { useState, useEffect, lazy, Suspense } from "react";
 import { CheckCircle2, Circle, Check, Flag, Lock } from "lucide-react";
 import CopyBlock from "./CopyBlock.jsx";
 import TutorialVideo from "./TutorialVideo.jsx";
+const ConceptDiagram = lazy(() => import("./diagrams/ConceptDiagram.jsx"));
 
 import { GUIDE_IDS } from "./guides/ids.js";
 export { GUIDE_IDS };
@@ -64,6 +67,7 @@ export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz, 
     return e ? <TutorialVideo entry={e} lang={lang} t={t} title={title} watched={!!watched[id + ":" + lesson]} onWatch={onWatch ? () => onWatch(id + ":" + lesson) : null} /> : null;
   };
   const lockedVids = lessonVids.filter(x => x.lesson !== "what").length;
+  const diagram = i => <Suspense fallback={null}><ConceptDiagram mod={id} index={i} lang={lang} t={t} src={g.concepts[i].src} /></Suspense>;
 
   // Paid course without access: the first lesson in full, the key concepts as
   // locked titles only (see src/catalogue/access.js and CourseLock.jsx).
@@ -78,6 +82,9 @@ export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz, 
       <Section title={k.concepts}>
         <ul className="space-y-1.5">{g.concepts.map((c, i) => <li key={i} className="flex gap-2 text-sm text-gray-500"><Lock className="w-4 h-4 mt-0.5 flex-shrink-0" aria-hidden="true" />{c.n}</li>)}</ul>
         {lockedVids > 0 && <p className="text-xs text-gray-500 mt-3">{t.vt.locked(lockedVids)}</p>}
+        <p className="text-sm font-semibold text-gray-900 mt-4">{t.dg.taste}</p>
+        <p className="text-sm text-gray-700 mt-1">{g.concepts[0].n}</p>
+        {diagram(0)}
       </Section>
     </div>
   );
@@ -103,6 +110,7 @@ export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz, 
               <dd className="mt-1 space-y-1.5 text-sm leading-relaxed">
                 {vid("c" + i, c.n)}
                 <p className="text-gray-800">{c.d}</p>
+                {diagram(i)}
                 <p className="text-gray-600"><span className="font-semibold text-gray-700">{k.why}{k.c}</span>{c.why}</p>
                 <p className="text-gray-600"><span className="font-semibold text-orange-700">{k.miss}{k.c}</span>{c.miss}</p>
                 {c.src && <p className="text-xs text-gray-500">{k.origin}{k.c}{c.src}</p>}
@@ -141,14 +149,14 @@ export default function ModuleGuide({ id, t, lang, done = {}, onToggle, onQuiz, 
           ))}
         </div>
         <p className="text-sm leading-relaxed text-gray-800">{ex.scene}</p>
-        <div className="grid md:grid-cols-2 gap-3 mt-4">
+        <div className="grid md:grid-cols-2 gap-3 mt-4 [&>*]:min-w-0">
           <div className="rounded-lg bg-gray-50 border border-gray-200 p-4">
             <p className="text-xs font-semibold text-gray-500 mb-1.5">{k.first}</p>
-            <p className="text-sm leading-relaxed text-gray-700">{ex.first}</p>
+            <p className="text-sm leading-relaxed [overflow-wrap:anywhere] text-gray-700">{ex.first}</p>
           </div>
           <div className="rounded-lg bg-white border border-gray-200 border-l-4 border-l-orange-500 p-4">
             <p className="text-xs font-semibold text-orange-700 mb-1.5">{k.better}</p>
-            <p className="text-sm leading-relaxed text-gray-800">{ex.better}</p>
+            <p className="text-sm leading-relaxed [overflow-wrap:anywhere] text-gray-800">{ex.better}</p>
           </div>
         </div>
         <p className="text-sm font-semibold text-gray-900 mt-4 mb-2">{k.changed}</p>

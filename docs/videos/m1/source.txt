@@ -1,0 +1,659 @@
+# Module 1 video scripts: source. Edit this file, then run: npm run videos:build
+# Format: "=== lesson", "--- seg", "--- scene" blocks of "key: value" lines.
+# Slides: " / " starts a new line. French spacing is added by the build.
+# Content comes only from src/guides/en.js and fr.js, module m1.
+
+module: m1
+module_en: Self-Awareness & Personal Brand
+module_fr: Connaissance de soi et image personnelle
+access: free
+
+=== what
+n: 1
+title_en: What this module is about
+title_fr: De quoi parle ce module
+teaches: def, outcomes, concept names, how the module works
+goal_en: Say what the module covers and what you will be able to do by the end.
+goal_fr: Dire ce que couvre le module et ce que vous saurez faire à la fin.
+
+--- seg
+ch_en: A familiar moment
+ch_fr: Un moment familier
+scene: S1
+en: You stand up at a regional workshop. Partners from five countries are looking at you. You have two minutes to say who you are. What will they remember?
+fr: Vous vous levez lors d'un atelier régional. Des partenaires de cinq pays vous regardent. Vous avez deux minutes pour dire qui vous êtes. Que retiendront-ils ?
+slide_en: (scene, no slide)
+slide_fr: (scène, pas de diapositive)
+
+--- seg
+ch_en: The module
+ch_fr: Le module
+en: This module helps you see yourself the way others experience you, and decide how you want to be known. It comes first in the programme for a reason: every later skill, from presence to influence, depends on knowing your strengths, your blind spots and the values you lead from.
+fr: Ce module vous aide à vous voir comme les autres vous perçoivent, et à décider ce pour quoi vous voulez être reconnu. Il ouvre le programme pour une raison simple : toutes les compétences suivantes, de la présence à l'influence, reposent sur vos forces, vos angles morts et les valeurs qui guident votre leadership.
+slide_en: See yourself as others experience you. / Decide how you want to be known.
+slide_fr: Vous voir comme les autres vous perçoivent. / Décider ce pour quoi vous voulez être reconnu.
+
+--- seg
+ch_en: What you will be able to do
+ch_fr: Ce que vous saurez faire
+en: By the end of the module, you will be able to do three things. First, name your three core leadership values, with an example of each from your work. Second, compare how you see yourself with how colleagues see you, using structured feedback. Third, deliver a five-minute introduction that says who you are, what you stand for and what you offer.
+fr: À la fin du module, vous saurez faire trois choses. D'abord, nommer vos trois valeurs de leadership et illustrer chacune par un exemple tiré de votre travail. Ensuite, comparer la façon dont vous vous voyez avec la façon dont vos collègues vous voient, grâce à un retour structuré. Enfin, présenter en cinq minutes qui vous êtes, ce que vous défendez et ce que vous apportez.
+slide_en: 1. Name your three core values / 2. Compare your view with your colleagues' / 3. Give a five-minute introduction
+slide_fr: 1. Nommer vos trois valeurs / 2. Comparer votre regard et celui de vos collègues / 3. Vous présenter en cinq minutes
+
+--- seg
+ch_en: Five key ideas
+ch_fr: Cinq idées clés
+en: You will learn five ideas, each in its own short lesson: internal and external self-awareness; the Johari window; core values; situation, behaviour, impact, a simple way to ask for feedback; and your personal brand.
+fr: Vous découvrirez cinq idées, chacune dans une courte leçon : la connaissance de soi interne et externe ; la fenêtre de Johari ; les valeurs fondamentales ; situation, comportement, impact, une façon simple de demander un retour ; et votre marque personnelle.
+slide_en: Internal and external self-awareness / The Johari window / Core values / Situation, behaviour, impact / Personal brand
+slide_fr: Connaissance de soi interne et externe / La fenêtre de Johari / Valeurs fondamentales / Situation, comportement, impact / Marque personnelle
+
+--- seg
+ch_en: How the module works
+ch_fr: Comment se déroule le module
+en: After the five ideas, you will see worked examples from around the world. Then you will practise step by step: list your values, ask three colleagues for feedback, and record a five-minute talk on your phone. A short quiz closes the module. Everything in these videos is also written in the guide below, so you can read instead of watching.
+fr: Après les cinq idées, vous verrez des exemples commentés venus du monde entier. Puis vous pratiquerez pas à pas : lister vos valeurs, demander un retour à trois collègues et enregistrer un exposé de cinq minutes avec votre téléphone. Un court quiz termine le module. Tout ce que disent ces vidéos figure aussi dans le guide ci-dessous : vous pouvez lire au lieu de regarder.
+slide_en: Five short lessons / Worked examples / Step-by-step practice / Module quiz
+slide_fr: Cinq courtes leçons / Exemples commentés / Pratique pas à pas / Quiz du module
+
+--- seg
+ch_en: Next
+ch_fr: Suite
+en: Next: internal and external self-awareness.
+fr: Prochaine leçon : la connaissance de soi interne et externe.
+slide_en: Next: Internal and external self-awareness
+slide_fr: Prochaine leçon : Connaissance de soi interne et externe
+
+--- scene S1
+dur: 8
+who: CHAR-AMINATA, extras (workshop participants)
+where: LOC-WORKSHOP
+open: Generate a realistic video of a woman @image1 standing up to introduce herself at a regional workshop @image2. Attentive, slightly tense, professional.
+beats: 0-3s: Wide shot of the U-shaped tables, a dozen participants of different ages and regions seated, the woman @image1 rising from her chair. || 3-6s: Medium shot of the woman @image1 standing, notebook in hand, glancing around the room. || 6-8s: Over-the-shoulder shot from behind two participants, faces turned towards the woman @image1.
+sounds: quiet room tone, a chair scraping, a water bottle set down.
+
+=== c0
+n: 2
+title_en: Internal and external self-awareness
+title_fr: Connaissance de soi interne et externe
+teaches: concepts[0]: d, why, src, miss; steps[1]
+goal_en: Tell internal from external self-awareness, and know why you need both.
+goal_fr: Distinguer la connaissance de soi interne et externe, et savoir pourquoi les deux sont nécessaires.
+
+--- seg
+ch_en: A surprise in a review
+ch_fr: Une surprise dans une évaluation
+scene: S2
+en: Arjun leads a team in Kathmandu. In his 360 review, several people say he is hard to reach, and that they hesitate to bring him problems. He had not seen it. How can a capable leader miss something his team sees clearly?
+fr: Arjun dirige une équipe à Katmandou. Dans son évaluation à 360°, plusieurs personnes disent qu'il est difficile à joindre et qu'elles hésitent à lui soumettre des problèmes. Il ne l'avait pas vu. Comment un leader compétent peut-il passer à côté de ce que son équipe voit clairement ?
+slide_en: (scene, no slide)
+slide_fr: (scène, pas de diapositive)
+
+--- seg
+ch_en: The idea
+ch_fr: L'idée
+en: There are two kinds of self-awareness. Internal self-awareness is knowing your own values, feelings and patterns. External self-awareness is knowing how other people see you.
+fr: Il existe deux formes de connaissance de soi. La connaissance interne, c'est connaître ses valeurs, ses émotions et ses habitudes. La connaissance externe, c'est savoir comment les autres nous perçoivent.
+slide_en: Internal: your values, feelings and patterns / External: how other people see you
+slide_fr: Interne : vos valeurs, vos émotions, vos habitudes / Externe : comment les autres vous perçoivent
+
+--- seg
+ch_en: Why it matters
+ch_fr: Pourquoi c'est important
+en: Many capable professionals are strong on one and weak on the other. That is why their impact can differ from their intention. Arjun meant to be available. His team experienced him as hard to reach.
+fr: Beaucoup de professionnels compétents sont forts sur l'une et faibles sur l'autre. C'est pourquoi leur impact peut différer de leur intention. Arjun voulait être disponible. Son équipe le vivait comme difficile à joindre.
+slide_en: Intention: "I'm available." / Impact: "He's hard to reach."
+slide_fr: Intention : « Je suis disponible. » / Impact : « Il est difficile à joindre. »
+
+--- seg
+ch_en: Where it comes from
+ch_fr: D'où vient l'idée
+en: This distinction comes from Tasha Eurich's book Insight, published in 2017.
+fr: Cette distinction vient du livre de Tasha Eurich, Insight, paru en 2017.
+slide_en: Tasha Eurich, Insight (2017)
+slide_fr: Tasha Eurich, Insight (2017)
+
+--- seg
+ch_en: The common mistake
+ch_fr: L'erreur fréquente
+en: The common mistake is to assume that reflecting alone is enough. Thinking about yourself builds internal awareness. Only asking others builds external awareness.
+fr: L'erreur fréquente, c'est de croire que la réflexion personnelle suffit, sans jamais demander l'avis des autres. Réfléchir sur soi développe la connaissance interne. Seul l'avis des autres développe la connaissance externe.
+slide_en: Instead of: reflecting alone / Try: reflect, then ask others
+slide_fr: Au lieu de : réfléchir seul / Essayez : réfléchir, puis demander aux autres
+
+--- seg
+ch_en: Try this week
+ch_fr: À essayer cette semaine
+en: This week, send three colleagues one question: what is one thing I do that helps the team, and one thing that would make me more effective? In the lesson on situation, behaviour, impact, you will see how to make their answers useful.
+fr: Cette semaine, envoyez une question à trois collègues : quelle est une chose que je fais qui aide l'équipe, et une chose qui me rendrait plus efficace ? Dans la leçon sur situation, comportement, impact, vous verrez comment rendre leurs réponses utiles.
+slide_en: Ask three colleagues: / "One thing I do that helps the team?" / "One thing that would make me more effective?"
+slide_fr: Demandez à trois collègues : / « Une chose que je fais qui aide l'équipe ? » / « Une chose qui me rendrait plus efficace ? »
+
+--- seg
+ch_en: Recap
+ch_fr: En bref
+en: Internal awareness is knowing yourself. External awareness is knowing how others see you. You need both. Next: the Johari window.
+fr: La connaissance interne, c'est vous connaître. La connaissance externe, c'est savoir comment les autres vous voient. Il vous faut les deux. Prochaine leçon : la fenêtre de Johari.
+slide_en: You need both. / Next: The Johari window
+slide_fr: Il vous faut les deux. / Prochaine leçon : La fenêtre de Johari
+
+--- scene S2
+dur: 9
+who: CHAR-ARJUN
+where: LOC-OFFICE
+open: Generate a realistic video of a man @image1 reading feedback on his laptop in an open-plan office @image2 in the early evening. Quiet, thoughtful.
+beats: 0-3s: Medium shot of the man @image1 at a desk, the office mostly empty behind him, laptop open with the screen facing away from camera. || 3-6s: Close up of his face as he reads, eyebrows rising slightly in surprise. || 6-9s: Side profile shot, he leans back in his chair and rubs his chin, thinking.
+sounds: soft office hum, a distant door closing, keyboard taps.
+
+=== c1
+n: 3
+title_en: The Johari window
+title_fr: La fenêtre de Johari
+teaches: concepts[1]: d, why, src, miss; examples[1] changes; steps[2]
+goal_en: Use the Johari window to decide what to ask about and what to share.
+goal_fr: Utiliser la fenêtre de Johari pour savoir quoi demander et quoi partager.
+
+--- seg
+ch_en: Four kinds of knowing
+ch_fr: Quatre façons de savoir
+en: Some things about you, everyone can see. Some, only you know. And some, everyone sees except you.
+fr: Certaines choses à votre sujet, tout le monde les voit. D'autres, vous seul les connaissez. Et certaines, tout le monde les voit, sauf vous.
+slide_en: Everyone sees it. / Only you know it. / Everyone sees it except you.
+slide_fr: Tout le monde le voit. / Vous seul le savez. / Tout le monde le voit, sauf vous.
+
+--- seg
+ch_en: The idea
+ch_fr: L'idée
+en: The Johari window is a grid in four parts. The open area: what you and others both know about you. The blind spot: what only others see. The hidden area: what only you know. And the unknown: what nobody knows yet.
+fr: La fenêtre de Johari est une grille en quatre zones. La zone ouverte : ce que vous et les autres savez de vous. L'angle mort : ce que seuls les autres voient. La zone cachée : ce que vous êtes seul à savoir. Et l'inconnu : ce que personne ne sait encore.
+slide_en: DIAGRAM: 2x2 grid. Columns: Known to you / Not known to you. Rows: Known to others / Not known to others. Cells: Open area / Blind spot / Hidden area / Unknown
+slide_fr: SCHÉMA : grille 2x2. Colonnes : Connu de vous / Inconnu de vous. Lignes : Connu des autres / Inconnu des autres. Cases : Zone ouverte / Angle mort / Zone cachée / Inconnu
+
+--- seg
+ch_en: Why it matters
+ch_fr: Pourquoi c'est important
+en: The window shows two ways to grow. Feedback from others shrinks your blind spot. Sharing about yourself shrinks your hidden area. Both make the open area larger.
+fr: La fenêtre montre deux façons de progresser. Le retour des autres réduit l'angle mort. Le partage réduit la zone cachée. Les deux agrandissent la zone ouverte.
+slide_en: DIAGRAM: arrows. Feedback shrinks the blind spot. Sharing shrinks the hidden area. The open area grows.
+slide_fr: SCHÉMA : flèches. Le retour réduit l'angle mort. Le partage réduit la zone cachée. La zone ouverte grandit.
+
+--- seg
+ch_en: An example
+ch_fr: Un exemple
+scene: S3
+en: Tomás, a project manager in Lima, learned from his team that he often interrupted people in meetings. He thanked them and told the team he would wait for people to finish. Telling the team moved the issue from his blind spot to the open area.
+fr: Tomás, chef de projet à Lima, a appris par son équipe qu'il coupait souvent la parole en réunion. Il a remercié ses collègues et annoncé qu'il attendrait que chacun ait fini. En parler à l'équipe a fait passer le sujet de l'angle mort à la zone ouverte.
+slide_en: Blind spot → open area: Tomás tells his team.
+slide_fr: De l'angle mort à la zone ouverte : Tomás en parle à son équipe.
+
+--- seg
+ch_en: Where it comes from
+ch_fr: D'où vient l'idée
+en: The model was created by Joseph Luft and Harrington Ingham in 1955.
+fr: Le modèle a été créé par Joseph Luft et Harrington Ingham en 1955.
+slide_en: Joseph Luft and Harrington Ingham (1955)
+slide_fr: Joseph Luft et Harrington Ingham (1955)
+
+--- seg
+ch_en: The common mistake
+ch_fr: L'erreur fréquente
+en: The common mistake is to treat the window as a personality test. It gives you no score. It is a prompt to ask and to share.
+fr: L'erreur fréquente, c'est de l'utiliser comme un test de personnalité. Elle ne donne aucun score. C'est une invitation à demander et à partager.
+slide_en: Instead of: a personality test / Try: a prompt to ask and share
+slide_fr: Au lieu de : un test de personnalité / Essayez : une invitation à demander et à partager
+
+--- seg
+ch_en: Try this week
+ch_fr: À essayer cette semaine
+en: When your colleagues' feedback arrives, fill in your own window. Put what you already knew in the open area, and anything that surprised you in the blind spot. Then choose one blind spot to work on, and write it down.
+fr: Quand les retours de vos collègues arrivent, remplissez votre propre fenêtre. Placez ce que vous saviez déjà dans la zone ouverte, et ce qui vous a surpris dans l'angle mort. Puis choisissez un angle mort à travailler, et notez-le par écrit.
+slide_en: Knew it already → open area / Surprised me → blind spot / Choose one to work on.
+slide_fr: Je le savais → zone ouverte / J'ai été surpris → angle mort / Choisissez-en un à travailler.
+
+--- seg
+ch_en: Recap
+ch_fr: En bref
+en: Feedback shrinks the blind spot. Sharing shrinks the hidden area. Next: core values.
+fr: Le retour réduit l'angle mort. Le partage réduit la zone cachée. Prochaine leçon : les valeurs fondamentales.
+slide_en: Ask, and share. / Next: Core values
+slide_fr: Demandez, et partagez. / Prochaine leçon : Valeurs fondamentales
+
+--- scene S3
+dur: 8
+who: CHAR-TOMAS, extras (five team members)
+where: LOC-MEETING
+open: Generate a realistic video of a man @image1 speaking to his team around a meeting table @image2. Warm, open, a little humble.
+beats: 0-3s: Wide shot of six people around the oval table, the man @image1 at the end, hands open on the table. || 3-6s: Medium shot of the man @image1 speaking calmly, nodding. || 6-8s: Close up of two team members listening, one of them smiling slightly.
+sounds: quiet room tone, a cup placed on a saucer, a pen clicking.
+
+=== c2
+n: 4
+title_en: Core values
+title_fr: Valeurs fondamentales
+teaches: concepts[2]: d, why, miss; examples[2]; steps[0]
+goal_en: Name a core value and act on it under pressure.
+goal_fr: Nommer une valeur fondamentale et agir selon elle sous pression.
+
+--- seg
+ch_en: A deadline tonight
+ch_fr: Une échéance ce soir
+scene: S4
+en: It is evening in Beirut. Leila, a reporting officer, must send a donor report tonight. One figure, the number of beneficiaries, has not been verified yet. The deadline says send. What should she do?
+fr: C'est le soir à Beyrouth. Leila, chargée de rapports, doit envoyer ce soir un rapport à un bailleur. Un chiffre, le nombre de bénéficiaires, n'est pas encore vérifié. L'échéance dit d'envoyer. Que doit-elle faire ?
+slide_en: (scene, no slide)
+slide_fr: (scène, pas de diapositive)
+
+--- seg
+ch_en: The idea
+ch_fr: L'idée
+en: Core values are the few principles you will not trade away, even under pressure.
+fr: Les valeurs fondamentales sont les quelques principes auxquels vous ne renoncez pas, même sous pression.
+slide_en: Core values: the few principles you won't trade away, even under pressure.
+slide_fr: Valeurs fondamentales : les quelques principes auxquels vous ne renoncez pas, même sous pression.
+
+--- seg
+ch_en: Why it matters
+ch_fr: Pourquoi c'est important
+en: Values make your decisions predictable. When your team knows what you stand for, they can count on how you will decide, and predictability builds trust.
+fr: Les valeurs rendent vos décisions prévisibles. Quand votre équipe sait ce que vous défendez, elle peut compter sur la façon dont vous déciderez, et la prévisibilité crée la confiance.
+slide_en: Values → predictable decisions → trust
+slide_fr: Valeurs → décisions prévisibles → confiance
+
+--- seg
+ch_en: What Leila did
+ch_fr: Ce qu'a fait Leila
+scene: S5
+en: Leila's core value is accuracy. She tells her manager: "Accuracy matters to me and to our credibility. I can submit tonight with the confirmed figure and a note that the final number follows on Friday." The manager agrees, and the donor thanks them for the transparency. She names her value openly, and she offers a solution that meets both the deadline and the value.
+fr: La valeur centrale de Leila est l'exactitude. Elle dit à sa responsable : « L'exactitude compte pour moi et pour notre crédibilité. Je peux envoyer ce soir avec le chiffre confirmé et une note indiquant que le chiffre final suivra vendredi. » La responsable accepte, et le bailleur les remercie de leur transparence. Leila nomme sa valeur ouvertement, et propose une solution qui respecte à la fois l'échéance et la valeur.
+slide_en: QUOTE: "Accuracy matters to me and to our credibility." / Name the value. Offer a solution.
+slide_fr: CITATION : « L'exactitude compte pour moi et pour notre crédibilité. » / Nommer la valeur. Proposer une solution.
+
+--- seg
+ch_en: The common mistake
+ch_fr: L'erreur fréquente
+en: The common mistake is to list ten values. If everything is a value, nothing guides a decision. Keep three.
+fr: L'erreur fréquente, c'est d'en lister dix. Si tout est une valeur, plus rien n'oriente la décision. Gardez-en trois.
+slide_en: Instead of: ten values / Try: three you would keep at a cost
+slide_fr: Au lieu de : dix valeurs / Essayez : trois que vous garderiez même à un prix
+
+--- seg
+ch_en: Try this week
+ch_fr: À essayer cette semaine
+en: Write down ten values. Then cut to three by asking: which would I keep if it cost me something? For each of the three, write one example from the last year.
+fr: Écrivez dix valeurs. Puis gardez-en trois en vous demandant : laquelle garderais-je si elle me coûtait quelque chose ? Pour chacune des trois, notez un exemple tiré de l'année écoulée.
+slide_en: Ten values → three / "Which would I keep if it cost me something?" / One example for each
+slide_fr: Dix valeurs → trois / « Laquelle garderais-je si elle me coûtait quelque chose ? » / Un exemple pour chacune
+
+--- seg
+ch_en: Recap
+ch_fr: En bref
+en: A value becomes real to others when you act on it under pressure. Next: situation, behaviour, impact.
+fr: Une valeur devient réelle aux yeux des autres quand vous agissez selon elle sous pression. Prochaine leçon : situation, comportement, impact.
+slide_en: Act on it under pressure. / Next: Situation, behaviour, impact
+slide_fr: Agir selon elle sous pression. / Prochaine leçon : Situation, comportement, impact
+
+--- scene S4
+dur: 8
+who: CHAR-LEILA
+where: LOC-OFFICE
+open: Generate a realistic video of a woman @image1 working late at her desk in an open-plan office @image2, evening light through the windows. Focused, under pressure.
+beats: 0-3s: Wide shot of the nearly empty office at dusk, the woman @image1 alone at her desk, desk lamp on. || 3-6s: Medium shot of the woman @image1 comparing a printed table with her laptop, screen facing away from camera. || 6-8s: Close up of her hand pausing above the keyboard, then pulling back.
+sounds: evening office hum, distant traffic, a clock ticking softly.
+
+--- scene S5
+dur: 8
+who: CHAR-LEILA, her manager (woman in her 50s)
+where: LOC-OFFICE
+open: Generate a realistic video of a woman @image1 talking with her manager @image2 beside a desk in an office @image3. Calm, respectful, confident.
+beats: 0-3s: Medium shot of the woman @image1 standing at her manager's desk, holding a printed page. || 3-6s: Over-the-shoulder shot from behind the woman @image1, the manager @image2 listening and then nodding. || 6-8s: Close up of the manager @image2 smiling briefly and gesturing to go ahead.
+sounds: quiet office, paper rustling.
+
+=== c3
+n: 5
+title_en: Situation, behaviour, impact (SBI)
+title_fr: Situation, comportement, impact (SCI)
+teaches: concepts[3]: d, why, src, miss; examples[1]; steps[1]
+goal_en: Give and request feedback that someone can act on.
+goal_fr: Donner et demander un retour sur lequel on peut agir.
+
+--- seg
+ch_en: A vague comment
+ch_fr: Un commentaire vague
+en: "Be more confident." You may have heard a comment like this. It sounds helpful. But what exactly should you do differently, and when?
+fr: « Soyez plus sûr de vous. » Vous avez peut-être déjà entendu ce genre de commentaire. Il semble utile. Mais que devez-vous faire différemment, exactement, et quand ?
+slide_en: QUOTE: "Be more confident." / Do what, exactly? When?
+slide_fr: CITATION : « Soyez plus sûr de vous. » / Faire quoi, exactement ? Quand ?
+
+--- seg
+ch_en: The idea
+ch_fr: L'idée
+en: Situation, behaviour, impact is a way to give and request feedback. Describe the situation: when and where. The behaviour: what the person did, that anyone could observe. And the impact: what it caused.
+fr: Situation, comportement, impact : c'est une façon de donner et de demander un retour. Décrivez la situation : quand et où. Le comportement : ce que la personne a fait, que chacun pouvait observer. Et l'impact : ce que cela a provoqué.
+slide_en: Situation: when and where / Behaviour: what anyone could observe / Impact: what it caused
+slide_fr: Situation : quand et où / Comportement : ce que chacun pouvait observer / Impact : ce que cela a provoqué
+
+--- seg
+ch_en: An example
+ch_fr: Un exemple
+scene: S6
+en: Tomás, in Lima, received this comment: "You often interrupt people in meetings before they finish." He asked for an example and learned the situation: Monday's planning session. The behaviour: he interrupted people twice before they finished. Add the impact, what it caused for the team, and the comment becomes something he can act on.
+fr: À Lima, Tomás a reçu ce commentaire : « Vous coupez souvent la parole en réunion avant que les gens aient fini. » Il a demandé un exemple et a appris la situation : la réunion de planification de lundi. Le comportement : il a coupé la parole deux fois avant que les gens aient fini. Ajoutez l'impact, ce que cela a provoqué pour l'équipe, et le commentaire devient quelque chose sur quoi il peut agir.
+slide_en: S: Monday's planning session / B: interrupted people twice before they finished / I: what it caused for the team
+slide_fr: S : la réunion de planification de lundi / C : a coupé la parole deux fois / I : ce que cela a provoqué pour l'équipe
+
+--- seg
+ch_en: Why it matters
+ch_fr: Pourquoi c'est important
+en: The method turns vague comments, such as "be more confident", into something you can act on.
+fr: La méthode transforme un commentaire vague, comme « soyez plus sûr de vous », en quelque chose d'actionnable.
+slide_en: Vague comment → something you can act on
+slide_fr: Commentaire vague → quelque chose d'actionnable
+
+--- seg
+ch_en: Where it comes from
+ch_fr: D'où vient l'idée
+en: The method comes from the Center for Creative Leadership.
+fr: La méthode vient du Center for Creative Leadership.
+slide_en: Center for Creative Leadership
+slide_fr: Center for Creative Leadership
+
+--- seg
+ch_en: The common mistake
+ch_fr: L'erreur fréquente
+en: The common mistake is to describe a person's character instead of what they did. "You are rude" is about character. "You interrupted two people in Monday's meeting" is about behaviour, and behaviour can change.
+fr: L'erreur fréquente, c'est de décrire le caractère de la personne plutôt que ce qu'elle a fait. « Vous êtes impoli » parle du caractère. « Vous avez coupé la parole à deux personnes lundi » parle du comportement, et un comportement peut changer.
+slide_en: Instead of: "You are rude." / Try: "You interrupted two people in Monday's meeting."
+slide_fr: Au lieu de : « Vous êtes impoli. » / Essayez : « Vous avez coupé la parole à deux personnes lundi. »
+
+--- seg
+ch_en: Try this week
+ch_fr: À essayer cette semaine
+en: The method works both ways. When you send your three colleagues the feedback question, ask them to answer with situation, behaviour, impact: when it happened, what you did, and what it caused.
+fr: La méthode marche dans les deux sens. Quand vous envoyez la question à vos trois collègues, demandez-leur de répondre avec situation, comportement, impact : quand cela s'est passé, ce que vous avez fait, et ce que cela a provoqué.
+slide_en: Ask for feedback with SBI: / When? What did I do? What did it cause?
+slide_fr: Demandez un retour avec SCI : / Quand ? Qu'ai-je fait ? Qu'est-ce que cela a provoqué ?
+
+--- seg
+ch_en: Recap
+ch_fr: En bref
+en: Describe the situation, the behaviour and the impact, never the person. Next: personal brand.
+fr: Décrivez la situation, le comportement et l'impact, jamais la personne. Prochaine leçon : la marque personnelle.
+slide_en: Behaviour, not character. / Next: Personal brand
+slide_fr: Le comportement, pas le caractère. / Prochaine leçon : Marque personnelle
+
+--- scene S6
+dur: 9
+who: CHAR-TOMAS, extras (four colleagues)
+where: LOC-MEETING
+open: Generate a realistic video of a planning meeting around a table @image2 where a man @image1 cuts in while a colleague is speaking. Ordinary, slightly awkward.
+beats: 0-3s: Medium shot of a young woman colleague speaking with a notebook open, others listening. || 3-6s: Medium shot of the man @image1 raising a hand and leaning in to talk over her. || 6-9s: Close up of the colleague stopping mid-sentence and closing her notebook.
+sounds: room tone, overlapping voices without clear words, a chair creaking.
+
+=== c4
+n: 6
+title_en: Personal brand
+title_fr: Marque personnelle
+teaches: concepts[4]: d, why, miss; examples[3]; steps[3]; template; reflect[2]
+goal_en: Say what you want to be known for, in a way people believe.
+goal_fr: Dire ce pour quoi vous voulez être reconnu, de façon crédible.
+
+--- seg
+ch_en: When you are not in the room
+ch_fr: Quand vous n'êtes pas là
+scene: S7
+en: Picture a meeting you are not in. Your name comes up. What would you like your colleagues to say about you?
+fr: Imaginez une réunion à laquelle vous n'assistez pas. Votre nom est cité. Qu'aimeriez-vous que vos collègues disent de vous ?
+slide_en: (scene, no slide)
+slide_fr: (scène, pas de diapositive)
+
+--- seg
+ch_en: The idea
+ch_fr: L'idée
+en: Your personal brand is the consistent impression people hold of what you are good at, and what you can be trusted with.
+fr: Votre marque personnelle, c'est l'impression constante que les autres ont de ce que vous savez bien faire et de ce qu'on peut vous confier.
+slide_en: What you are good at. / What you can be trusted with.
+slide_fr: Ce que vous savez bien faire. / Ce qu'on peut vous confier.
+
+--- seg
+ch_en: Why it matters
+ch_fr: Pourquoi c'est important
+en: In a large organisation, opportunities often go to people whose strengths are known, not only to the strongest.
+fr: Dans une grande organisation, les occasions de progresser vont souvent à ceux dont les forces sont connues, pas seulement aux meilleurs.
+slide_en: Opportunities go to people whose strengths are known.
+slide_fr: Les occasions vont à ceux dont les forces sont connues.
+
+--- seg
+ch_en: An example
+ch_fr: Un exemple
+en: Grace, a health adviser in Kampala, had to send a three-line biography for a conference. Her first version said: "Grace holds a master's degree in public health and a diploma in project management. She has worked for several organisations and has attended many international trainings." Her better version: "Grace helps health systems keep essential medicines on the shelf. Her work on supply tracking cut stock-outs in 120 clinics by half. She speaks on turning data into faster decisions." It leads with what she does for others, and one result makes her expertise credible.
+fr: Grace, conseillère en santé à Kampala, devait envoyer une biographie de trois lignes pour une conférence. Sa première version disait : « Grace est titulaire d'un master en santé publique et d'un diplôme en gestion de projet. Elle a travaillé pour plusieurs organisations et a suivi de nombreuses formations internationales. » Sa meilleure version : « Grace aide les systèmes de santé à garder les médicaments essentiels en rayon. Son travail sur le suivi des stocks a réduit de moitié les ruptures dans 120 centres de santé. Elle intervient sur la façon de transformer les données en décisions plus rapides. » Elle commence par ce qu'elle apporte aux autres, et un résultat rend son expertise crédible.
+slide_en: Instead of: degrees and "many trainings" / Try: what she does for others + one result
+slide_fr: Au lieu de : diplômes et « nombreuses formations » / Essayez : ce qu'elle apporte + un résultat
+
+--- seg
+ch_en: The common mistake
+ch_fr: L'erreur fréquente
+en: The common mistake is to confuse brand with self-promotion. A credible brand is built from repeated behaviour first, and only then stated.
+fr: L'erreur fréquente, c'est de la confondre avec l'autopromotion. Une marque crédible se construit d'abord par des comportements répétés, puis se formule.
+slide_en: Instead of: self-promotion / Try: repeated behaviour, then say it
+slide_fr: Au lieu de : l'autopromotion / Essayez : des comportements répétés, puis les formuler
+
+--- seg
+ch_en: Try this week
+ch_fr: À essayer cette semaine
+en: Draft your introduction in four lines. What I do for others: I help someone to do something. One result from last year. What I stand for: I care about something. And what I want from the room: I'd like to learn something. Keep it under two minutes when read aloud.
+fr: Rédigez votre présentation en quatre lignes. Ce que j'apporte : j'aide telle personne à faire telle chose. Un résultat de l'an dernier. Ce que je défends : ce qui compte pour moi, c'est telle chose. Et ce que j'attends de la salle : j'aimerais apprendre telle chose. Moins de deux minutes à voix haute.
+slide_en: I help ____ to ____. / Last year, ____. / I care about ____. / I'd like to learn ____.
+slide_fr: J'aide ____ à ____. / L'an dernier, ____. / Ce qui compte pour moi, c'est ____. / J'aimerais apprendre ____.
+
+--- seg
+ch_en: Recap
+ch_fr: En bref
+en: Your brand is built by what you do again and again, then said in a few clear words. Next: worked examples.
+fr: Votre marque se construit par ce que vous faites encore et encore, puis se dit en quelques mots clairs. Prochaine leçon : les exemples commentés.
+slide_en: Do it, then say it. / Next: Worked examples
+slide_fr: Le faire, puis le dire. / Prochaine leçon : Exemples commentés
+
+--- scene S7
+dur: 8
+who: extras (four colleagues), an empty chair
+where: LOC-MEETING
+open: Generate a realistic video of colleagues discussing around a meeting table @image1, with one empty chair. Neutral, everyday.
+beats: 0-3s: Wide shot of four colleagues of different ages and regions around the oval table, one chair empty with a closed notebook in front of it. || 3-6s: Medium shot of one colleague speaking and gesturing towards the empty chair. || 6-8s: Slow push in on the empty chair and the closed notebook.
+sounds: room tone, low voices without clear words, a pen tapping.
+
+=== examples
+n: 7
+title_en: Worked examples
+title_fr: Exemples commentés
+teaches: examples[0] and examples[4] in full; the other three named
+goal_en: Spot what makes an introduction and a response to feedback work.
+goal_fr: Repérer ce qui fait la réussite d'une présentation et d'une réponse à un retour.
+
+--- seg
+ch_en: Two examples
+ch_fr: Deux exemples
+en: In this lesson, you will see two situations from the guide: an introduction at a workshop, and a blind spot revealed by a 360 review. For each, you will see a first attempt, then a better one, and what changed.
+fr: Dans cette leçon, vous verrez deux situations tirées du guide : une présentation lors d'un atelier, et un angle mort révélé par une évaluation à 360°. Pour chacune, vous verrez une première tentative, puis une meilleure, et ce qui a changé.
+slide_en: 1. Introducing yourself at a workshop / 2. A blind spot from a 360 review
+slide_fr: 1. Se présenter lors d'un atelier / 2. Un angle mort révélé par une évaluation à 360°
+
+--- seg
+ch_en: Aminata: the situation
+ch_fr: Aminata : la situation
+en: Aminata, a monitoring and evaluation analyst in Dakar, is asked to introduce herself at a regional workshop with partners from five countries. She has two minutes.
+fr: Aminata, analyste en suivi et évaluation à Dakar, doit se présenter lors d'un atelier régional réunissant des partenaires de cinq pays. Elle dispose de deux minutes.
+slide_en: Dakar. Regional workshop. Five countries. Two minutes.
+slide_fr: Dakar. Atelier régional. Cinq pays. Deux minutes.
+
+--- seg
+ch_en: Aminata: first attempt
+ch_fr: Aminata : première tentative
+scene: S8
+en: Her first attempt: "Good morning, I'm Aminata, I work in monitoring and evaluation. I've been here for six years. I do a lot of things: reports, data, some trainings. Happy to be here." Before you hear the better version, pause the video. What would you change?
+fr: Sa première tentative : « Bonjour, je suis Aminata, je travaille en suivi et évaluation. Je suis là depuis six ans. Je fais beaucoup de choses : des rapports, des données, quelques formations. Contente d'être ici. » Avant d'entendre la meilleure version, mettez la vidéo en pause. Que changeriez-vous ?
+slide_en: QUOTE (first attempt, on screen in full) / Pause: what would you change?
+slide_fr: CITATION (première tentative, en entier à l'écran) / Pause : que changeriez-vous ?
+
+--- seg
+ch_en: Aminata: a better version
+ch_fr: Aminata : une meilleure version
+scene: S9
+en: Her better version: "Good morning, I'm Aminata. For six years I've helped teams turn field data into decisions. Last year our district dashboards cut reporting delays from two months to two weeks. What I care about is evidence that reaches the people who decide. Today I'd like to learn how your countries use data in budget talks."
+fr: Sa meilleure version : « Bonjour, je suis Aminata. Depuis six ans, j'aide les équipes à transformer les données de terrain en décisions. L'an dernier, nos tableaux de bord de district ont réduit les délais de rapport de deux mois à deux semaines. Ce qui compte pour moi, ce sont des données qui arrivent jusqu'à ceux qui décident. Aujourd'hui, j'aimerais comprendre comment vos pays utilisent les données dans les discussions budgétaires. »
+slide_en: QUOTE (better version, on screen in full)
+slide_fr: CITATION (meilleure version, en entier à l'écran)
+
+--- seg
+ch_en: Aminata: what changed
+ch_fr: Aminata : ce qui a changé
+en: What changed? She leads with what she does for others, not her job title: that is her personal brand. One concrete result replaces a list of tasks, which makes the claim believable. "Evidence that reaches the people who decide" states a core value in one line. And she ends with a question for the room, which shows curiosity and invites connection.
+fr: Qu'est-ce qui a changé ? Elle commence par ce qu'elle apporte aux autres, pas par son titre : c'est sa marque personnelle. Un résultat concret remplace une liste de tâches, ce qui rend le propos crédible. « Des données qui arrivent jusqu'à ceux qui décident » exprime une valeur en une phrase. Et elle termine par une question à la salle, qui montre sa curiosité et invite à l'échange.
+slide_en: What she does for others / One result / One value / One question
+slide_fr: Ce qu'elle apporte / Un résultat / Une valeur / Une question
+
+--- seg
+ch_en: Arjun: the situation
+ch_fr: Arjun : la situation
+en: Arjun, a team leader in Kathmandu, reads his 360 review. Several people say he is hard to reach, and that they hesitate to bring him problems.
+fr: Arjun, chef d'équipe à Katmandou, lit son évaluation à 360°. Plusieurs personnes disent qu'il est difficile à joindre et qu'elles hésitent à lui soumettre des problèmes.
+slide_en: Kathmandu. 360 review. "Hard to reach."
+slide_fr: Katmandou. Évaluation à 360°. « Difficile à joindre. »
+
+--- seg
+ch_en: Arjun: first attempt
+ch_fr: Arjun : première tentative
+en: His first reaction: he tells his manager the team does not understand how busy he is, and changes nothing. Pause again. What would you do in his place?
+fr: Sa première réaction : il explique à sa responsable que l'équipe ne comprend pas à quel point il est occupé, et ne change rien. Faites une nouvelle pause. Que feriez-vous à sa place ?
+slide_en: First attempt: "They don't understand how busy I am." Nothing changes. / Pause: what would you do?
+slide_fr: Première tentative : « Ils ne comprennent pas à quel point je suis occupé. » Rien ne change. / Pause : que feriez-vous ?
+
+--- seg
+ch_en: Arjun: a better version
+ch_fr: Arjun : une meilleure version
+scene: S10
+en: The better version: at the next team meeting he says, "You told me I'm hard to reach. I hadn't seen that. From now on I'll keep Tuesday and Thursday afternoons open, and I'll ask you in a month whether it helps."
+fr: La meilleure version : lors de la réunion d'équipe suivante, il dit : « Vous m'avez dit que j'étais difficile à joindre. Je ne l'avais pas vu. Désormais, je garderai les mardis et jeudis après-midi libres, et je vous demanderai dans un mois si cela aide. »
+slide_en: QUOTE (better version, on screen in full)
+slide_fr: CITATION (meilleure version, en entier à l'écran)
+
+--- seg
+ch_en: Arjun: what changed
+ch_fr: Arjun : ce qui a changé
+en: What changed? He accepts the gap between how he sees himself and how others experience him. Sharing it openly builds trust and invites more feedback. And a concrete change with a review date shows the feedback was heard.
+fr: Qu'est-ce qui a changé ? Il accepte l'écart entre la façon dont il se voit et la façon dont les autres le vivent. En parler ouvertement crée la confiance et invite d'autres retours. Et un changement concret, avec une date pour faire le point, montre que le retour a été entendu.
+slide_en: Accept the gap / Share it openly / A concrete change with a review date
+slide_fr: Accepter l'écart / En parler ouvertement / Un changement concret avec une date pour faire le point
+
+--- seg
+ch_en: Three more in the guide
+ch_fr: Trois autres dans le guide
+en: Three more examples are in the guide below: Tomás hearing difficult feedback in Lima, Leila keeping her value under a deadline in Beirut, and Grace rewriting her speaker biography in Kampala. Next: step-by-step practice.
+fr: Trois autres exemples figurent dans le guide ci-dessous : Tomás qui reçoit un retour difficile à Lima, Leila qui garde sa valeur face à une échéance à Beyrouth, et Grace qui réécrit sa biographie de conférencière à Kampala. Prochaine leçon : la pratique pas à pas.
+slide_en: In the guide: Tomás, Leila, Grace / Next: Step-by-step practice
+slide_fr: Dans le guide : Tomás, Leila, Grace / Prochaine leçon : Pratique pas à pas
+
+--- scene S8
+dur: 8
+who: CHAR-AMINATA, extras (workshop participants)
+where: LOC-WORKSHOP
+open: Generate a realistic video of a woman @image1 introducing herself hesitantly at a workshop @image2. Flat energy, a polite but distracted room.
+beats: 0-3s: Medium shot of the woman @image1 standing, eyes on her notebook, shoulders slightly raised. || 3-6s: Wide shot of the room, two participants glancing at their phones, one checking a printed agenda with blank pages. || 6-8s: Close up of the woman @image1 giving a quick smile and sitting down.
+sounds: room tone, a cough, paper shuffling.
+
+--- scene S9
+dur: 10
+who: CHAR-AMINATA, extras (workshop participants)
+where: LOC-WORKSHOP
+open: Generate a realistic video of the same woman @image1 introducing herself with confidence at the same workshop @image2. Warm, engaged room.
+beats: 0-4s: Medium shot of the woman @image1 standing tall, looking around the room, open hand gesture. || 4-7s: Wide shot of participants turning towards her, one leaning forward, two writing notes. || 7-10s: Close up of a participant across the table raising a hand to respond, the woman @image1 smiling in the background, out of focus.
+sounds: room tone, pens on paper, a soft murmur of interest.
+
+--- scene S10
+dur: 9
+who: CHAR-ARJUN, extras (five team members)
+where: LOC-MEETING
+open: Generate a realistic video of a man @image1 speaking openly to his team at a meeting table @image2. Honest, calm, a little humble.
+beats: 0-3s: Wide shot of the team seated, the man @image1 standing at the head of the table. || 3-6s: Medium shot of the man @image1 speaking, pointing to a wall calendar with blank pages. || 6-9s: Close up of two team members exchanging a glance and nodding.
+sounds: room tone, a chair creaking, a cup set down.
+
+=== steps
+n: 8
+title_en: Step-by-step practice
+title_fr: Pratique pas à pas
+teaches: steps[0..5], template, checkpoint, reflect[0]
+goal_en: Know the six steps, how long each takes, and when each is done.
+goal_fr: Connaître les six étapes, la durée de chacune et le signe qu'elle est terminée.
+
+--- seg
+ch_en: Six steps
+ch_fr: Six étapes
+en: Now it is your turn. Six steps take you from your values to a recorded five-minute talk. Each step has a time and a clear sign that it is done. You can tick each one off in the guide below.
+fr: À vous maintenant. Six étapes vous mènent de vos valeurs à un exposé de cinq minutes enregistré. Chaque étape a une durée et un signe clair qu'elle est terminée. Vous pouvez cocher chacune dans le guide ci-dessous.
+slide_en: Six steps / From your values to a five-minute talk
+slide_fr: Six étapes / De vos valeurs à un exposé de cinq minutes
+
+--- seg
+ch_en: 1. List your values
+ch_fr: 1. Lister vos valeurs
+en: Step one: list your values. Write down ten, then cut to three by asking: which would I keep if it cost me something? Twenty minutes. Done when you have three values, each with a one-line example from the last year.
+fr: Étape un : lister vos valeurs. Écrivez-en dix, puis gardez-en trois en vous demandant : laquelle garderais-je si elle me coûtait quelque chose ? Vingt minutes. C'est terminé quand vous avez trois valeurs, chacune avec un exemple d'une ligne tiré de l'année écoulée.
+slide_en: STEP 1: List your values / Time: 20 minutes / Done when: three values, each with an example
+slide_fr: ÉTAPE 1 : Lister vos valeurs / Durée : 20 minutes / Terminé quand : trois valeurs, chacune avec un exemple
+
+--- seg
+ch_en: 2. Ask for feedback
+ch_fr: 2. Demander un retour
+en: Step two: ask for feedback. Send three colleagues one question: what is one thing I do that helps the team, and one thing that would make me more effective? Ask them to use situation, behaviour, impact. Fifteen minutes to send. Done when you have at least two replies.
+fr: Étape deux : demander un retour. Envoyez une question à trois collègues : quelle est une chose que je fais qui aide l'équipe, et une chose qui me rendrait plus efficace ? Demandez-leur d'utiliser situation, comportement, impact. Quinze minutes pour l'envoi. C'est terminé quand vous avez au moins deux réponses.
+slide_en: STEP 2: Ask for feedback / Time: 15 minutes to send / Done when: at least two replies
+slide_fr: ÉTAPE 2 : Demander un retour / Durée : 15 minutes pour l'envoi / Terminé quand : au moins deux réponses
+
+--- seg
+ch_en: 3. Fill in your Johari window
+ch_fr: 3. Remplir votre fenêtre de Johari
+en: Step three: fill in your Johari window. Put what you already knew in the open area, and anything surprising from the feedback in the blind spot. Twenty minutes. Done when you have written down one blind spot you will work on.
+fr: Étape trois : remplir votre fenêtre de Johari. Placez ce que vous saviez déjà dans la zone ouverte, et ce qui vous a surpris dans l'angle mort. Vingt minutes. C'est terminé quand vous avez noté un angle mort à travailler.
+slide_en: STEP 3: Fill in your Johari window / Time: 20 minutes / Done when: one blind spot written down
+slide_fr: ÉTAPE 3 : Remplir votre fenêtre de Johari / Durée : 20 minutes / Terminé quand : un angle mort noté
+
+--- seg
+ch_en: 4. Draft your introduction
+ch_fr: 4. Rédiger votre présentation
+en: Step four: draft your introduction with the template in the guide: what you do for others, one result, one value, one question. Thirty minutes. Done when your script takes under two minutes to read aloud.
+fr: Étape quatre : rédiger votre présentation avec le modèle du guide : ce que vous apportez, un résultat, une valeur, une question. Trente minutes. C'est terminé quand votre texte se lit à voix haute en moins de deux minutes.
+slide_en: STEP 4: Draft your introduction / Time: 30 minutes / Done when: under two minutes aloud / (template shown below the step)
+slide_fr: ÉTAPE 4 : Rédiger votre présentation / Durée : 30 minutes / Terminé quand : moins de deux minutes à voix haute / (modèle affiché sous l'étape)
+
+--- seg
+ch_en: 5. Record a five-minute talk
+ch_fr: 5. Enregistrer un exposé de cinq minutes
+en: Step five: expand your introduction into a five-minute talk and record it on your phone. Watch it once with the sound off and once with the sound on. Forty-five minutes. Done when you can name two things to keep and one to change.
+fr: Étape cinq : développez votre présentation en un exposé de cinq minutes et filmez-le avec votre téléphone. Regardez-le une fois sans le son, une fois avec. Quarante-cinq minutes. C'est terminé quand vous pouvez nommer deux choses à garder et une à changer.
+slide_en: STEP 5: Record a five-minute talk / Time: 45 minutes / Done when: two things to keep, one to change
+slide_fr: ÉTAPE 5 : Enregistrer un exposé de cinq minutes / Durée : 45 minutes / Terminé quand : deux choses à garder, une à changer
+
+--- seg
+ch_en: 6. Share and adjust
+ch_fr: 6. Partager et ajuster
+en: Step six: show the recording to your mentor or a trusted colleague, and ask whether it sounds like you at your best. Twenty minutes. Done when you have a final version you are ready to present.
+fr: Étape six : montrez l'enregistrement à votre mentor ou à une personne de confiance, et demandez si c'est vous à votre meilleur. Vingt minutes. C'est terminé quand vous avez une version finale prête à être présentée.
+slide_en: STEP 6: Share and adjust / Time: 20 minutes / Done when: a final version ready to present
+slide_fr: ÉTAPE 6 : Partager et ajuster / Durée : 20 minutes / Terminé quand : une version finale prête
+
+--- seg
+ch_en: Your checkpoint
+ch_fr: Votre jalon
+en: Your recorded talk from step five is the draft of the Week 2 checkpoint: a five-minute presentation at your highest standard.
+fr: L'exposé enregistré à l'étape cinq est le brouillon du jalon de la semaine 2 : une présentation de cinq minutes à votre meilleur niveau.
+slide_en: Week 2 checkpoint: / a five-minute presentation at your highest standard
+slide_fr: Jalon de la semaine 2 : / une présentation de cinq minutes à votre meilleur niveau
+
+--- seg
+ch_en: Reflect, then take the quiz
+ch_fr: Réfléchir, puis faire le quiz
+en: Before you move on, ask yourself one question: which piece of feedback surprised you most, and what does it tell you about your blind spot? Then take the module quiz.
+fr: Avant de continuer, posez-vous une question : quel retour vous a le plus surpris, et que vous apprend-il sur votre angle mort ? Puis faites le quiz du module.
+slide_en: Which feedback surprised you most? / Then: take the module quiz
+slide_fr: Quel retour vous a le plus surpris ? / Ensuite : le quiz du module

@@ -7,6 +7,7 @@ import { useState, useEffect, useMemo } from "react";
 import { Search, Lock, Check, Award, PlayCircle } from "lucide-react";
 import { loadGuides, loadTutorials } from "./ModuleGuide.jsx";
 import { lessonKeys, totalMinutes } from "./tutorialsLib.js";
+import { DIAGRAM_COUNTS } from "./diagrams/counts.js";
 import { COURSES, FREE, WEEKS, HOURS_PER_WEEK, LEVEL, BUNDLES, ORG_SEAT, SCHOLARSHIPS_PER_COHORT, CONTACT_EMAIL } from "./catalogue/config.js";
 import { PRICES, BUNDLE_PRICES, PASS, formatXOF } from "./catalogue/pricing.js";
 import { canOpen } from "./catalogue/access.js";
@@ -74,7 +75,7 @@ export default function CourseCatalogue({ t, lang, user, modules, onOpenModule, 
             </div>
             <h3 className="font-semibold text-gray-900 mt-1">{title(c.id)}</h3>
             {c.g && <p className="text-sm text-gray-600 mt-1">{firstSentence(c.g.def)}</p>}
-            <p className="text-xs text-gray-500 mt-2">{fill(k.hours, { n: WEEKS[c.id] * HOURS_PER_WEEK })}, {fill(k.lessons, { n: c.lessons.length || "…" }).toLowerCase()}</p>
+            <p className="text-xs text-gray-500 mt-2">{fill(k.hours, { n: WEEKS[c.id] * HOURS_PER_WEEK })}, {fill(k.lessons, { n: c.lessons.length || "…" }).toLowerCase()}{DIAGRAM_COUNTS[c.id] ? ", " + fill(t.dg.count, { n: DIAGRAM_COUNTS[c.id] }) : ""}</p>
             {c.vidMin > 0 && <p className="text-xs text-gray-500 mt-0.5 flex items-center gap-1"><PlayCircle className="w-3.5 h-3.5 text-orange-600" aria-hidden="true" />{fill(t.vt.total, { n: c.vidMin })}</p>}
             <p className={"text-xs font-semibold mt-1 flex items-center gap-1 " + (c.open ? "text-green-700" : "text-orange-700")}>
               {c.open ? <Check className="w-3.5 h-3.5" aria-hidden="true" /> : <Lock className="w-3.5 h-3.5" aria-hidden="true" />}

@@ -107,7 +107,15 @@ New participants can self-register via **Request Access** on the sign-in screen.
   player (no YouTube request before the learner presses play), chapters,
   transcript and progress. The player is built: add each lesson's YouTube
   IDs, lengths, chapters and transcripts to `src/tutorials.js` (format in
-  the file's header) and `npm run check` validates them;
+  the file's header) and `npm run check` validates them. Production packages
+  live in `docs/videos/`: the shared [series kit](docs/videos/series-kit.md)
+  and one folder per module ([Module 1](docs/videos/m1/00-plan.md)); edit a
+  module's `source.txt` and run `npm run videos:build` to regenerate its
+  scripts, timings, chapters, transcripts and `entries.json`;
+  [`prompts/module-diagrams.md`](prompts/module-diagrams.md) adds an original
+  diagram to each of the 72 key concepts (for example the Johari window in
+  Module 1), built in HTML and CSS from the guide's own words in English and
+  French, with the source named and accessible descriptions;
   [`prompts/translation-qa.md`](prompts/translation-qa.md) reviews every French
   text against its English source (terminology list, automated checks, a
   translator's review, the French screens in the browser), fixes

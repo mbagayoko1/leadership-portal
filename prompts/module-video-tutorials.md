@@ -18,7 +18,7 @@ A reusable prompt in two parts:
    3. Worked examples
    4. Step-by-step practice
 
-   That makes eight lessons, nine in the language modules. Each video is **3 to 5 minutes**, so about 30 minutes per module. Short videos suit phones and limited data, let learners tick off progress, and follow the free-first-lesson rule of the catalogue. (Option: one chaptered video per module, if you prefer fewer files.)
+   That makes eight lessons, nine in the language modules. Each video is **about 2 to 4 minutes**, so about 20 minutes per module. Length follows the guide's content, never a target: Module 1's scripts, which teach only what its guide says, run from 1:45 to 3:35. Short videos suit phones and limited data, let learners tick off progress, and follow the free-first-lesson rule of the catalogue. (Option: one chaptered video per module, if you prefer fewer files.)
 2. **Explainer format: slides and voice-over, with short scenes.** Clear slides (the key idea, a diagram, the right and wrong wording) carry the teaching. Short realistic scenes show the skill used at work. There's no AI presenter by default: a synthetic face is easily taken for a real person. If you want a presenter, film a real person (a mentor) on a phone, or use an avatar of a real person only with their written consent.
 3. **The guide is the source.** Scripts teach only what the module guide says: its definition, outcomes, concepts, sources, common mistakes, worked examples and steps. Nothing is invented: no statistics, quotes or claims. Quotes and frameworks are named with their source, as in the guide.
 4. **One series kit for all 14 modules.** Same slide template, same five characters and four places as the course introduction videos ([course-intro-video.md](course-intro-video.md)), same voice in each language. The 114 videos (12 modules × 8, plus 2 × 9) look like one course.
@@ -38,7 +38,7 @@ You are an instructional designer and video producer making short teaching video
 - Free or paid: {free | paid, first lesson free}
 - Languages: {English and French}
 - Lessons to produce: {all | list, e.g. what, c0, c1}
-- Length per video: {3–5 min (recommended)}
+- Length per video: {2–4 min, set by the content (recommended)}
 - Presenter: {voice-over only (recommended) | real presenter filmed for the intro and close | AI avatar of a consenting real person}
 - Voice: {AI voice with a commercial and educational licence | recorded narrator}
 - Tools: {default: slides in Google Slides, Keynote or Canva; scenes in Seedance 2.5 (OpenArt), images in Seedream; edit in CapCut, DaVinci Resolve or Premiere}
@@ -69,13 +69,13 @@ A table with one row per lesson: number, title (EN and FR), the guide fields it 
 
 Write each script as a table with columns for time, voice-over, slide (title and words on it), scene (shot reference, or none) and on-screen text. Follow the structure for the lesson type:
 
-- **What this module is about (3 min):**
+- **What this module is about (about 2 min):**
   - a situation the learner knows from work
   - the definition, in plain words
   - the three outcomes as concrete actions
   - how the module works (lessons, examples, practice, quiz)
   - "Next: concept 1"
-- **One lesson per concept (3–4 min):**
+- **One lesson per concept (about 2 min):**
   - **Hook:** a 10-second moment where the concept matters.
   - **The idea:** the definition (`d`), with one slide or diagram.
   - **Why it matters** (`why`) in the learner's work.
@@ -83,12 +83,12 @@ Write each script as a table with columns for time, voice-over, slide (title and
   - **The common mistake** (`miss`), shown as "instead of / try".
   - **One action to try this week.**
   - **Recap:** one sentence.
-- **Worked examples (4–5 min):**
+- **Worked examples (3–4 min):**
   - Take two of the five examples. For each: the scene, the first attempt, the better attempt, and what changed.
   - The scene shows the first attempt, then the better one.
   - Then pause: "Before you watch the better version, what would you change?"
   - Name the other three examples as reading in the guide.
-- **Step-by-step practice (4–5 min):**
+- **Step-by-step practice (about 3 min):**
   - each step (`do`, `how`, `time`, `done`) as a slide
   - the template shown on screen
   - the checkpoint
@@ -207,7 +207,7 @@ Don't commit or deploy until asked.
 - Free or paid: paid, first lesson free
 - Languages: English and French
 - Lessons to produce: all
-- Length per video: 3–5 min
+- Length per video: 2–4 min, set by the content
 - Presenter: voice-over only
 - Voice: AI voice with a commercial and educational licence
 - Tools: Google Slides; Seedance 2.5 in OpenArt; CapCut

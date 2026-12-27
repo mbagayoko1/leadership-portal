@@ -383,6 +383,7 @@ export const STR = {
       wordsCol: "Words", meaningsCol: "Meanings"
     },
     glossary: { title: "Vocabulary glossary", sub: "Key terms from every module, with a plain definition and a real-world example. The term in the other language is shown under each one.", search: "Search the glossary", allModules: "All modules", module: "Module", count: "{n} terms", count1: "1 term", none: "No term matches your search.", other: "In French", open: "Open in the module guide", loading: "Loading the glossary…" },
+    dg: { label: "Diagram", after: src => "Diagram drawn for this portal, after " + src + ".", own: "Diagram drawn for this portal from the guide.", stressOn: ", stress on ", count: "{n} diagrams", taste: "A first look: the diagram for the first key concept." },
     vt: { label: "Video lesson", play: "Play the video lesson: {title}", frame: "{title} (video)", watched: "Watched", chapters: "Chapters", showTr: "Show transcript", hideTr: "Hide transcript",
       data: "About {mb} MB at low quality. Prefer reading? The same content is in the text below.", otherLang: "This video is in French, with English subtitles.",
       locked: n => n === 1 ? "1 more video lesson comes with the full course." : n + " more video lessons come with the full course.", icon: "Video", total: "Videos: {n} min" },
@@ -828,6 +829,7 @@ export const STR = {
       wordsCol: "Mots", meaningsCol: "Sens"
     },
     glossary: { title: "Glossaire", sub: "Les termes clés de chaque module, avec une définition simple et un exemple concret. Le terme dans l'autre langue figure sous chacun.", search: "Rechercher dans le glossaire", allModules: "Tous les modules", module: "Module", count: "{n} termes", count1: "1 terme", none: "Aucun terme ne correspond à votre recherche.", other: "En anglais", open: "Ouvrir dans le guide du module", loading: "Chargement du glossaire…" },
+    dg: { label: "Schéma", after: src => "Schéma réalisé pour ce portail, d'après " + src + ".", own: "Schéma réalisé pour ce portail à partir du guide.", stressOn: ", accent sur ", count: "{n} schémas", taste: "Un premier aperçu : le schéma de la première notion clé." },
     vt: { label: "Leçon vidéo", play: "Lire la leçon vidéo : {title}", frame: "{title} (vidéo)", watched: "Vue", chapters: "Chapitres", showTr: "Afficher la transcription", hideTr: "Masquer la transcription",
       data: "Environ {mb} Mo en basse qualité. Vous préférez lire ? Le même contenu figure dans le texte ci-dessous.", otherLang: "Cette vidéo est en anglais, avec des sous-titres en français.",
       locked: n => n === 1 ? "1 autre leçon vidéo est incluse dans le cours complet." : n + " autres leçons vidéo sont incluses dans le cours complet.", icon: "Vidéo", total: "Vidéos : {n} min" },
