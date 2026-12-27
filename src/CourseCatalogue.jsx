@@ -5,9 +5,11 @@
 // Payment is not open yet; learners ask the programme team for access.
 import { useState, useEffect, useMemo } from "react";
 import { Search, Lock, Check, Award, PlayCircle } from "lucide-react";
-import { loadGuides, loadTutorials } from "./ModuleGuide.jsx";
+import { loadGuides, loadTutorials } from "./guideKit.jsx";
 import { lessonKeys, totalMinutes } from "./tutorialsLib.js";
 import { DIAGRAM_COUNTS } from "./diagrams/counts.js";
+import { EmblemTile } from "./modules/Emblem.jsx";
+import { phaseOf } from "./modules/look.js";
 import { COURSES, FREE, WEEKS, HOURS_PER_WEEK, LEVEL, BUNDLES, ORG_SEAT, SCHOLARSHIPS_PER_COHORT, CONTACT_EMAIL } from "./catalogue/config.js";
 import { PRICES, BUNDLE_PRICES, PASS, formatXOF } from "./catalogue/pricing.js";
 import { canOpen } from "./catalogue/access.js";
@@ -68,12 +70,12 @@ export default function CourseCatalogue({ t, lang, user, modules, onOpenModule, 
 
       <ul className="grid md:grid-cols-2 xl:grid-cols-3 gap-4">
         {shown.map(c => (
-          <li key={c.id} className="ldp-card p-4 flex flex-col">
+          <li key={c.id} className="ldp-card p-4 flex flex-col" style={{ borderTop: "3px solid " + phaseOf(c.id).ink }}>
             <div className="flex items-start justify-between gap-2">
               <span className="text-xs font-semibold text-gray-500">{k.levels[LEVEL[c.id]]}</span>
               <span className={"text-sm font-semibold whitespace-nowrap " + (c.free ? "text-green-700" : "text-gray-900")}>{c.free ? k.free : xof(PRICES[c.id])}</span>
             </div>
-            <h3 className="font-semibold text-gray-900 mt-1">{title(c.id)}</h3>
+            <h3 className="font-semibold text-gray-900 mt-1.5 flex items-start gap-2.5"><EmblemTile id={c.id} size={32} /><span className="pt-1">{title(c.id)}</span></h3>
             {c.g && <p className="text-sm text-gray-600 mt-1">{firstSentence(c.g.def)}</p>}
             <p className="text-xs text-gray-500 mt-2">{fill(k.hours, { n: WEEKS[c.id] * HOURS_PER_WEEK })}, {fill(k.lessons, { n: c.lessons.length || "…" }).toLowerCase()}{DIAGRAM_COUNTS[c.id] ? ", " + fill(t.dg.count, { n: DIAGRAM_COUNTS[c.id] }) : ""}</p>
             {c.vidMin > 0 && <p className="text-xs text-gray-500 mt-0.5 flex items-center gap-1"><PlayCircle className="w-3.5 h-3.5 text-orange-600" aria-hidden="true" />{fill(t.vt.total, { n: c.vidMin })}</p>}

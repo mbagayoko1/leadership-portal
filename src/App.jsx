@@ -15,7 +15,11 @@ import { DRILLS, VE_DRILL } from "./voice/drills.js";
 import { COMPETENCIES } from "./competencies.js";
 import { SPEAKERS, PD_PLAN } from "./development.js";
 import { LIBRARY } from "./library.js";
-import ModuleGuide, { GUIDE_IDS } from "./ModuleGuide.jsx";
+import { GUIDE_IDS } from "./guides/ids.js";
+const ModuleGuide = lazy(() => import("./ModuleGuide.jsx"));
+import ModuleHeader from "./modules/ModuleHeader.jsx";
+import { EmblemTile } from "./modules/Emblem.jsx";
+import { phaseOf } from "./modules/look.js";
 import Glossary from "./Glossary.jsx";
 import { PACKS } from "./languagePacks.js";
 import AssessmentCard from "./AssessmentCard.jsx";
@@ -69,6 +73,21 @@ const modNum = id => Number(id.slice(1));
 const phaseName = (t,pk) => t["phase"+pk.slice(1)].replace(/^[─\s]*Phase \d+\s*:\s*/,"");
 const phaseMonths = (t,ph) => ((/\(([^)]*)\)/.exec(ph.name)||[])[1]||"").replace("Months",t.route.months);
 
+// Study Guide tabs: on narrow screens they scroll sideways; fade edges show
+// that more tabs exist and the active tab is kept in view.
+function SubTabs({ active, children }) {
+  const ref=useRef(null); const [edge,setEdge]=useState({l:false,r:false});
+  useEffect(()=>{ const el=ref.current; if(!el) return; const upd=()=>setEdge({l:el.scrollLeft>2,r:el.scrollLeft+el.clientWidth<el.scrollWidth-2}); upd(); el.addEventListener("scroll",upd,{passive:true}); const ro=typeof ResizeObserver!=="undefined"?new ResizeObserver(upd):null; if(ro) ro.observe(el); return ()=>{el.removeEventListener("scroll",upd); if(ro) ro.disconnect();}; },[]);
+  useEffect(()=>{ const el=ref.current; const b=el&&el.querySelector('[aria-pressed="true"]'); if(b&&el.scrollWidth>el.clientWidth) b.scrollIntoView({block:"nearest",inline:"nearest"}); },[active]);
+  return (
+    <div className="relative">
+      <div ref={ref} className="ldp-subtabs">{children}</div>
+      {edge.l&&<span aria-hidden="true" className="pointer-events-none absolute left-0 top-0 bottom-px w-8 bg-gradient-to-r from-gray-50 to-transparent"/>}
+      {edge.r&&<span aria-hidden="true" className="pointer-events-none absolute right-0 top-0 bottom-px w-10 bg-gradient-to-l from-gray-50 to-transparent"/>}
+    </div>
+  );
+}
+
 // Signature element: the whole programme on one line, four phases and eleven
 // modules, each as wide as its number of weeks. Pass onOpen to make it navigable.
 function Route({ t, cur=CUR, done={}, current, onOpen, dark }) {
@@ -79,7 +98,7 @@ function Route({ t, cur=CUR, done={}, current, onOpen, dark }) {
         const weeks=ph.modules.reduce((n,m)=>n+m.weeks,0);
         return (
           <li key={pk} className="min-w-0 flex flex-col md:[flex:var(--g)_1_0%]" style={{"--g":weeks}}>
-            <p className={"text-xs font-semibold leading-snug "+(dark?"text-white":"text-gray-800")}>{phaseName(t,pk)}</p>
+            <p className={"flex items-center gap-1.5 text-xs font-semibold leading-snug "+(dark?"text-white":"text-gray-800")}>{!dark&&<span aria-hidden="true" className="w-2 h-2 rounded-full shrink-0" style={{background:phaseOf(ph.modules[0].id).ink}}/>}{phaseName(t,pk)}</p>
             <p className={"text-xs leading-snug "+(dark?"text-blue-200":"text-gray-500")}>{phaseMonths(t,ph)}</p>
             <ol className="flex gap-0.5 mt-auto pt-1.5">
               {ph.modules.map(m=>{
@@ -592,6 +611,7 @@ export default function App() {
   function saveBest(id,sc,n){setProg(p=>{const b=(p.mq||{})[id];if(b&&b.s/b.n>=sc/n)return p;return {...p,mq:{...(p.mq||{}),[id]:{s:sc,n}}};})}
   function tp(cat,id){setProg(p=>{const c=p[cat]||{};return {...p,[cat]:{...c,[id]:!c[id]}};})}
   // Marks a lesson video as watched (never unmarks).
+  function saveNote(key,v){setProg(p=>{const c=p.sc||{};if((c[key]||"")===v)return p;const n={...c};if(v)n[key]=v;else delete n[key];return {...p,sc:n};});}
   function markWatched(id){setProg(p=>(p.vt||{})[id]?p:{...p,vt:{...(p.vt||{}),[id]:true}});}
   function pct(){let tt=0,d=0;Object.values(L.CUR).forEach(ph=>ph.modules.forEach(m=>{tt++;if(prog.mod[m.id])d++;}));return tt?Math.round(d/tt*100):0;}
   const pts=Object.values(users).filter(u=>u.role==="participant");
@@ -902,11 +922,16 @@ export default function App() {
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 items-start">
         {nextMod?(
           <section className="ldp-card lg:col-span-2 overflow-hidden">
-            <div className="h-1 bg-orange-500"/>
+            <div className="h-1" style={{background:phaseOf(nextMod.id).ink}}/>
             <div className="p-5 sm:p-6">
               <p className="ldp-eyebrow">{t.next.title}</p>
-              <h3 className="text-2xl font-semibold font-serif text-gray-900 leading-snug mt-0.5">{t.moduleWord} {modNum(nextMod.id)}: {nextMod.title}</h3>
-              <p className="text-sm text-gray-500 mt-0.5">{phaseName(t,nextMod.pk)}, {nextMod.weeks} {t.weeksWord}</p>
+              <div className="flex items-start gap-3 mt-1">
+                <EmblemTile id={nextMod.id} size={48}/>
+                <div className="min-w-0">
+                  <h3 className="text-2xl font-semibold font-serif text-gray-900 leading-snug">{t.moduleWord} {modNum(nextMod.id)}: {nextMod.title}</h3>
+                  <p className="text-sm text-gray-500 mt-0.5">{phaseName(t,nextMod.pk)}, {nextMod.weeks} {t.weeksWord}</p>
+                </div>
+              </div>
               <h4 className="text-sm font-semibold text-gray-800 mt-4 mb-1.5">{t.dailyTasks}</h4>
               <ul className="space-y-1">{nextMod.dt.map((x,i)=><li key={i} className="text-sm text-gray-700 pl-3 border-l-2 border-gray-200">{x}</li>)}</ul>
               <p className="text-sm text-yellow-900 bg-yellow-50 rounded-lg px-3 py-2 mt-4"><strong>{t.checkpointLabel}</strong> {nextMod.cp}</p>
@@ -965,8 +990,8 @@ export default function App() {
       <div className="space-y-8">
         {Object.entries(L.CUR).map(([pk,ph])=>(
           <section key={pk} aria-labelledby={"ph-"+pk}>
-            <div className="flex flex-wrap items-baseline gap-x-3 mb-2">
-              <h3 id={"ph-"+pk} className="text-xl font-semibold font-serif text-gray-900">{t.phaseLabel} {ROMAN[pk]}: {phaseName(t,pk)}</h3>
+            <div className="flex flex-wrap items-center gap-x-3 mb-2">
+              <h3 id={"ph-"+pk} className="flex items-center gap-2 text-xl font-semibold font-serif text-gray-900"><span aria-hidden="true" className="w-1 self-stretch rounded-full" style={{background:phaseOf(ph.modules[0].id).ink}}/>{t.phaseLabel} {ROMAN[pk]}: {phaseName(t,pk)}</h3>
               <p className="text-sm text-gray-500">{phaseMonths(t,ph)}, {ph.modules.filter(m=>prog.mod[m.id]).length}/{ph.modules.length}</p>
             </div>
             <ul className="space-y-2">
@@ -977,7 +1002,8 @@ export default function App() {
                   <li key={mod.id} id={"mod-"+mod.id} className={"ldp-card scroll-mt-16 overflow-hidden "+(nextMod&&nextMod.id===mod.id?"border-orange-300":"")}>
                     <div className="flex items-center gap-2 sm:gap-3 px-3 sm:px-4 py-2.5">
                       <button onClick={()=>tp("mod",mod.id)} aria-pressed={isDone} aria-label={t.markDone+": "+mod.title} title={t.markDone} className="p-1 flex-shrink-0">{isDone?<CheckCircle2 className="w-5 h-5 text-green-600"/>:<Circle className="w-5 h-5 text-gray-400"/>}</button>
-                      <button onClick={()=>setOpenMods(o=>({...o,[mod.id]:!open}))} aria-expanded={!!open} className="flex-1 min-w-0 flex items-center gap-2 text-left py-1">
+                      <button onClick={()=>setOpenMods(o=>({...o,[mod.id]:!open}))} aria-expanded={!!open} className="flex-1 min-w-0 flex items-center gap-2 sm:gap-3 text-left py-1">
+                        <EmblemTile id={mod.id} size={36}/>
                         <span className="flex-1 min-w-0"><span className={"block font-semibold leading-snug "+(isDone?"text-gray-600":"text-gray-900")}>{t.moduleWord} {modNum(mod.id)}: {mod.title}</span><span className="block text-xs text-gray-500">{mod.weeks} {t.weeksWord}</span></span>
                         <ChevronDown className={"w-4 h-4 text-gray-400 flex-shrink-0 transition-transform "+(open?"rotate-180":"")} aria-hidden="true"/>
                       </button>
@@ -1032,17 +1058,11 @@ export default function App() {
         ))}
       </nav>
       <div className="min-w-0 space-y-4">
-      <div className="flex items-start justify-between flex-wrap gap-3">
-        <div className="min-w-0"><p className="text-sm text-gray-500">{cur.wk}</p><h3 className="text-2xl font-semibold font-serif text-gray-900 leading-snug">{cur.title}</h3></div>
-        <div className="flex gap-2 flex-wrap">
-          {cur.doc&&!locked&&<a href={cur.doc} target="_blank" rel="noopener noreferrer" className="ldp-btn-outline"><FileText className="w-4 h-4" aria-hidden="true"/>{t.openInDrive}</a>}
-          {cur.fld&&!locked&&<a href={cur.fld} target="_blank" rel="noopener noreferrer" className="ldp-btn-outline"><FolderOpen className="w-4 h-4" aria-hidden="true"/>{t.folderBtn}</a>}
-        </div>
-      </div>
-      <div className="ldp-subtabs">
+      <ModuleHeader key={cur.id} cur={cur} t={t} lang={lang} prog={prog} locked={locked} phaseLabel={cur.ph?phaseName(t,"p"+cur.ph):t.commGroup.replace(/^[─\s]*/,"")}/>
+      <SubTabs active={stE}>
         {sgTabs.map(a=>{const Icon={learn:BookOpen,quiz:ListChecks,words:BookA,practice:Gamepad2,guide:FileText,videos:Play,articles:Link,readings:Book,reflect:Edit2}[a[0]]||FileText;return <button key={a[0]} onClick={()=>setSt(a[0])} aria-pressed={stE===a[0]} className="ldp-subtab"><Icon className="w-4 h-4" aria-hidden="true"/>{a[1]}</button>;})}
-      </div>
-      {stE==="learn"&&<ModuleGuide id={cur.id} t={t} lang={lang} done={prog.mg||{}} onToggle={k=>tp("mg",k)} onQuiz={locked?null:()=>{setSt("quiz");window.scrollTo({top:0,behavior:"smooth"});}} preview={locked} watched={prog.vt||{}} onWatch={markWatched} moduleTitle={cur.title}/>}
+      </SubTabs>
+      {stE==="learn"&&<Suspense fallback={<div className="ldp-card h-96 max-w-3xl animate-pulse motion-reduce:animate-none" aria-busy="true"><span className="sr-only" role="status">{t.mg.loading}</span></div>}><ModuleGuide id={cur.id} t={t} lang={lang} done={prog.mg||{}} onToggle={k=>tp("mg",k)} onQuiz={locked?null:()=>{setSt("quiz");window.scrollTo({top:0,behavior:"smooth"});}} preview={locked} watched={prog.vt||{}} onWatch={markWatched} moduleTitle={cur.title} notes={prog.sc||{}} onNote={saveNote} quizBest={(prog.mq||{})[cur.id]}/></Suspense>}
       {stE==="learn"&&locked&&<CourseLock t={t} lang={lang} id={cur.id} user={me} title={cur.title} onCatalogue={()=>{setTab("catalogue");window.scrollTo(0,0);}}/>}
       {stE==="quiz"&&<Suspense fallback={<p className="text-sm text-gray-500" role="status">{t.mg.loading}</p>}><ModuleQuiz id={cur.id} t={t} lang={lang} best={(prog.mq||{})[cur.id]} onScore={(sc,n)=>saveBest(cur.id,sc,n)}/></Suspense>}
       {stE==="guide"&&(

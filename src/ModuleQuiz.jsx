@@ -11,7 +11,7 @@
 import { useState, useEffect } from "react";
 import { ListChecks } from "lucide-react";
 import QuizRunner from "./QuizRunner.jsx";
-import { loadGuides } from "./ModuleGuide.jsx";
+import { loadGuides } from "./guideKit.jsx";
 import { fill, buildModuleQuiz } from "./quiz.js";
 
 export default function ModuleQuiz({ id, t, lang, best, onScore }) {

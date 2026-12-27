@@ -4,7 +4,7 @@
 // same position in the other vocabulary file, and links to its module guide.
 import { useState, useEffect, useMemo } from "react";
 import { Search, ArrowUpRight } from "lucide-react";
-import { Bolded } from "./ModuleGuide.jsx";
+import { Bolded } from "./guideKit.jsx";
 
 const loaders = { en: () => import("./guides/vocab-en.js"), fr: () => import("./guides/vocab-fr.js") };
 const fold = s => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();

@@ -28,6 +28,7 @@ import { validateTutorials } from "../src/tutorialsLib.js";
 import { DIAGRAMS } from "../src/diagrams/specs.js";
 import { validateDiagrams, missingDiagrams } from "../src/diagrams/types.js";
 import { DIAGRAM_COUNTS } from "../src/diagrams/counts.js";
+import { LOOK, PHASES } from "../src/modules/look.js";
 import fs from "fs";
 
 const problems = [];
@@ -168,6 +169,18 @@ validateTutorials(TUTORIALS, GUIDES_EN, GUIDE_IDS).forEach(x => p(x));
 validateDiagrams(DIAGRAMS, GUIDES_EN, GUIDE_IDS).forEach(x => p(x));
 missingDiagrams(DIAGRAMS, GUIDES_EN, GUIDE_IDS).forEach(([m, c]) => p("diagrams: no diagram for", m + ":" + c));
 for (const id of GUIDE_IDS) if ((DIAGRAM_COUNTS[id] || 0) !== Object.keys(DIAGRAMS[id] || {}).length) p("diagrams: src/diagrams/counts.js is out of date for", id);
+
+// Module look: every module has a phase, a drawn emblem and a signature diagram.
+{
+  const emblems = [...fs.readFileSync(new URL("../src/modules/Emblem.jsx", import.meta.url), "utf8").matchAll(/^  (\w+): <>/gm)].map(m => m[1]);
+  for (const m of [...SM, ...CI]) {
+    const l = LOOK[m.id];
+    if (!l) { p("look: no entry in src/modules/look.js for", m.id); continue; }
+    if (!PHASES[l.phase]) p("look: unknown phase", l.phase, "for", m.id);
+    if (!emblems.includes(l.emblem)) p("look: emblem not drawn in Emblem.jsx:", l.emblem, "for", m.id);
+    if (GUIDE_IDS.includes(m.id) && !(DIAGRAMS[m.id] || {})[l.model]) p("look: signature diagram missing for", m.id, l.model);
+  }
+}
 
 // French text rules (prompts/translation-qa.md, docs/translation-glossary.md).
 // Collected from the interface labels and every { en, fr } pair in the content.

@@ -9,6 +9,8 @@ import { Printer, X, QrCode } from "lucide-react";
 import { SM, CI } from "./data.js";
 import { FR_TITLES } from "./curriculumFr.js";
 import { WEEKS, HOURS_PER_WEEK } from "./catalogue/config.js";
+import Emblem from "./modules/Emblem.jsx";
+import { phaseOf } from "./modules/look.js";
 
 const INK = "#1C2541", GOLD = "#BC8A26", ROSE = "#B4235A";
 
@@ -71,7 +73,7 @@ export default function CertificateSample({ t, lang, id, onClose }) {
             <p className="mt-[3%]" style={{ fontSize: "0.95em" }}>This certifies that <span className="italic" lang="fr">/ Nous certifions que</span></p>
             <p className="font-serif italic mt-[1%] px-[6%] pb-[0.6%] border-b" style={{ fontSize: "2.5em", borderColor: GOLD }}>{k.sampleName}</p>
             <p className="mt-[2.2%]" style={{ fontSize: "0.95em" }}>has completed the online course <span className="italic" lang="fr">/ a suivi avec succès le cours en ligne</span></p>
-            <p className="font-serif font-semibold mt-[1%]" style={{ fontSize: "1.75em" }}>{en}</p>
+            <p className="font-serif font-semibold mt-[1%] inline-flex items-center gap-[0.4em]" style={{ fontSize: "1.75em" }}><span style={{ color: phaseOf(id).ink }}><Emblem id={id} size="1.1em" /></span>{en}</p>
             <p className="font-serif italic" lang="fr" style={{ fontSize: "1.2em" }}>{fr}</p>
 
             <dl className="grid grid-cols-3 gap-[4%] mt-[3%] w-[78%]" style={{ fontSize: "0.85em" }}>

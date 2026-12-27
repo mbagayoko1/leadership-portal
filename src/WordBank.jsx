@@ -6,7 +6,7 @@
 // (category "wb"; group keys are unique across modules).
 import { useState, useEffect, useMemo } from "react";
 import { Search, CheckCircle2, Circle, ExternalLink, TriangleAlert } from "lucide-react";
-import { Bolded } from "./ModuleGuide.jsx";
+import { Bolded } from "./guideKit.jsx";
 import { watchUrl } from "./englishLibrary.js";
 
 const fold = s => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();

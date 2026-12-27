@@ -8,7 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "deploy": "npm run build && npx gh-pages --add -d dist",
-    "check": "npm run check:data && npm run test:gemini && npm run test:voice && npm run test:assessment && npm run test:catalogue && npm run test:tutorials && npm run test:diagrams",
+    "check": "npm run check:data && npm run test:gemini && npm run test:voice && npm run test:assessment && npm run test:catalogue && npm run test:tutorials && npm run test:diagrams && npm run test:look",
     "check:data": "node scripts/check-data.mjs",
     "check:links": "node scripts/check-links.mjs",
     "pull:english": "node scripts/pull-accurate-english.mjs",
@@ -20,6 +20,7 @@
     "test:catalogue": "node test/catalogue.test.mjs",
     "test:tutorials": "node test/tutorials.test.mjs",
     "test:diagrams": "node test/diagrams.test.mjs",
+    "test:look": "node test/look.test.mjs",
     "videos:build": "node scripts/build-video-scripts.mjs",
     "price:courses": "node scripts/price-courses.mjs"
   },
